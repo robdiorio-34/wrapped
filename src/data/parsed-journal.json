@@ -1,0 +1,8554 @@
+[
+  {
+    "id": 1,
+    "dateHeader": "8/18/24",
+    "date": "2024-08-18",
+    "rawText": "Better late than never? We’ll see if this sticks\n\nIt’s Sunday 8ishpm, 8/18/24. Train ride back from DC up to NYC.\n\nBilly Strings 7/31/21 in Gilford NH. The 8/1 show was recommended on Reddit but it’s a 2 night run so I’m starting from the beginning.",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-08-18"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2021-07-31"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "It’s Sunday 8ishpm, 8/18/24. Train ride back from DC up to NYC."
+    ],
+    "wordCount": 46
+  },
+  {
+    "id": 2,
+    "dateHeader": "8/19/24",
+    "date": "2024-08-19",
+    "rawText": "LOL train canceled but I’m listening at work\n\n17 min Cassidy was dope\nAnd Mutilator > Dust in a Baggie > Back on the Train\n\nJammed out Ride Me High is sick\n\nBanger show. Time for night 2\n\nBack on amtrak for this one fingers crossed\n\nGuitar Peace is siiiick as an opener\n\nCool songs in the first set I haven’t heard often\nRaleigh and Spencer\nCharlie birthday breakdown\nWhite dove (VA shoutout)\nDreadful wind and rain\n\nCHOO CHOO WHERE WAS YOUUUU WHEN THE TRAIN LEFT TOWN\n\nBilly strings shoutout Jerry Garcia birthday “he’s kind of all of our friend” <3 followed by dire wolf\n\nNiiiiiche dead cover - Oh Babe It Ain't No Lie. I thinjbuve I’ve heard JGB play it but not the dead.\n\nHis wharf rat is so good.\n\nChoo. Choo.\n\nMMM TASTY SANDWICH turmoil and tinfoil > Riders on the Storm > turmoil and tinfoil",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      },
+      {
+        "name": "JGB",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [
+      "Dust In A Baggie",
+      "Back On The Train",
+      "Riders On The Storm",
+      "Turmoil and Tinfoil"
+    ],
+    "transitions": [
+      "And Mutilator > Dust In A Baggie > Back On The Train",
+      "MMM TASTY SANDWICH turmoil and tinfoil > Riders On The Storm > Turmoil and Tinfoil"
+    ],
+    "venues": [],
+    "sentiment": 10,
+    "highlights": [
+      "LOL train canceled but I’m listening at work",
+      "17 min Cassidy was dope",
+      "Jammed out Ride Me High is sick",
+      "Banger show. Time for night 2",
+      "Guitar Peace is siiiick as an opener"
+    ],
+    "wordCount": 149
+  },
+  {
+    "id": 3,
+    "dateHeader": "8/20/24",
+    "date": "2024-08-20",
+    "rawText": "Joy Division - not for me\n\nDead. 2/23/74. Winterland. Hell yeah\n\nhttps://www.reddit.com/r/gratefuldead/s/URQlJA6Yzp\n\nlol some banter\nBobby: “save your roses towards later cause the ones you’re throwing on stage now are getting trampled”\nJerry: “forget the roses. Save yourselves!”\nOh jerry\n\nDude attics is trying to FUCK me\nIt skipped a 18 minute weather report suite\nInto Stella blue was nice and pretty\nAlso the here comes sunshine is sooooo good\n\nLove a 74 Eyes",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      },
+      {
+        "name": "Bob Weir",
+        "count": 1
+      },
+      {
+        "name": "Joy Division",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1974-02-23",
+        "venue": "Winterland"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Winterland"
+    ],
+    "sentiment": 4,
+    "highlights": [
+      "Jerry: “forget the roses. Save yourselves!”",
+      "Dude attics is trying to FUCK me",
+      "Also the here comes sunshine is sooooo good"
+    ],
+    "wordCount": 74
+  },
+  {
+    "id": 4,
+    "dateHeader": "8/21/24",
+    "date": "2024-08-21",
+    "rawText": "Uhh Pavement? Not bad\n\nBilly. 7/11/21.\n\nTake me out to the ballgame opener. Baseball stadium socially distanced concert woo\n\nTurmoil and tinfoil is great (5:30 min mark)\n\nFreedom set one closer was ethereal\n\nI always think New Country Blues is Red Rocking Chair\n\nTaking water into Reuben’s train was craaaazy. Tons of teases. Mountain jam!\n\nChina cat teases in salt creek\n\nOH YONDER STAAAAAAAAAANDS LITTLE MAGGIE\n(Fav Billy song? Up there)",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Pavement",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2021-07-11"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 10,
+    "highlights": [
+      "Taking water into Reuben’s train was craaaazy. Tons of teases. Mountain jam!",
+      "OH YONDER STAAAAAAAAAANDS LITTLE MAGGIE"
+    ],
+    "wordCount": 71
+  },
+  {
+    "id": 5,
+    "dateHeader": "8/22/24",
+    "date": "2024-08-22",
+    "rawText": "Night 2! 7/12/21\n\nOn the way to Princeton for Merck stuff and to meet sayantan\n\nFire line > ice bridges opener brought the energy\n\nLong Hot Summer Day! Dope song - should find another version\n\nLeftover Salmon 4/20/24? With a willin? Alrighty\nUgh the audio quality sucks\nSkipping towards the end\nMac MILLER COVER\n\nOk I didn’t actually listen to Willin yet",
+    "artists": [
+      {
+        "name": "Leftover Salmon",
+        "count": 1
+      },
+      {
+        "name": "Mac Miller",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Leftover Salmon",
+        "date": "2021-07-12"
+      },
+      {
+        "artist": "Leftover Salmon",
+        "date": "2024-04-20"
+      }
+    ],
+    "songs": [
+      "Fire Line"
+    ],
+    "transitions": [
+      "Fire Line > ice bridges opener brought the energy"
+    ],
+    "venues": [],
+    "sentiment": 5,
+    "highlights": [
+      "Night 2! 7/12/21",
+      "Fire line > ice bridges opener brought the energy",
+      "Long Hot Summer Day! Dope song - should find another version",
+      "Mac MILLER COVER"
+    ],
+    "wordCount": 62
+  },
+  {
+    "id": 6,
+    "dateHeader": "8/23/24",
+    "date": "2024-08-23",
+    "rawText": "9-22-88. MSG. Shakedown opener\n\nOH and the new Billy song is gorgeous. Psychedelic beginning then super pretty. Love it.\nStratosphere Blues > I Believe in You\n\nWowww what a show. Classic.",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "1988-09-22",
+        "venue": "Madison Square Garden"
+      }
+    ],
+    "songs": [
+      "Stratosphere Blues"
+    ],
+    "transitions": [
+      "Stratosphere Blues > I Believe in You"
+    ],
+    "venues": [
+      "Madison Square Garden"
+    ],
+    "sentiment": 4.5,
+    "highlights": [
+      "9-22-88. MSG. Shakedown opener"
+    ],
+    "wordCount": 31
+  },
+  {
+    "id": 7,
+    "dateHeader": "8/26/24",
+    "date": "2024-08-26",
+    "rawText": "So much goose over the weekend in Boston\n\nSummer Billy 2024 boards up on Nugs let’s goooo\n\nWorking back to front. 8/24/24 to start\n\nOh I didn’t realize Be Your Man is on Highway Prayers!\n\nAin’t nothing to me is sooo pretty\n\nCrown of thorns is such a good cover\n\nRuby then am I born to die\ncrazy vocal flex\n\n8/23 next",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Goose",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-08-24"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 3.5,
+    "highlights": [
+      "Summer Billy 2024 boards up on Nugs let’s goooo",
+      "Oh I didn’t realize Be Your Man is on Highway Prayers!"
+    ],
+    "wordCount": 62
+  },
+  {
+    "id": 8,
+    "dateHeader": "8/27/24",
+    "date": "2024-08-27",
+    "rawText": "8/23 was cool\nHighlights:\nCreek > hyacinth house > creek\nBro almost dropped his guitar\nPretty daughterrrrrrr\nFire line > Reuben’s train insane end\n\n8/17/24 today. At the Greek\n\nJarred Walker requested A Robin Built a Nest on Daddy’s Grave. One of his favorites. Me too, Jarred.\n\nCrazy long Be Your Man\n\nSuper jammy overall\n\nBino concert at the Barclays\nOverhyped ngl oops\nStill dope tho",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "2024-08-17"
+      }
+    ],
+    "songs": [
+      "Creek",
+      "Hyacinth House",
+      "Fire Line",
+      "Reuben’S Train Insane End"
+    ],
+    "transitions": [
+      "Creek > Hyacinth House > Creek",
+      "Fire Line > Reuben’S Train Insane End"
+    ],
+    "venues": [
+      "Barclays Center"
+    ],
+    "sentiment": 5,
+    "highlights": [
+      "Pretty daughterrrrrrr",
+      "Fire line > Reuben’s train insane end",
+      "Still dope tho"
+    ],
+    "wordCount": 66
+  },
+  {
+    "id": 9,
+    "dateHeader": "8/28/24",
+    "date": "2024-08-28",
+    "rawText": "4-22-69\n\nThis show fuuuuucks\nPrimal as fuck\n10 min dew song #2 outta nowhere\n\nDoin that rag -> need to dig into that one more\n\nCryptical > drums > the other one > cryptical > death don’t have no mercy\n\nSuch a good show\n\nNext: Mountain grass unit baby. 5/22/24",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "1969-04-22"
+      },
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2024-05-22"
+      }
+    ],
+    "songs": [
+      "Doin That Rag",
+      "Need To Dig Into That One More",
+      "Cryptical",
+      "Drums",
+      "The Other One",
+      "Death Don’T Have No Mercy"
+    ],
+    "transitions": [
+      "Doin That Rag > Need To Dig Into That One More",
+      "Cryptical > Drums > The Other One > Cryptical > Death Don’T Have No Mercy"
+    ],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "This show fuuuuucks"
+    ],
+    "wordCount": 50
+  },
+  {
+    "id": 10,
+    "dateHeader": "8/10/24",
+    "date": "2024-08-10",
+    "rawText": "Billy at THE GORGE\nCool festival set. Basics.\nI want a lumpyyyyy beanpoooole and dirt\n2/3/23 lumpy only.\nGood. Very lumpy.\n\nOnto Billy 8/3/24 (state college, PA)\n\nPSYCHO\nFucking love this song\nGreat long version\n\nLove and Regret intro tease into all time low\nSilly Billy!\nSecond set is great",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 3
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2023-02-03"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2024-08-03"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "The Gorge Amphitheatre"
+    ],
+    "sentiment": 10,
+    "highlights": [
+      "Billy at THE GORGE",
+      "I want a lumpyyyyy beanpoooole and dirt",
+      "Silly Billy!"
+    ],
+    "wordCount": 50
+  },
+  {
+    "id": 11,
+    "dateHeader": "8/30/24",
+    "date": "2024-08-30",
+    "rawText": "Finishing up the second set today\n\nDuuuude the running on empty transition into southern flavor is so good\n\nBreaking up my Billy fix with some Daniel Donato\n\n2/17/24 video on nugs at sweetwater in GA\n\nJessica was sick",
+    "artists": [
+      {
+        "name": "Daniel Donato",
+        "count": 2
+      },
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Daniel Donato",
+        "date": "2024-02-17"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 3,
+    "highlights": [
+      "Duuuude the running on empty transition into southern flavor is so good",
+      "Jessica was sick"
+    ],
+    "wordCount": 38
+  },
+  {
+    "id": 12,
+    "dateHeader": "9/5/24",
+    "date": "2024-09-05",
+    "rawText": "The Band’s Live at Watkins Glen is neither live nor at Watkins glen. Fuck you Capitol records.\n\nAnyway this one is awesome though. Live at the academy of music 1971",
+    "artists": [
+      {
+        "name": "The Band",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [],
+    "wordCount": 30
+  },
+  {
+    "id": 13,
+    "dateHeader": "9/9/24",
+    "date": "2024-09-09",
+    "rawText": "Donato 8/31/24 at levon’s barn\nset 1 closer is cut off :(\n\nDuuuuuude meeting uncle Harvey and Jeff and hearing about their concerts was a trip. Might need to pull up those 1970 Fillmore East dead shows\n\nEggy 8/30/24\ninterior people fucks\nColdplay speed of sound was fun their voice works for it\n\nNeed some Billy. 6/18/21 in OSHKOSH Wisconsin\nif your hairs too long opener!?!? Fuck me",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      },
+      {
+        "name": "Daniel Donato",
+        "count": 1
+      },
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Daniel Donato",
+        "date": "2024-08-31"
+      },
+      {
+        "artist": "Eggy",
+        "date": "2024-08-30"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2021-06-18"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Fillmore East",
+      "Fillmore"
+    ],
+    "sentiment": 4.5,
+    "highlights": [
+      "Duuuuuude meeting uncle Harvey and Jeff and hearing about their concerts was a trip. Might need to pull up those 1970 Fillmore East dead shows",
+      "Need some Billy. 6/18/21 in OSHKOSH Wisconsin",
+      "if your hairs too long opener!?!? Fuck me"
+    ],
+    "wordCount": 68
+  },
+  {
+    "id": 14,
+    "dateHeader": "9/10/24",
+    "date": "2024-09-10",
+    "rawText": "Goose Ting yesterday! Listening today (9/9/24)\n\nGreat great show. Tumble, then organos>myst>organos\n\nTurn on your lovelight closer!\n\nNext up: Bob Weir with John Mayer, 8/8/22 in Livingston Montana\nwowwwwwww\nThe acoustic duo playing is incredible",
+    "artists": [
+      {
+        "name": "Goose",
+        "count": 1
+      },
+      {
+        "name": "Bob Weir",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Goose",
+        "date": "2024-09-09"
+      },
+      {
+        "artist": "Bob Weir",
+        "date": "2022-08-08"
+      }
+    ],
+    "songs": [
+      "Myst",
+      "Organos"
+    ],
+    "transitions": [
+      "Great great show. Tumble, then organos > Myst > Organos"
+    ],
+    "venues": [],
+    "sentiment": 7,
+    "highlights": [
+      "Goose Ting yesterday! Listening today (9/9/24)",
+      "Turn on your lovelight closer!",
+      "wowwwwwww",
+      "The acoustic duo playing is incredible"
+    ],
+    "wordCount": 35
+  },
+  {
+    "id": 15,
+    "dateHeader": "9/11/24",
+    "date": "2024-09-11",
+    "rawText": "Billy Oshkosh night 2 perhaps\n6/19/2021\n\nSitting here in limbo is such a treat\nAdding to the wishlist\n\nNo idea planet caravan was a Black Sabbath cover\nImma listen to that album: Paranoid\nsolid\nDrummer is so good\n\nJust listened to 5/03/69 too. Grateful Dead Listening Guide: Listening Trail - Best AUDs Ever\ncrazy good quality obviously\n\nNext from that list is 8/6/71. Hunter Seamons MTX\nhard to handle classic. Is this the one from fallout from the Phil zone?\nBrokedown Palace was gorgeous. Caught me by surprise in set 1 right after Cumberland blues\nOh boy st Stephen set 2 opener",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      },
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Black Sabbath",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "2021-06-19"
+      },
+      {
+        "artist": "Grateful Dead",
+        "date": "1969-05-03"
+      },
+      {
+        "artist": "Grateful Dead",
+        "date": "1971-08-06"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 5.5,
+    "highlights": [
+      "Next from that list is 8/6/71. Hunter Seamons MTX"
+    ],
+    "wordCount": 102
+  },
+  {
+    "id": 16,
+    "dateHeader": "9/13/24",
+    "date": "2024-09-13",
+    "rawText": "Goose with Julian lage\n\nLittle feat live from neon park\nIt’s good but no Lowell obviously\n\nDonato Ryman? Sure. 3/8/24\n\nAlso - phish brought out jay z like 20 years ago what the fuuuuck",
+    "artists": [
+      {
+        "name": "Goose",
+        "count": 1
+      },
+      {
+        "name": "Daniel Donato",
+        "count": 1
+      },
+      {
+        "name": "Phish",
+        "count": 1
+      },
+      {
+        "name": "Little Feat",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Daniel Donato",
+        "date": "2024-03-08",
+        "venue": "Ryman Auditorium"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Ryman Auditorium"
+    ],
+    "sentiment": 2,
+    "highlights": [
+      "Also - phish brought out jay z like 20 years ago what the fuuuuck"
+    ],
+    "wordCount": 34
+  },
+  {
+    "id": 17,
+    "dateHeader": "9/16/24",
+    "date": "2024-09-16",
+    "rawText": "Joe Cocker: Mad Dogs & Englishmen\n\n9/28/75 from the best AUD list\nhunter seamons MTX\n\nHelp > slip\nThat’s it. Nothing after\nThat’s a first for me I think\nBaby being born backstage! Or maybe right in the pit? Maybe both? They just asked for a doctor\nThis show is so fucking good\nWow wow wow\nBoys were hot and heady\nKing Solomon’s Marbles into NFA\n\n3/23/75 sure\nFirst of only 4 shows in 1975\nRadio broadcast\nApparently it’s a super jazzy jam of the unreleased blues for allah music\nWoahhh…",
+    "artists": [
+      {
+        "name": "Joe Cocker",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Joe Cocker",
+        "date": "1975-09-28"
+      },
+      {
+        "artist": "Joe Cocker",
+        "date": "1975-03-23"
+      }
+    ],
+    "songs": [
+      "Help on the Way",
+      "Slipknot!",
+      "Not Fade Away"
+    ],
+    "transitions": [
+      "Help on the Way > Slipknot!"
+    ],
+    "venues": [],
+    "sentiment": 9,
+    "highlights": [
+      "9/28/75 from the best AUD list",
+      "hunter seamons MTX",
+      "Baby being born backstage! Or maybe right in the pit? Maybe both? They just asked for a doctor",
+      "Wow wow wow",
+      "King Solomon’s Marbles into NFA"
+    ],
+    "wordCount": 91
+  },
+  {
+    "id": 18,
+    "dateHeader": "9/17/24",
+    "date": "2024-09-17",
+    "rawText": "King Gizz soundboards on nugs fuck yes\n8/15/24 at the anthem\nIce V -> the river -> crumbling castle -> was epic. I would’ve went apeshit.\n\nNow wrapping up the 1975 dead shows. This one is 6/17/75 at Winterland for some benefit concert",
+    "artists": [
+      {
+        "name": "King Gizzard",
+        "count": 2
+      },
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "King Gizzard",
+        "date": "2024-08-15",
+        "venue": "The Anthem"
+      },
+      {
+        "artist": "Grateful Dead",
+        "date": "1975-06-17",
+        "venue": "Winterland"
+      }
+    ],
+    "songs": [
+      "Ice V",
+      "The River",
+      "Crumbling Castle"
+    ],
+    "transitions": [
+      "Ice V > The River > Crumbling Castle > was epic. I would’ve went apeshit."
+    ],
+    "venues": [
+      "Winterland",
+      "The Anthem"
+    ],
+    "sentiment": 1,
+    "highlights": [
+      "Ice V -> the river -> crumbling castle -> was epic. I would’ve went apeshit."
+    ],
+    "wordCount": 43
+  },
+  {
+    "id": 19,
+    "dateHeader": "9/20/24",
+    "date": "2024-09-20",
+    "rawText": "Been listening to the gizz shows - fire\nHaven’t heard a silver chord synth section yet though. I’m on night 2 of Forrest hills\n\nNew mountain grass unit EP is dope good for them. Boy do they need a live album though\n\nDuke’78 official release!",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      },
+      {
+        "name": "King Gizzard",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2.5,
+    "highlights": [
+      "Been listening to the gizz shows - fire",
+      "New mountain grass unit EP is dope good for them. Boy do they need a live album though",
+      "Duke’78 official release!"
+    ],
+    "wordCount": 45
+  },
+  {
+    "id": 20,
+    "dateHeader": "9/24/24",
+    "date": "2024-09-24",
+    "rawText": "Daniel Donato 9/5/2024",
+    "artists": [
+      {
+        "name": "Daniel Donato",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Daniel Donato",
+        "date": "2024-09-05"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 21,
+    "dateHeader": "9/25/24",
+    "date": "2024-09-25",
+    "rawText": "Need some billeh\n3/16/23. N1 of a 3 night stay in Cincinnati\nFire Line was sick\nBilly in the Lowground\nLittle fiddle diddy\nReady for times to get better\ninfectious riff\nSo so good\nBangerrrrr\nCrowd requests at the end was fun\nCouple murder ballads\n\nGoose covered WS Walcott Medicine show wowie\n\n5/13/83 from the aud list\nGreek Theatre",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Goose",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2023-03-16"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "1983-05-13"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Greek Theatre"
+    ],
+    "sentiment": 4,
+    "highlights": [
+      "Fire Line was sick",
+      "Bangerrrrr"
+    ],
+    "wordCount": 59
+  },
+  {
+    "id": 22,
+    "dateHeader": "9/30/24",
+    "date": "2024-09-30",
+    "rawText": "Weekend: tedeschi trucks band. Liz reeeeeeeeed!\n\nRenewal happened this weekend but Billy strings had his kid’s birth so it was a Billy-less festival. I need those damn MGU + Billy’s band soundboards. Now.\n\nGonna N2 of the Billy run above\nELITE while I’m waiting here jams",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 5
+      },
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      },
+      {
+        "name": "Tedeschi Trucks Band",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 5.5,
+    "highlights": [
+      "Weekend: tedeschi trucks band. Liz reeeeeeeeed!",
+      "Renewal happened this weekend but Billy strings had his kid’s birth so it was a Billy-less festival. I need those damn MGU + Billy’s band soundboards. Now.",
+      "ELITE while I’m waiting here jams"
+    ],
+    "wordCount": 46
+  },
+  {
+    "id": 23,
+    "dateHeader": "10/1/24",
+    "date": "2024-10-01",
+    "rawText": "Happy October\nBilly N3 in Cincinnati today. 3/18/23\nfirst ever cabin song\nThe intro of on the line > ruby then a 10 min doin things right was awesome\n\n3/14/90 dead at landover\nfeel like a stranger was hotttt\nMemphis Blues Again is sick. I swear I’ve heard it somewhere before\nI just got let it grow’d",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2023-03-18"
+      },
+      {
+        "artist": "Grateful Dead",
+        "date": "1990-03-14"
+      }
+    ],
+    "songs": [
+      "The Intro Of On The Line",
+      "Ruby Then A 10 Min Doin Things Right Was Awesome"
+    ],
+    "transitions": [
+      "The Intro Of On The Line > Ruby Then A 10 Min Doin Things Right Was Awesome"
+    ],
+    "venues": [],
+    "sentiment": 4,
+    "highlights": [
+      "feel like a stranger was hotttt",
+      "Memphis Blues Again is sick. I swear I’ve heard it somewhere before"
+    ],
+    "wordCount": 57
+  },
+  {
+    "id": 24,
+    "dateHeader": "10/2/24",
+    "date": "2024-10-02",
+    "rawText": "Ok why is Rattlesnake Milk kinda sick\nSkinny Dennis in November oooooo\n\nSturgill Simpson, Santa Barbara 9/15/24\n\nHe started this show saying\n“I don’t know what kind of bands you guys are used to seeing. But this band came to play music; we start on time. Spread the word”\n\nUnbelievable show. What the fuck. I need to go to forest hills and sell my caps tix",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 2
+      },
+      {
+        "name": "Rattlesnake Milk",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2024-09-15"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Forest Hills Stadium",
+      "Skinny Dennis"
+    ],
+    "sentiment": 4,
+    "highlights": [
+      "Ok why is Rattlesnake Milk kinda sick",
+      "Skinny Dennis in November oooooo"
+    ],
+    "wordCount": 66
+  },
+  {
+    "id": 25,
+    "dateHeader": "10/6/24",
+    "date": "2024-10-06",
+    "rawText": "Gonna listen to Sturgill AKA Johnny Blue Skies’ new album",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 2
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "Gonna listen to Sturgill AKA Johnny Blue Skies’ new album"
+    ],
+    "wordCount": 10
+  },
+  {
+    "id": 26,
+    "dateHeader": "10/8/24",
+    "date": "2024-10-08",
+    "rawText": "Pink Floyd time after they sold the catalog to Sony\n\nListened to Animals\n\nThen Yonder Mountain String Band doing Animals\n\nAnimals is soooooo goooooood",
+    "artists": [
+      {
+        "name": "Yonder Mountain String Band",
+        "count": 1
+      },
+      {
+        "name": "Pink Floyd",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 4,
+    "highlights": [
+      "Animals is soooooo goooooood"
+    ],
+    "wordCount": 24
+  },
+  {
+    "id": 27,
+    "dateHeader": "10/9/24",
+    "date": "2024-10-09",
+    "rawText": "Daniel Donato 9/29/24\n\nDead 4/17/69. Supposed to be a fire st stephen\nSt Stephen > I know it’s a sin > St Stephen",
+    "artists": [
+      {
+        "name": "Daniel Donato",
+        "count": 2
+      },
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Daniel Donato",
+        "date": "2024-09-29"
+      },
+      {
+        "artist": "Grateful Dead",
+        "date": "1969-04-17"
+      }
+    ],
+    "songs": [
+      "St Stephen"
+    ],
+    "transitions": [
+      "St Stephen > I know it’s a sin > St Stephen"
+    ],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "Dead 4/17/69. Supposed to be a fire st stephen"
+    ],
+    "wordCount": 23
+  },
+  {
+    "id": 28,
+    "dateHeader": "10/10/24",
+    "date": "2024-10-10",
+    "rawText": "America - America\nAmerica - Homecoming\n\nWatching 10/4/24 Billy\nfirst show as a dad\nAnd he brought out his dad terry\nEyes sweating",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-10-04"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 23
+  },
+  {
+    "id": 29,
+    "dateHeader": "10/11/24",
+    "date": "2024-10-11",
+    "rawText": "Listened to highway prayers on vinyl. Sounded amazing\n\n11/29/22. Could listen to this Europe run\nAwesome show\nSlewfoooooot\nAnd some of the classics\nok actually an insane setlist. What.\nEnd of the Rainbow\nRed daisy, nobody’s love is like mine, if your hairs too long, rank stranger, the train that carried my girl from town, slow train\n\nApparently Pulisic scored in the World Cup in the middle of Heartbeat of America",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "2022-11-29"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 6,
+    "highlights": [
+      "Slewfoooooot",
+      "ok actually an insane setlist. What."
+    ],
+    "wordCount": 71
+  },
+  {
+    "id": 30,
+    "dateHeader": "10/14/24",
+    "date": "2024-10-14",
+    "rawText": "Old and in the way. Complete boarding house shows. Yes.\n\nI forgot i was listening to Billy’s 2022 Europe run. I’ll keep that up. 11/30/22 next from Copenhagen\ndrifter’s escape is so sick",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Old and in the Way",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2022-11-30"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "drifter’s escape is so sick"
+    ],
+    "wordCount": 33
+  },
+  {
+    "id": 31,
+    "dateHeader": "10/15/24",
+    "date": "2024-10-15",
+    "rawText": "Jarrod Walker’s middle name is Denmark\n\nDaniel Donato 10.10.24 MACON, GA\nJessica\nI shall be released",
+    "artists": [
+      {
+        "name": "Daniel Donato",
+        "count": 2
+      },
+      {
+        "name": "Jarrod Walker",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Daniel Donato",
+        "date": "2024-10-10"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "Daniel Donato 10.10.24 MACON, GA"
+    ],
+    "wordCount": 16
+  },
+  {
+    "id": 32,
+    "dateHeader": "10/16/24",
+    "date": "2024-10-16",
+    "rawText": "Leftover Salmon 9/13/24\n\nBilly strings next Europe show. (12/1/22 in Stockholm, Sweden)\nproposal!",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Leftover Salmon",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Leftover Salmon",
+        "date": "2024-09-13"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2022-12-01"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0.5,
+    "highlights": [
+      "proposal!"
+    ],
+    "wordCount": 13
+  },
+  {
+    "id": 33,
+    "dateHeader": "10/17/24",
+    "date": "2024-10-17",
+    "rawText": "12/3/33 in Berlin\nPEAR TREE\nEnd of set 1 was dope\nBrain damage , fire line, Reuben",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "2033-12-03"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 5,
+    "highlights": [
+      "End of set 1 was dope",
+      "Brain damage , fire line, Reuben"
+    ],
+    "wordCount": 17
+  },
+  {
+    "id": 34,
+    "dateHeader": "10/18/24",
+    "date": "2024-10-18",
+    "rawText": "EMD was so sick. David Dawg!\n\nShe makes my love come rolling down. So pretty\n\nThe encore of that show was awesome. Single mic stuff, pretty songs. Rabbit in a Log\n\nNext up: Amsterdam. 12/4/2022\n\nPsycho AND My Alice! Murder.\n\nBound to ride. Is. So. Fucking. Good.",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "2022-12-04"
+      }
+    ],
+    "songs": [
+      "Eat My Dust"
+    ],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 7,
+    "highlights": [
+      "EMD was so sick. David Dawg!",
+      "Psycho AND My Alice! Murder."
+    ],
+    "wordCount": 47
+  },
+  {
+    "id": 35,
+    "dateHeader": "10/22/24",
+    "date": "2024-10-22",
+    "rawText": "12/5/22 in Cologne\nback on the mf train\nBro forgot the words to The Likes of Me lol\nBilly’s earlobe looks like Florida??? Lol\n\nEggy 10/12/24? Sure\nbuying time > birdland > buying time\n\nBilly’s show N1 in Huntsville is literally a perfect setlist. So insane. Unfair. Also leftover salmon sat in N2",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Eggy",
+        "count": 1
+      },
+      {
+        "name": "Leftover Salmon",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2022-12-05"
+      },
+      {
+        "artist": "Eggy",
+        "date": "2024-10-12"
+      }
+    ],
+    "songs": [
+      "Buying Time",
+      "Birdland"
+    ],
+    "transitions": [
+      "Buying Time > Birdland > Buying Time"
+    ],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "Billy’s show N1 in Huntsville is literally a perfect setlist. So insane. Unfair. Also leftover salmon sat in N2"
+    ],
+    "wordCount": 53
+  },
+  {
+    "id": 36,
+    "dateHeader": "10/23/22",
+    "date": "2022-10-23",
+    "rawText": "Goose Troubadour. Overhyped. Meh.\n\nJRAD Acoustic set 8/11/23\nok this was pretty sick\nBox of rain onward\nHelp > slip > Franklin\nFull terrapin suite",
+    "artists": [
+      {
+        "name": "Goose",
+        "count": 1
+      },
+      {
+        "name": "JRAD",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "JRAD",
+        "date": "2023-08-11"
+      }
+    ],
+    "songs": [
+      "Help on the Way",
+      "Slipknot!",
+      "Franklin's Tower"
+    ],
+    "transitions": [
+      "Help on the Way > Slipknot! > Franklin's Tower"
+    ],
+    "venues": [],
+    "sentiment": 0.5,
+    "highlights": [
+      "JRAD Acoustic set 8/11/23",
+      "ok this was pretty sick"
+    ],
+    "wordCount": 25
+  },
+  {
+    "id": 37,
+    "dateHeader": "10/29/24",
+    "date": "2024-10-29",
+    "rawText": "Chromakopia is kinda mid\n\nListening to the last ever Allman bros show (10/28/14)\n\nFucking rest in peace Phil. Damn.\n\nGonna listen to all the tribute shows and then need some Phil bombs\n\nKitchen dwellers 10/25/24. Good.\n\nEnd of the Goose 10/25/24 show.\ncold rain and snow was sick\nBrokedown palace phenomenal too\n\nDead. 6/14/76\noh I’ve definitely listened to this show before",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      },
+      {
+        "name": "Goose",
+        "count": 1
+      },
+      {
+        "name": "Kitchen Dwellers",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "2014-10-28"
+      },
+      {
+        "artist": "Kitchen Dwellers",
+        "date": "2024-10-25"
+      },
+      {
+        "artist": "Goose",
+        "date": "2024-10-25"
+      },
+      {
+        "artist": "Grateful Dead",
+        "date": "1976-06-14"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "cold rain and snow was sick"
+    ],
+    "wordCount": 62
+  },
+  {
+    "id": 38,
+    "dateHeader": "10/31/24",
+    "date": "2024-10-31",
+    "rawText": "MGU 8/8/24\nthey’re so good\nChicken in the corn!\n\nWe’re going to Soulshine fuck yessssss\n\nPhish 10/31/94. Beatles white album.\n\nWatching the Billy Halloween show\ndressed as convicts and opened with Richard petty",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      },
+      {
+        "name": "Phish",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2024-08-08"
+      },
+      {
+        "artist": "Phish",
+        "date": "1994-10-31"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 4,
+    "highlights": [
+      "MGU 8/8/24",
+      "Chicken in the corn!",
+      "We’re going to Soulshine fuck yessssss"
+    ],
+    "wordCount": 33
+  },
+  {
+    "id": 39,
+    "dateHeader": "11/1/24",
+    "date": "2024-11-01",
+    "rawText": "6/22/74\nPhil bombs.\nDew, eyes highlight\nCrazy PITB too\n\nBob weir show at the cap",
+    "artists": [
+      {
+        "name": "Bob Weir",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Bob Weir",
+        "date": "1974-06-22"
+      }
+    ],
+    "songs": [
+      "Playing in the Band"
+    ],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2.5,
+    "highlights": [
+      "Crazy PITB too"
+    ],
+    "wordCount": 15
+  },
+  {
+    "id": 40,
+    "dateHeader": "11/4/24",
+    "date": "2024-11-04",
+    "rawText": "12/12/23 Bob weir at the cap\nThis run is sick\n\nNew Leftover Salmon boards to listen to :)",
+    "artists": [
+      {
+        "name": "Leftover Salmon",
+        "count": 1
+      },
+      {
+        "name": "Bob Weir",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Bob Weir",
+        "date": "2023-12-12"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "This run is sick"
+    ],
+    "wordCount": 18
+  },
+  {
+    "id": 41,
+    "dateHeader": "10/9/24",
+    "date": "2024-10-09",
+    "rawText": "Great",
+    "artists": [],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [],
+    "wordCount": 1
+  },
+  {
+    "id": 42,
+    "dateHeader": "11/5/2024",
+    "date": "2024-11-05",
+    "rawText": "10/19/2024 leftover salmon\nwith Billy\n\nContinuing the Bob weir and wolfbros cap run\nAccidentally skipped the 14th, listening to the 15th\nNvm 14th doesn’t exist lol\nEyes > what’s going on > eyes\nsick\n\n16th next\nterrapin. Elite.\nJack straw high energy\nUJB>supplication>UJB a treat",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Leftover Salmon",
+        "count": 1
+      },
+      {
+        "name": "Bob Weir",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Leftover Salmon",
+        "date": "2024-10-19"
+      }
+    ],
+    "songs": [
+      "Eyes",
+      "What’S Going On",
+      "UJB",
+      "Supplication",
+      "UJB A Treat",
+      "Uncle John's Band"
+    ],
+    "transitions": [
+      "Eyes > What’S Going On > Eyes",
+      "UJB > Supplication > UJB A Treat"
+    ],
+    "venues": [],
+    "sentiment": 4,
+    "highlights": [
+      "UJB>supplication>UJB a treat"
+    ],
+    "wordCount": 45
+  },
+  {
+    "id": 43,
+    "dateHeader": "11/11/2024",
+    "date": "2024-11-11",
+    "rawText": "Billy 5/25/2024\nepic setlist\nMaybe my fav lumpy\n\nClosing out the Bob shows. 12/17/23\nmy brother Esau AND Samson and Delilah. Dad would love it\nGorgeous Weather report suite. Particularly the orchestral intro\nShakedownnnn\n>Help on the way > slip > franklins\nDew closer was emotional\nMight be best show of the run",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-05-25"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2023-12-17"
+      }
+    ],
+    "songs": [
+      "Help On The Way",
+      "Slipknot!",
+      "Franklin's Tower"
+    ],
+    "transitions": [
+      "Help On The Way > Slipknot! > Franklin's Tower"
+    ],
+    "venues": [],
+    "sentiment": 8.5,
+    "highlights": [
+      "epic setlist",
+      "my brother Esau AND Samson and Delilah. Dad would love it",
+      "Shakedownnnn"
+    ],
+    "wordCount": 53
+  },
+  {
+    "id": 44,
+    "dateHeader": "11/13/2024",
+    "date": "2024-11-13",
+    "rawText": "6/22/73\nholy shit\nBox of rain RIP Phil\nSpeaking of Phil. Love how prominent he is in the mix.\nBird song\nChina>rider\nQuick greatest story ever told",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "1973-06-22"
+      }
+    ],
+    "songs": [
+      "China",
+      "I Know You Rider"
+    ],
+    "transitions": [
+      "China > I Know You Rider"
+    ],
+    "venues": [],
+    "sentiment": 3.5,
+    "highlights": [
+      "holy shit",
+      "Box of rain RIP Phil"
+    ],
+    "wordCount": 27
+  },
+  {
+    "id": 45,
+    "dateHeader": "11/19/24",
+    "date": "2024-11-19",
+    "rawText": "Sturgill Philly shows x2\n\nDead 4/1/84\nawesome\n\nBilly 12/7/22 in London, carrying on with Europe\nleaving London is so pretty\n\nAlso listened to another Billy show on the flight here. Not sure wha",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      },
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1984-04-01"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2022-12-07"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [],
+    "wordCount": 33
+  },
+  {
+    "id": 46,
+    "dateHeader": "11/20/2024",
+    "date": "2024-11-20",
+    "rawText": "Sturgill DC 11/18/24",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2024-11-18"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 47,
+    "dateHeader": "11/21/2024",
+    "date": "2024-11-21",
+    "rawText": "Dead 4/15/83\n\nSturgill Toronto 11/20/2024",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      },
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1983-04-15"
+      },
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2024-11-20"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 48,
+    "dateHeader": "11/25/2024",
+    "date": "2024-11-25",
+    "rawText": "Billy fall soundboards finally\n10/4/24 Pine Knob\nBig River for River!\nPyramid > MMATC was ripping\n\n10/5/25 pine knob",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-10-04"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-10-05"
+      }
+    ],
+    "songs": [
+      "Pyramid",
+      "MMATC Was Ripping",
+      "Meet Me at the Creek"
+    ],
+    "transitions": [
+      "Pyramid > MMATC Was Ripping"
+    ],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "Big River for River!",
+      "Pyramid > MMATC was ripping"
+    ],
+    "wordCount": 19
+  },
+  {
+    "id": 49,
+    "dateHeader": "11/26/2024",
+    "date": "2024-11-26",
+    "rawText": "Watched some Soulshine last night. Epic.\n\n5/22/77 today. Pembroke Pines. One of my faves. Looking for a show to send to Keegan\n\nBack to 10/5\nlittle Maggie yell holy shit haha\n\n10/11/2024 Indianapolis",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "1977-05-22"
+      },
+      {
+        "artist": "Unknown",
+        "date": "2024-10-11"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "Watched some Soulshine last night. Epic.",
+      "little Maggie yell holy shit haha"
+    ],
+    "wordCount": 33
+  },
+  {
+    "id": 50,
+    "dateHeader": "12/2/2024",
+    "date": "2024-12-02",
+    "rawText": "Billy Strings 12/21/2019 String the Halls\nLiz Reed\nFirst time playing with Daniel Donato. Up on Cripple Creek!\n\nSturgill 11/24/24 Boston",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Daniel Donato",
+        "count": 2
+      },
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2019-12-21"
+      },
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2024-11-24"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0.5,
+    "highlights": [
+      "First time playing with Daniel Donato. Up on Cripple Creek!"
+    ],
+    "wordCount": 21
+  },
+  {
+    "id": 51,
+    "dateHeader": "12/3/2024",
+    "date": "2024-12-03",
+    "rawText": "Billy strings 10/12/2024 Indianapolis\ndrifter’s escape is phenomenal\nHe’s gotten better at playing Escanaba lol\nHome of the red fox jam is epic",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-10-12"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "Home of the red fox jam is epic"
+    ],
+    "wordCount": 23
+  },
+  {
+    "id": 52,
+    "dateHeader": "12/4/2024",
+    "date": "2024-12-04",
+    "rawText": "10/18/2024 Billy strings. Huntsville, Alabama\nlumpyyyyyy\nThis might be the show I got pissed I missed cause the setlist is perfect\nAway from the Mire crowd mayhem straight into Am I Born to Die is masterful stuff.\nNutty Creek",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-10-18"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 3,
+    "highlights": [
+      "lumpyyyyyy"
+    ],
+    "wordCount": 39
+  },
+  {
+    "id": 53,
+    "dateHeader": "12/6/2024",
+    "date": "2024-12-06",
+    "rawText": "David Dawg.\nHowlin Rain\n\nBilly 10/19/2024\nleftover salmon sit in was great",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Leftover Salmon",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-10-19"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [],
+    "wordCount": 12
+  },
+  {
+    "id": 54,
+    "dateHeader": "12/9/2024",
+    "date": "2024-12-09",
+    "rawText": "Billy 10/31/2024\n\n11/1/2024, Set 2. I streamed Set 1 live when Dad was there!\nBaltimore Johnny is sick",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-10-31"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2024-11-01"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "11/1/2024, Set 2. I streamed Set 1 live when Dad was there!",
+      "Baltimore Johnny is sick"
+    ],
+    "wordCount": 18
+  },
+  {
+    "id": 55,
+    "dateHeader": "12/11/2024",
+    "date": "2024-12-11",
+    "rawText": "12/6/2024 Billy, in Memphis\n\n10/20/84 Dead. Syracuse\ngrimy\nShakedown.",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-12-06"
+      },
+      {
+        "artist": "Grateful Dead",
+        "date": "1984-10-20"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 9
+  },
+  {
+    "id": 56,
+    "dateHeader": "12/12/2024",
+    "date": "2024-12-12",
+    "rawText": "12/18/73 Dead. Tampa\nWeir’s U-boat story…?\nStepping on flowers\nThe end is insane\nLove the eyes",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1973-12-18"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "The end is insane"
+    ],
+    "wordCount": 16
+  },
+  {
+    "id": 57,
+    "dateHeader": "12/13/2024",
+    "date": "2024-12-13",
+    "rawText": "12/7/2024 Billy in Memphis N2",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-12-07"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 58,
+    "dateHeader": "12/14/2024",
+    "date": "2024-12-14",
+    "rawText": "12/10/2024 Billy\nhellbender transition into doin it right fuuuucks\nBro the switch from acoustic into the electric pedal in doin it right is insane",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-12-10"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 3,
+    "highlights": [
+      "hellbender transition into doin it right fuuuucks",
+      "Bro the switch from acoustic into the electric pedal in doin it right is insane"
+    ],
+    "wordCount": 24
+  },
+  {
+    "id": 59,
+    "dateHeader": "12/16/2024",
+    "date": "2024-12-16",
+    "rawText": "6/23/90. Dead. U of Oregon.",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1990-06-23"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 60,
+    "dateHeader": "12/18/2024",
+    "date": "2024-12-18",
+    "rawText": "6/23/90. Little Feat!\n\n12/12/24 Billy strings in Fort Worth",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Little Feat",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Little Feat",
+        "date": "1990-06-23"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2024-12-12"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0.5,
+    "highlights": [
+      "6/23/90. Little Feat!"
+    ],
+    "wordCount": 9
+  },
+  {
+    "id": 61,
+    "dateHeader": "12/20/2024",
+    "date": "2024-12-20",
+    "rawText": "11/10/24 Mountain Grass Unit\n\n6/25/22 Billy\nRocky raccoon\nErnest t grass > drifter’s escape\n\n12/13/24 Billy\nold timey show\nReal cool",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2024-11-10"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2022-06-25"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2024-12-13"
+      }
+    ],
+    "songs": [
+      "Ernest T Grass",
+      "Drifter’S Escape"
+    ],
+    "transitions": [
+      "Ernest T Grass > Drifter’S Escape"
+    ],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 21
+  },
+  {
+    "id": 62,
+    "dateHeader": "12/29/24",
+    "date": "2024-12-29",
+    "rawText": "12/14/24 Billy\nalternative My Alice intro\nDope show of modern Billy\nCombined with 12/13, what a combo",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-12-14"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "Dope show of modern Billy"
+    ],
+    "wordCount": 17
+  },
+  {
+    "id": 63,
+    "dateHeader": "12/30/24",
+    "date": "2024-12-30",
+    "rawText": "12/10/71 Dead\nThe Other One >\nSitting on Top of the World >\nThe Other One\nWtf\n\nPhish concert MSG",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      },
+      {
+        "name": "Phish",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1971-12-10"
+      }
+    ],
+    "songs": [
+      "The Other One",
+      "Sitting On Top Of The World"
+    ],
+    "transitions": [],
+    "venues": [
+      "Madison Square Garden"
+    ],
+    "sentiment": 1.5,
+    "highlights": [
+      "Phish concert MSG"
+    ],
+    "wordCount": 20
+  },
+  {
+    "id": 64,
+    "dateHeader": "12/31/24",
+    "date": "2024-12-31",
+    "rawText": "Finishing up Billy 12/29",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 4
+  },
+  {
+    "id": 65,
+    "dateHeader": "1/1/25",
+    "date": "2025-01-01",
+    "rawText": "Relistened to Phish 12/30\n\nAnd started 12/31/86 Dead",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      },
+      {
+        "name": "Phish",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1986-12-31"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 8
+  },
+  {
+    "id": 66,
+    "dateHeader": "1/2/25",
+    "date": "2025-01-02",
+    "rawText": "Finished 12/31/86\n\nToday: 12/30 Billy strings\nso so good",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "1986-12-31"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 9
+  },
+  {
+    "id": 67,
+    "dateHeader": "1/3/25",
+    "date": "2025-01-03",
+    "rawText": "1/12/24 Bob weir and wolf bros\n\n(1/5/25) and (1/6/25)\n\n\n12/27/24 Eggy Buffalo\njumping Jack flash > west LA fadeaway unreal jam\nDreidel dreidel dreidel\n\n12/28/24 eggy\n\n12/29/24 eggy",
+    "artists": [
+      {
+        "name": "Eggy",
+        "count": 3
+      },
+      {
+        "name": "Bob Weir",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Bob Weir",
+        "date": "2024-01-12"
+      },
+      {
+        "artist": "Eggy",
+        "date": "2025-01-05"
+      },
+      {
+        "artist": "Eggy",
+        "date": "2024-12-27"
+      },
+      {
+        "artist": "Eggy",
+        "date": "2024-12-28"
+      },
+      {
+        "artist": "Eggy",
+        "date": "2024-12-29"
+      }
+    ],
+    "songs": [
+      "Jumping Jack Flash",
+      "West LA Fadeaway Unreal Jam"
+    ],
+    "transitions": [
+      "Jumping Jack Flash > West LA Fadeaway Unreal Jam"
+    ],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "jumping Jack flash > west LA fadeaway unreal jam"
+    ],
+    "wordCount": 28
+  },
+  {
+    "id": 68,
+    "dateHeader": "1/7/25",
+    "date": "2025-01-07",
+    "rawText": "12/31/24 eggy\nterrapin to start the new year… wow",
+    "artists": [
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Eggy",
+        "date": "2024-12-31"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "terrapin to start the new year… wow"
+    ],
+    "wordCount": 9
+  },
+  {
+    "id": 69,
+    "dateHeader": "1/8/25",
+    "date": "2025-01-08",
+    "rawText": "12/30/24 leftover salmon",
+    "artists": [
+      {
+        "name": "Leftover Salmon",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Leftover Salmon",
+        "date": "2024-12-30"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 70,
+    "dateHeader": "1/9/25",
+    "date": "2025-01-09",
+    "rawText": "12/31/24 leftover salmon\n\nWaiting for Columbus live version\n\nPhish waiting for Columbus 10/31/2010",
+    "artists": [
+      {
+        "name": "Leftover Salmon",
+        "count": 1
+      },
+      {
+        "name": "Phish",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Leftover Salmon",
+        "date": "2024-12-31"
+      },
+      {
+        "artist": "Phish",
+        "date": "2010-10-31"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 13
+  },
+  {
+    "id": 71,
+    "dateHeader": "1/10/25",
+    "date": "2025-01-10",
+    "rawText": "10/12/68 Dead\nholy shit\nSt Stephen > the eleven\n\n2/18/71 Dead at the Capitol Theater\nfive debuts\nBeautiful jam during DS>wharf rat\nLast show with Mickey til 84",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1968-10-12"
+      },
+      {
+        "artist": "Grateful Dead",
+        "date": "1971-02-18"
+      }
+    ],
+    "songs": [
+      "St Stephen",
+      "The Eleven",
+      "Beautiful Jam During DS",
+      "Wharf Rat",
+      "Dark Star"
+    ],
+    "transitions": [
+      "St Stephen > The Eleven",
+      "Beautiful Jam During DS > Wharf Rat"
+    ],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "holy shit"
+    ],
+    "wordCount": 28
+  },
+  {
+    "id": 72,
+    "dateHeader": "1/12/25",
+    "date": "2025-01-12",
+    "rawText": "2/19/71 dead\nBird Song debut\nEasy Wind is sick\nDark Hollow!",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1971-02-19"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "Easy Wind is sick",
+      "Dark Hollow!"
+    ],
+    "wordCount": 11
+  },
+  {
+    "id": 73,
+    "dateHeader": "1/13/25",
+    "date": "2025-01-13",
+    "rawText": "2/20/71 Dead\nhungover",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1971-02-20"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 74,
+    "dateHeader": "1/14/25",
+    "date": "2025-01-14",
+    "rawText": "1/10/25 Dead Ahead",
+    "artists": [
+      {
+        "name": "Dead Ahead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Dead Ahead",
+        "date": "2025-01-10"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 75,
+    "dateHeader": "1/15/25",
+    "date": "2025-01-15",
+    "rawText": "1/11/25 Sturgill at Dead Ahead",
+    "artists": [
+      {
+        "name": "Dead Ahead",
+        "count": 1
+      },
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Dead Ahead",
+        "date": "2025-01-11"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 76,
+    "dateHeader": "1/21/25",
+    "date": "2025-01-21",
+    "rawText": "1967, the doors at the matrix\n\n9/20/24 Sturgill at the gorge",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      },
+      {
+        "name": "The Doors",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2024-09-20",
+        "venue": "The Gorge Amphitheatre"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "The Gorge Amphitheatre"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 11
+  },
+  {
+    "id": 77,
+    "dateHeader": "1/23/25",
+    "date": "2025-01-23",
+    "rawText": "4/16/78 Dead in Huntington WV\n\n1/24/20 Billy in New Orleans",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1978-04-16"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2020-01-24"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 10
+  },
+  {
+    "id": 78,
+    "dateHeader": "1/25/25",
+    "date": "2025-01-25",
+    "rawText": "Skiing :)\nDicks picks 25\n5/10/78 and 5/11/78\nlet it grow\nStella blue",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "1978-05-10"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 13
+  },
+  {
+    "id": 79,
+    "dateHeader": "1/27/25",
+    "date": "2025-01-27",
+    "rawText": "Billy 1/24/25, Denver\nlikes of me > pyramid country always fucks\nEat. My. Dust.\nRecency bias but set 1 is unbelievably good\nIndiana jones\n\n\nSturgill 11/15/24 Hampton coliseum",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-01-24"
+      },
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2024-11-15",
+        "venue": "Hampton Coliseum"
+      }
+    ],
+    "songs": [
+      "Likes Of Me",
+      "Pyramid Country Always Fucks"
+    ],
+    "transitions": [
+      "Likes Of Me > Pyramid Country Always Fucks"
+    ],
+    "venues": [
+      "Hampton Coliseum"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 28
+  },
+  {
+    "id": 80,
+    "dateHeader": "1/28/25",
+    "date": "2025-01-28",
+    "rawText": "Billy 1/25/25\nwait a minute",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-01-25"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 81,
+    "dateHeader": "1/29/25",
+    "date": "2025-01-29",
+    "rawText": "Dead 9/18/87\nFire show beginning to end\nTerrapin and shakedown\nGreat bird song\nEverything after space is unreal\nWatchtower\nUnreal Dew\nGood lovin > la bamba > good lovin\n\nGotta listen to the next night\nAnd b man’s recs",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1987-09-18"
+      }
+    ],
+    "songs": [
+      "Good Lovin",
+      "La Bamba"
+    ],
+    "transitions": [
+      "Good Lovin > La Bamba > Good Lovin"
+    ],
+    "venues": [],
+    "sentiment": 4,
+    "highlights": [
+      "Fire show beginning to end",
+      "Everything after space is unreal",
+      "Unreal Dew"
+    ],
+    "wordCount": 39
+  },
+  {
+    "id": 82,
+    "dateHeader": "1/31/25",
+    "date": "2025-01-31",
+    "rawText": "Dead 9/19/87\nWe want Phil!\nMaggie’s Farm and Black Peter are the highlights\nAnd crazy fingers > UJB > PITB\n\nBilly 1/26/25",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1987-09-19"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-01-26"
+      }
+    ],
+    "songs": [
+      "UJB",
+      "PITB",
+      "Playing in the Band",
+      "Uncle John's Band"
+    ],
+    "transitions": [
+      "And crazy fingers > UJB > PITB"
+    ],
+    "venues": [],
+    "sentiment": 4.5,
+    "highlights": [
+      "We want Phil!",
+      "And crazy fingers > UJB > PITB"
+    ],
+    "wordCount": 22
+  },
+  {
+    "id": 83,
+    "dateHeader": "2/3/25",
+    "date": "2025-02-03",
+    "rawText": "4/02/87 at the centrum, Worcester mass\nScarlett > Fire\n87 Black Peter’s are unreal\n\nDead Ahead 1/12/25\nset 2 beginning acoustic with Sturgill and Bobby is so cool\n\nABB 7/26/03 Pittsburgh",
+    "artists": [
+      {
+        "name": "Dead Ahead",
+        "count": 1
+      },
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      },
+      {
+        "name": "Bob Weir",
+        "count": 1
+      },
+      {
+        "name": "Allman Brothers Band",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Dead Ahead",
+        "date": "1987-04-02"
+      },
+      {
+        "artist": "Dead Ahead",
+        "date": "2025-01-12"
+      },
+      {
+        "artist": "Allman Brothers Band",
+        "date": "2003-07-26"
+      }
+    ],
+    "songs": [
+      "Scarlet Begonias",
+      "Fire on the Mountain"
+    ],
+    "transitions": [
+      "Scarlet Begonias > Fire on the Mountain"
+    ],
+    "venues": [],
+    "sentiment": 3.5,
+    "highlights": [
+      "Scarlett > Fire",
+      "87 Black Peter’s are unreal",
+      "ABB 7/26/03 Pittsburgh"
+    ],
+    "wordCount": 31
+  },
+  {
+    "id": 84,
+    "dateHeader": "2/4/25",
+    "date": "2025-02-04",
+    "rawText": "Dead 9/2/83\n\nABB 8/2/03",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      },
+      {
+        "name": "Allman Brothers Band",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1983-09-02"
+      },
+      {
+        "artist": "Allman Brothers Band",
+        "date": "2003-08-02"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "ABB 8/2/03"
+    ],
+    "wordCount": 4
+  },
+  {
+    "id": 85,
+    "dateHeader": "2/5/25",
+    "date": "2025-02-05",
+    "rawText": "Dead ahead 1/13/25",
+    "artists": [
+      {
+        "name": "Dead Ahead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Dead Ahead",
+        "date": "2025-01-13"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 86,
+    "dateHeader": "2/6/25",
+    "date": "2025-02-06",
+    "rawText": "King Giz 8/25/24 Newport KY\n\nCouch tour Billy 2/6/25 asheville",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2024-08-25"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-02-06"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 10
+  },
+  {
+    "id": 87,
+    "dateHeader": "2/9/25",
+    "date": "2025-02-09",
+    "rawText": "Eggy 2/5/25 unfinished at High Noon\nskipping to Skin it Back\n\nBilly 2/6/25 again\nGRITS jam in 7 weeks in county\n\n2/7/25 Eggy, Madison WI\nhere comes sunshine",
+    "artists": [
+      {
+        "name": "Eggy",
+        "count": 2
+      },
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Eggy",
+        "date": "2025-02-05",
+        "venue": "High Noon Saloon"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-02-06"
+      },
+      {
+        "artist": "Eggy",
+        "date": "2025-02-07"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "High Noon Saloon"
+    ],
+    "sentiment": 1.5,
+    "highlights": [
+      "GRITS jam in 7 weeks in county"
+    ],
+    "wordCount": 28
+  },
+  {
+    "id": 88,
+    "dateHeader": "2/11/25",
+    "date": "2025-02-11",
+    "rawText": "Billy 2/7/25\nthunder\n\nEggy 2/8/25",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-02-07"
+      },
+      {
+        "artist": "Eggy",
+        "date": "2025-02-08"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 89,
+    "dateHeader": "2/13/25",
+    "date": "2025-02-13",
+    "rawText": "JRAD 1/18/25\nScarlet, silvio were unreal\nAnd BEW\n\nDonato 2/9/25",
+    "artists": [
+      {
+        "name": "Daniel Donato",
+        "count": 1
+      },
+      {
+        "name": "JRAD",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "JRAD",
+        "date": "2025-01-18"
+      },
+      {
+        "artist": "Daniel Donato",
+        "date": "2025-02-09"
+      }
+    ],
+    "songs": [
+      "Brown Eyed Women"
+    ],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 4,
+    "highlights": [
+      "JRAD 1/18/25",
+      "Scarlet, silvio were unreal",
+      "And BEW"
+    ],
+    "wordCount": 10
+  },
+  {
+    "id": 90,
+    "dateHeader": "2/14/25",
+    "date": "2025-02-14",
+    "rawText": "Eggy 2/11/25 set 1",
+    "artists": [
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Eggy",
+        "date": "2025-02-11"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 4
+  },
+  {
+    "id": 91,
+    "dateHeader": "2/17/25",
+    "date": "2025-02-17",
+    "rawText": "Eggy 2/11/25 set 2\n\nBilly 2/8/25\nwowww fire line > Reuben’s train\n\nDonato 2/12/25\nDead covers with Reed Mathis and Grahame Lesh\n\nGrateful Dead 8/6/74 Roosevelt stadium\ngreat Eyes\nMade it to Sugar Mag. The highlight. Continue tmrw",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 3
+      },
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Daniel Donato",
+        "count": 1
+      },
+      {
+        "name": "Eggy",
+        "count": 1
+      },
+      {
+        "name": "Grahame Lesh",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Eggy",
+        "date": "2025-02-11"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-02-08"
+      },
+      {
+        "artist": "Daniel Donato",
+        "date": "2025-02-12"
+      },
+      {
+        "artist": "Grateful Dead",
+        "date": "1974-08-06",
+        "venue": "Roosevelt Stadium"
+      }
+    ],
+    "songs": [
+      "Reuben’S Train"
+    ],
+    "transitions": [
+      "wowww fire line > Reuben’S Train"
+    ],
+    "venues": [
+      "Roosevelt Stadium"
+    ],
+    "sentiment": 2,
+    "highlights": [
+      "wowww fire line > Reuben’s train"
+    ],
+    "wordCount": 38
+  },
+  {
+    "id": 92,
+    "dateHeader": "2/18/25",
+    "date": "2025-02-18",
+    "rawText": "Finished the dead show. Epic\n\nBilly 2/14/25 Asheville\nflute\nAll time low sick jam\n\nRailroad Earth 1/18/25 Oakland\n\nTo listen: kitchen dwellers 11/23/24 dead show",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      },
+      {
+        "name": "Railroad Earth",
+        "count": 2
+      },
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Kitchen Dwellers",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-02-14"
+      },
+      {
+        "artist": "Railroad Earth",
+        "date": "2025-01-18"
+      },
+      {
+        "artist": "Grateful Dead",
+        "date": "2024-11-23"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "Finished the dead show. Epic",
+      "All time low sick jam"
+    ],
+    "wordCount": 25
+  },
+  {
+    "id": 93,
+    "dateHeader": "2/21/25",
+    "date": "2025-02-21",
+    "rawText": "Skiing\n\nSturgill 10/24/24",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2024-10-24"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 94,
+    "dateHeader": "2/22/25",
+    "date": "2025-02-22",
+    "rawText": "11/21/73 dead\nholy shit\nNeed to listen again",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1973-11-21"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "holy shit"
+    ],
+    "wordCount": 8
+  },
+  {
+    "id": 95,
+    "dateHeader": "2/23/25",
+    "date": "2025-02-23",
+    "rawText": "5/11/78 dead",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1978-05-11"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 2
+  },
+  {
+    "id": 96,
+    "dateHeader": "2/24/25",
+    "date": "2025-02-24",
+    "rawText": "Billy strings 2/15/25\nlivin like an animal > cuckoo nuttyyy",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-02-15"
+      }
+    ],
+    "songs": [
+      "Livin Like An Animal",
+      "Cuckoo Nuttyyy"
+    ],
+    "transitions": [
+      "Livin Like An Animal > Cuckoo Nuttyyy"
+    ],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 10
+  },
+  {
+    "id": 97,
+    "dateHeader": "2/25/25",
+    "date": "2025-02-25",
+    "rawText": "Eggy 2/14/25 Portland",
+    "artists": [
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Eggy",
+        "date": "2025-02-14"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 98,
+    "dateHeader": "2/26/25",
+    "date": "2025-02-26",
+    "rawText": "Eggy 2/16/25\n\nBilly Strings 2/16/25\nbeginning of the end into a huge MMATC is dope",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Eggy",
+        "date": "2025-02-16"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-02-16"
+      }
+    ],
+    "songs": [
+      "Meet Me at the Creek"
+    ],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2.5,
+    "highlights": [
+      "beginning of the end into a huge MMATC is dope"
+    ],
+    "wordCount": 15
+  },
+  {
+    "id": 99,
+    "dateHeader": "2/27/25",
+    "date": "2025-02-27",
+    "rawText": "Sturgill 2/23/25 Belfast",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2025-02-23"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 100,
+    "dateHeader": "2/28/25",
+    "date": "2025-02-28",
+    "rawText": "Grateful Dead 10/31/85\n\nEggy 2/20/25 Berkeley",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      },
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1985-10-31"
+      },
+      {
+        "artist": "Eggy",
+        "date": "2025-02-20"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 6
+  },
+  {
+    "id": 101,
+    "dateHeader": "3/3/25",
+    "date": "2025-03-03",
+    "rawText": "2/21/25 Billy strings ATL\n\n2/22/25 Billy strings ATL\nbroomstraw philosophers and Scuppernog Wine. Cool song cooler song title\n\nEggy 2/18/25 S1",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 4
+      },
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-02-21"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-02-22"
+      },
+      {
+        "artist": "Eggy",
+        "date": "2025-02-18"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 3,
+    "highlights": [
+      "2/21/25 Billy strings ATL",
+      "2/22/25 Billy strings ATL"
+    ],
+    "wordCount": 21
+  },
+  {
+    "id": 102,
+    "dateHeader": "3/4/25",
+    "date": "2025-03-04",
+    "rawText": "S2 from above",
+    "artists": [],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 103,
+    "dateHeader": "3/5/25",
+    "date": "2025-03-05",
+    "rawText": "Billy strings 2/28/25\nstratosphere blues keeps getting better\nAnders Beck fakeout into MMATC silly silly",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-02-28"
+      }
+    ],
+    "songs": [
+      "Meet Me at the Creek"
+    ],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "Anders Beck fakeout into MMATC silly silly"
+    ],
+    "wordCount": 15
+  },
+  {
+    "id": 104,
+    "dateHeader": "3/6/25",
+    "date": "2025-03-06",
+    "rawText": "Billy strings 3/1/25\nTaking water > Reuben train set 2 opener is hotttt",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-03-01"
+      }
+    ],
+    "songs": [
+      "Taking Water"
+    ],
+    "transitions": [
+      "Taking Water > Reuben train set 2 opener is hotttt"
+    ],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "Taking water > Reuben train set 2 opener is hotttt"
+    ],
+    "wordCount": 13
+  },
+  {
+    "id": 105,
+    "dateHeader": "3/10/25",
+    "date": "2025-03-10",
+    "rawText": "Listened to 11/21/73 again. So good.",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "1973-11-21"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 6
+  },
+  {
+    "id": 106,
+    "dateHeader": "3/11/25",
+    "date": "2025-03-11",
+    "rawText": "3/2/25 Billy strings at the ryman\nmother church\nPsycho > mama tried is HOT\nEddie Barbash saxophone works so well\nJewgrass",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-03-02",
+        "venue": "Ryman Auditorium"
+      }
+    ],
+    "songs": [
+      "Psycho",
+      "Mama Tried Is HOT"
+    ],
+    "transitions": [
+      "Psycho > Mama Tried Is HOT"
+    ],
+    "venues": [
+      "Ryman Auditorium"
+    ],
+    "sentiment": 1.5,
+    "highlights": [
+      "Psycho > mama tried is HOT"
+    ],
+    "wordCount": 21
+  },
+  {
+    "id": 107,
+    "dateHeader": "3/12/25",
+    "date": "2025-03-12",
+    "rawText": "2/23/25 Eggy\nfirst time ever that this Jerry guitar (Travis Bean) and Phil bass (GNL L2000) were played together",
+    "artists": [
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Eggy",
+        "date": "2025-02-23"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "first time ever that this Jerry guitar (Travis Bean) and Phil bass (GNL L2000) were played together"
+    ],
+    "wordCount": 19
+  },
+  {
+    "id": 108,
+    "dateHeader": "3/13/25",
+    "date": "2025-03-13",
+    "rawText": "Sturgill 10/9/24 in Arkansas\napparently he plays spirit in the sky\nI was lied to\n\n8/31/02 Phil Lesh Quintet “the Q” at red rocks\nholy fuck\nAmazing show",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      },
+      {
+        "name": "Phil Lesh",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2024-10-09"
+      },
+      {
+        "artist": "Phil Lesh",
+        "date": "2002-08-31",
+        "venue": "Red Rocks Amphitheatre"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Red Rocks Amphitheatre"
+    ],
+    "sentiment": 1,
+    "highlights": [],
+    "wordCount": 28
+  },
+  {
+    "id": 109,
+    "dateHeader": "3/16/25",
+    "date": "2025-03-16",
+    "rawText": "4/20/01 Phil Lesh Q\nDark Star > blues for allah > dark star\nhelp > slip > I am the walrus > slip > franklins tower\nSet 2. Fuck me sideways",
+    "artists": [
+      {
+        "name": "Phil Lesh",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Phil Lesh",
+        "date": "2001-04-20"
+      }
+    ],
+    "songs": [
+      "Dark Star",
+      "Blues For Allah",
+      "Help on the Way",
+      "Slipknot!",
+      "Franklin's Tower"
+    ],
+    "transitions": [
+      "Dark Star > Blues For Allah > Dark Star",
+      "Help on the Way > Slipknot! > I am the walrus > Slipknot! > Franklin's Tower"
+    ],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 31
+  },
+  {
+    "id": 110,
+    "dateHeader": "3/17/25",
+    "date": "2025-03-17",
+    "rawText": "Billy strings 2/8/25 Asheville again",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-02-08"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 111,
+    "dateHeader": "3/18/25",
+    "date": "2025-03-18",
+    "rawText": "3/13/25 Eggy\nmust come down was my earworm tone\n\n3/15/25 Sturgill in ESTONIA",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      },
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Eggy",
+        "date": "2025-03-13"
+      },
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2025-03-15"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "3/15/25 Sturgill in ESTONIA"
+    ],
+    "wordCount": 13
+  },
+  {
+    "id": 112,
+    "dateHeader": "3/19/25",
+    "date": "2025-03-19",
+    "rawText": "3/14/25 eggy\nOnly through Pigs",
+    "artists": [
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Eggy",
+        "date": "2025-03-14"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 113,
+    "dateHeader": "3/21/25",
+    "date": "2025-03-21",
+    "rawText": "Rewatched the Phil tribute show from the weekend",
+    "artists": [],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 8
+  },
+  {
+    "id": 114,
+    "dateHeader": "3/24/25",
+    "date": "2025-03-24",
+    "rawText": "Dead and Co st Louis 6/7/23",
+    "artists": [
+      {
+        "name": "Dead & Company",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Dead & Company",
+        "date": "2023-06-07"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 6
+  },
+  {
+    "id": 115,
+    "dateHeader": "3/25/25",
+    "date": "2025-03-25",
+    "rawText": "Wish you were here\n\nDead and co Chicago 6/10/73\n\nDead and co Fenway 6/24/23",
+    "artists": [
+      {
+        "name": "Dead & Company",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Dead & Company",
+        "date": "1973-06-10"
+      },
+      {
+        "artist": "Dead & Company",
+        "date": "2023-06-24",
+        "venue": "Fenway Park"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Fenway Park"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 14
+  },
+  {
+    "id": 116,
+    "dateHeader": "3/26/25",
+    "date": "2025-03-26",
+    "rawText": "Dead and co 6/25/23\nOn the way to Vegas for dead and co sphere",
+    "artists": [
+      {
+        "name": "Dead & Company",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Dead & Company",
+        "date": "2023-06-25"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Sphere"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 14
+  },
+  {
+    "id": 117,
+    "dateHeader": "3/26/25",
+    "date": "2025-03-26",
+    "rawText": "3/24/90\nn1 of dozing at the knick\nWatchtower and Stella blue are great here",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "1990-03-24"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [],
+    "wordCount": 14
+  },
+  {
+    "id": 118,
+    "dateHeader": "3/26/25",
+    "date": "2025-03-29",
+    "rawText": "3/29/25 dead and co",
+    "artists": [
+      {
+        "name": "Dead & Company",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Dead & Company",
+        "date": "2025-03-29"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 4
+  },
+  {
+    "id": 119,
+    "dateHeader": "3/26/25",
+    "date": "2025-03-21",
+    "rawText": "Some 3/21/25 dead and co",
+    "artists": [
+      {
+        "name": "Dead & Company",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Dead & Company",
+        "date": "2025-03-21"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 120,
+    "dateHeader": "3/26/25",
+    "date": "2025-03-17",
+    "rawText": "3/17/25 Grahame Lesh and friends. The Q.\nset 1 (through Liberty)\nZman babyyyyy",
+    "artists": [
+      {
+        "name": "Grahame Lesh",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grahame Lesh",
+        "date": "2025-03-17"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "Zman babyyyyy"
+    ],
+    "wordCount": 13
+  },
+  {
+    "id": 121,
+    "dateHeader": "3/26/25",
+    "date": "2025-03-17",
+    "rawText": "MGU 12/27/24 set 1 (until one way track)",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2024-12-27"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "MGU 12/27/24 set 1 (until one way track)"
+    ],
+    "wordCount": 8
+  },
+  {
+    "id": 122,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-03",
+    "rawText": "Billy strings 4/3/2025",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-04-03"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 123,
+    "dateHeader": "3/26/25",
+    "date": "2025-03-14",
+    "rawText": "3/14/25 Grahame Lesh and friends. Night 1\neh maybe not",
+    "artists": [
+      {
+        "name": "Grahame Lesh",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grahame Lesh",
+        "date": "2025-03-14"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 10
+  },
+  {
+    "id": 124,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-04",
+    "rawText": "Billy strings 4/4/2025",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-04-04"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 125,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-05",
+    "rawText": "Billy 4/5/2025\nprobably best of the weekend\n\nSqwerv 3/28/2025",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-04-05"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-03-28"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [],
+    "wordCount": 9
+  },
+  {
+    "id": 126,
+    "dateHeader": "3/26/25",
+    "date": "2025-03-22",
+    "rawText": "Leftover salmon 3/22/2025\ndead grass",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      },
+      {
+        "name": "Leftover Salmon",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Leftover Salmon",
+        "date": "2025-03-22"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 127,
+    "dateHeader": "3/26/25",
+    "date": "2025-03-22",
+    "rawText": "Grateful Dead 4/9/87",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1987-04-09"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 128,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-11",
+    "rawText": "Billy strings 4/11/2025\ncrossing muddy water\nDope song",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-04-11"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "Dope song"
+    ],
+    "wordCount": 8
+  },
+  {
+    "id": 129,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-11",
+    "rawText": "Grateful Dead 1/8/79\nCharlie Miller’s fav show\nHoly second set\nSupplication was awesome too",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1979-01-08"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [],
+    "wordCount": 14
+  },
+  {
+    "id": 130,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-12",
+    "rawText": "Billy Strings 4/12/25",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-04-12"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 131,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-16",
+    "rawText": "Phish 11/02/98\ndark side of the moon\n\nThe Brothers 4/16/25\nLes Brers in A Minor is siiick\nThe whole ending stretch",
+    "artists": [
+      {
+        "name": "Phish",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Phish",
+        "date": "1998-11-02"
+      },
+      {
+        "artist": "Phish",
+        "date": "2025-04-16"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 21
+  },
+  {
+    "id": 132,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-15",
+    "rawText": "Billy strings 4/15/25 in cville!\nscarlet begonias in the Shenandoah breakdown",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-04-15"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0.5,
+    "highlights": [
+      "Billy strings 4/15/25 in cville!"
+    ],
+    "wordCount": 11
+  },
+  {
+    "id": 133,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-11",
+    "rawText": "Eggy 4/11/2025\n\nThe brothers 4/15/25\nyup.",
+    "artists": [
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Eggy",
+        "date": "2025-04-11"
+      },
+      {
+        "artist": "Eggy",
+        "date": "2025-04-15"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 6
+  },
+  {
+    "id": 134,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-11",
+    "rawText": "The Dead 6/12/04\nskipping to second set\nWanna hear the floyd cover",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "2004-06-12"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 12
+  },
+  {
+    "id": 135,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-17",
+    "rawText": "Billy strings 4/17/25",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-04-17"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 136,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-18",
+    "rawText": "Billy 4/18/25\nblue mule is awesome\nSet 1 black clouds closer? Holy shit",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-04-18"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "Set 1 black clouds closer? Holy shit"
+    ],
+    "wordCount": 13
+  },
+  {
+    "id": 137,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-24",
+    "rawText": "Goose 4/24/25",
+    "artists": [
+      {
+        "name": "Goose",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Goose",
+        "date": "2025-04-24"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 2
+  },
+  {
+    "id": 138,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-26",
+    "rawText": "Eggy Webster hall 4/26/25\n\nRunning back the sphere",
+    "artists": [
+      {
+        "name": "Eggy",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Eggy",
+        "date": "2025-04-26"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Sphere"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 8
+  },
+  {
+    "id": 139,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "Billy 4/19/25\nthunder is PURE HEAT\nWreck of the Edmund fitzgerald",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-04-19"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 3,
+    "highlights": [
+      "thunder is PURE HEAT"
+    ],
+    "wordCount": 11
+  },
+  {
+    "id": 140,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "MGU 2/15/25\nStir it Up is nuts - so many songs in there\nFunkytown shrek baby",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2025-02-15"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "MGU 2/15/25"
+    ],
+    "wordCount": 16
+  },
+  {
+    "id": 141,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "Widespread Panic 4/18/98 (streets of Athens)",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "1998-04-18"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 6
+  },
+  {
+    "id": 142,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "Billy 2/25/23\nDerek trucks sit in\nListened until Thunder",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2023-02-25"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 9
+  },
+  {
+    "id": 143,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "11/14/87 dead\nMaggie’s Farm -> Cumberland Blues\nShakedown, Terrapin\nSo good",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1987-11-14"
+      }
+    ],
+    "songs": [
+      "Maggie’S Farm",
+      "Cumberland Blues"
+    ],
+    "transitions": [
+      "Maggie’S Farm > Cumberland Blues"
+    ],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 11
+  },
+  {
+    "id": 144,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "12/27/87",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "1987-12-27"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 1
+  },
+  {
+    "id": 145,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "5/14/74\nWRS > Dark Star > China Doll is peak",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "1974-05-14"
+      }
+    ],
+    "songs": [
+      "WRS",
+      "Dark Star",
+      "China Doll Is Peak",
+      "Weather Report Suite"
+    ],
+    "transitions": [
+      "WRS > Dark Star > China Doll Is Peak"
+    ],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "WRS > Dark Star > China Doll is peak"
+    ],
+    "wordCount": 10
+  },
+  {
+    "id": 146,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "King Gizz Chicago 9/1/24",
+    "artists": [
+      {
+        "name": "King Gizzard",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "King Gizzard",
+        "date": "2024-09-01"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 4
+  },
+  {
+    "id": 147,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "Billy strings 10/13/22\nchatterbox show\nJust one mushroom\nShoutout orange hats",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2022-10-13"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 11
+  },
+  {
+    "id": 148,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "Billy strings 7/27/2022 show\nguitar peace opener is unreal\nGuitar peace > fearless\nPerfection.\nMaybe my fav show\nLongest ruby I’ve ever heard",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2022-07-27"
+      }
+    ],
+    "songs": [
+      "Guitar Peace",
+      "Fearless"
+    ],
+    "transitions": [
+      "Guitar Peace > Fearless"
+    ],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "guitar peace opener is unreal"
+    ],
+    "wordCount": 23
+  },
+  {
+    "id": 149,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "Grateful Dead 6/16/74\nactually, road trips vol 2 no 3",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1974-06-16"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 10
+  },
+  {
+    "id": 150,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "JGB 8/5/1990\nBela fleck",
+    "artists": [
+      {
+        "name": "JGB",
+        "count": 1
+      },
+      {
+        "name": "Bela Fleck",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "JGB",
+        "date": "1990-08-05"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "JGB 8/5/1990"
+    ],
+    "wordCount": 4
+  },
+  {
+    "id": 151,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-19",
+    "rawText": "Grateful Dead 5/19/74",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1974-05-19"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 152,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-22",
+    "rawText": "Billy strings live stream outlaw fest 5/22/2025\nCrossing muddy waters is so so good",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-05-22"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 14
+  },
+  {
+    "id": 153,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-22",
+    "rawText": "Grateful Dead 6/25/23 Fenway",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "2023-06-25",
+        "venue": "Fenway Park"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Fenway Park"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 4
+  },
+  {
+    "id": 154,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-22",
+    "rawText": "Grateful Dead 4/13/84\ndidn’t finish - got to hell in a bucket",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1984-04-13"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 12
+  },
+  {
+    "id": 155,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-22",
+    "rawText": "Billy strings 7/21/23 Bridgeport\ninsane end to the show\nPlanet Caraven > EMD\nSurprised they did another west Dakota rose",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2023-07-21"
+      }
+    ],
+    "songs": [
+      "Planet Caraven",
+      "EMD",
+      "Eat My Dust"
+    ],
+    "transitions": [
+      "Planet Caraven > EMD"
+    ],
+    "venues": [],
+    "sentiment": 2.5,
+    "highlights": [
+      "insane end to the show",
+      "Planet Caraven > EMD"
+    ],
+    "wordCount": 20
+  },
+  {
+    "id": 156,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-13",
+    "rawText": "Billy Strings Outlaw Festival Sets:\n5/13/25 Phoenix, AZ\nGhost Train\n5/15/25 Chula Vista, CA\n10,000 miles from a friend\nSouthern Flavor\n5/18/25 Wheatland, CA\nKing of California\n5/20/25 Nampa, ID\nMaybe best so far\nBaltimore Johnny\nLonely at the top\nAll Falls Down\n5/22/25 Spokane, WA\nListened to this one live too\nSmells like pancakes\nOld Mountaineer is so sick\nLike amazing amazing show\nBlack Clouds\nBlue Skies\nCrossing muddy waters makes me cry\n5/24/25 Ridgefield, WA\nGuitar peace > fearless opener best opener\nI’ll cry instead\nWild horses\nDrifters escape\n5/25/25 Quincy, WA\nIn the morning light > all time low is a crazy segue\nOtto wood the bandit",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-05-13"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-05-15"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-05-18"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-05-20"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-05-22"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-05-24"
+      },
+      {
+        "artist": "Billy Strings",
+        "date": "2025-05-25"
+      }
+    ],
+    "songs": [
+      "Guitar Peace",
+      "In The Morning Light",
+      "All Time Low Is A Crazy Segue"
+    ],
+    "transitions": [
+      "Guitar Peace > fearless opener best opener",
+      "In The Morning Light > All Time Low Is A Crazy Segue"
+    ],
+    "venues": [],
+    "sentiment": 6,
+    "highlights": [
+      "Old Mountaineer is so sick"
+    ],
+    "wordCount": 110
+  },
+  {
+    "id": 157,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-30",
+    "rawText": "Billy 5/30/25",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-05-30"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 2
+  },
+  {
+    "id": 158,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-30",
+    "rawText": "Mountain Grass Unit 05/30/25\nDAWG MUSIC (fish scale)",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2025-05-30"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 3,
+    "highlights": [
+      "DAWG MUSIC (fish scale)"
+    ],
+    "wordCount": 8
+  },
+  {
+    "id": 159,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-05",
+    "rawText": "WSP 6/5/25\nBilly sit in second set\nPickin up the pieces",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-06-05"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "WSP 6/5/25"
+    ],
+    "wordCount": 11
+  },
+  {
+    "id": 160,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-05",
+    "rawText": "Phil Lesh Quintet 10/1/00\nthis band is insane man\nDear Mr fantasy > st Stephen opener\nBroken arrow\nPhil singing days between just works for some reason\nTerrapin unlike anything I’ve heard before. Like a samba beat? Insane\nAlso the transition into rider",
+    "artists": [
+      {
+        "name": "Phil Lesh",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Phil Lesh",
+        "date": "2000-10-01"
+      }
+    ],
+    "songs": [
+      "Dear Mr Fantasy"
+    ],
+    "transitions": [
+      "Dear Mr Fantasy > st Stephen opener"
+    ],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "this band is insane man",
+      "Terrapin unlike anything I’ve heard before. Like a samba beat? Insane"
+    ],
+    "wordCount": 43
+  },
+  {
+    "id": 161,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-06",
+    "rawText": "Goose 6/6/25",
+    "artists": [
+      {
+        "name": "Goose",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Goose",
+        "date": "2025-06-06"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 2
+  },
+  {
+    "id": 162,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-07",
+    "rawText": "Goose 6/7/25",
+    "artists": [
+      {
+        "name": "Goose",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Goose",
+        "date": "2025-06-07"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 2
+  },
+  {
+    "id": 163,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-31",
+    "rawText": "Billy 5/31/25\ntangled up in blue > all fall down",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-05-31"
+      }
+    ],
+    "songs": [
+      "Tangled Up In Blue",
+      "All Fall Down"
+    ],
+    "transitions": [
+      "Tangled Up In Blue > All Fall Down"
+    ],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 10
+  },
+  {
+    "id": 164,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-31",
+    "rawText": "Grateful Dead 10/16/1981 Melkweg\nhappy birthday Bob!\nReally awesome acoustic first set\nGloria > Lovelight is sick",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1981-10-16"
+      }
+    ],
+    "songs": [
+      "Gloria",
+      "Lovelight Is Sick"
+    ],
+    "transitions": [
+      "Gloria > Lovelight Is Sick"
+    ],
+    "venues": [],
+    "sentiment": 2.5,
+    "highlights": [
+      "happy birthday Bob!",
+      "Gloria > Lovelight is sick"
+    ],
+    "wordCount": 17
+  },
+  {
+    "id": 165,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-31",
+    "rawText": "Grateful dead 10/15/1981\nfar from me best Brent song for sure",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1981-10-15"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [],
+    "wordCount": 11
+  },
+  {
+    "id": 166,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-06",
+    "rawText": "Billy 6/6/25\nDAWG\nReverend was awesome\nTall Buildings… hits",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-06-06"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2.5,
+    "highlights": [],
+    "wordCount": 9
+  },
+  {
+    "id": 167,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-07",
+    "rawText": "Billy 6/7/25\nend of the rainbow\nDoin things WRONG",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-06-07"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "Doin things WRONG"
+    ],
+    "wordCount": 9
+  },
+  {
+    "id": 168,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-07",
+    "rawText": "Phil Lesh Quintet 10/6/2000",
+    "artists": [
+      {
+        "name": "Phil Lesh",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Phil Lesh",
+        "date": "2000-10-06"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 4
+  },
+  {
+    "id": 169,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-19",
+    "rawText": "Goose 6/19/25",
+    "artists": [
+      {
+        "name": "Goose",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Goose",
+        "date": "2025-06-19"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 2
+  },
+  {
+    "id": 170,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-25",
+    "rawText": "MGU at the Ryman 6/25/25",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2025-06-25",
+        "venue": "Ryman Auditorium"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Ryman Auditorium"
+    ],
+    "sentiment": 1.5,
+    "highlights": [
+      "MGU at the Ryman 6/25/25"
+    ],
+    "wordCount": 5
+  },
+  {
+    "id": 171,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-25",
+    "rawText": "Dead 2/2/1968",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1968-02-02"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 2
+  },
+  {
+    "id": 172,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-25",
+    "rawText": "Dead 2/3/68\nmore complete, better sound too\nChina cat > the eleven",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1968-02-03"
+      }
+    ],
+    "songs": [
+      "China Cat Sunflower",
+      "The Eleven"
+    ],
+    "transitions": [
+      "China Cat Sunflower > The Eleven"
+    ],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 12
+  },
+  {
+    "id": 173,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-21",
+    "rawText": "Bob weir and wolf bros with Royal Philharmonic Concert Orchestra 6/21/25",
+    "artists": [
+      {
+        "name": "Bob Weir",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Bob Weir",
+        "date": "2025-06-21"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 11
+  },
+  {
+    "id": 174,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-11",
+    "rawText": "Billy 6/11/25\nfreeborn man 8 mins\nOverall good",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-06-11"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 8
+  },
+  {
+    "id": 175,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-28",
+    "rawText": "Goose 6/28/25 MSG relisten",
+    "artists": [
+      {
+        "name": "Goose",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Goose",
+        "date": "2025-06-28",
+        "venue": "Madison Square Garden"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Madison Square Garden"
+    ],
+    "sentiment": 1.5,
+    "highlights": [
+      "Goose 6/28/25 MSG relisten"
+    ],
+    "wordCount": 4
+  },
+  {
+    "id": 176,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-29",
+    "rawText": "Goose 6/29/25",
+    "artists": [
+      {
+        "name": "Goose",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Goose",
+        "date": "2025-06-29"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 2
+  },
+  {
+    "id": 177,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-13",
+    "rawText": "Billy 6/13/25\nI Only Exist is being added to the wishlist",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-06-13"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 11
+  },
+  {
+    "id": 178,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-14",
+    "rawText": "Billy 6/14/25\ninsane start. Likes of me into a MMATC\nSet 3 with Punch Brothers. Summertime > EMD holyyy",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Punch Brothers",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-06-14"
+      }
+    ],
+    "songs": [
+      "EMD Holyyy",
+      "Meet Me at the Creek",
+      "Eat My Dust"
+    ],
+    "transitions": [
+      "Set 3 with Punch Brothers. Summertime > EMD Holyyy"
+    ],
+    "venues": [],
+    "sentiment": 4,
+    "highlights": [
+      "insane start. Likes of me into a MMATC",
+      "Set 3 with Punch Brothers. Summertime > EMD holyyy"
+    ],
+    "wordCount": 19
+  },
+  {
+    "id": 179,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-19",
+    "rawText": "Billy 6/19/25\nCharlotte bluegrass festival",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-06-19"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 180,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-19",
+    "rawText": "Dead 6/5/1969\nreally good",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1969-06-05"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 4
+  },
+  {
+    "id": 181,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-01",
+    "rawText": "MGU 6/1/25",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2025-06-01"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "MGU 6/1/25"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 182,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-01",
+    "rawText": "Dead 12/19/69",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1969-12-19"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 2
+  },
+  {
+    "id": 183,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-01",
+    "rawText": "ABB 11/22/10\nfranklins tower\nWish you were here",
+    "artists": [
+      {
+        "name": "Allman Brothers Band",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Allman Brothers Band",
+        "date": "2010-11-22"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "ABB 11/22/10"
+    ],
+    "wordCount": 8
+  },
+  {
+    "id": 184,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-06",
+    "rawText": "MGU 6/6/25",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2025-06-06"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "MGU 6/6/25"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 185,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-06",
+    "rawText": "ABB 11/11/10\nthe night they drove old Dixie down",
+    "artists": [
+      {
+        "name": "Allman Brothers Band",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Allman Brothers Band",
+        "date": "2010-11-11"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "ABB 11/11/10"
+    ],
+    "wordCount": 9
+  },
+  {
+    "id": 186,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-20",
+    "rawText": "Billy strings 6/20/2025\nbeen avoiding this one a bit\nRIP Debra",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-06-20"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "RIP Debra"
+    ],
+    "wordCount": 11
+  },
+  {
+    "id": 187,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-20",
+    "rawText": "Dead 7/1/73\nhunter seamons matrix\nTruckin > drums > The Other One",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1973-07-01"
+      }
+    ],
+    "songs": [
+      "Truckin",
+      "Drums",
+      "The Other One"
+    ],
+    "transitions": [
+      "Truckin > Drums > The Other One"
+    ],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 12
+  },
+  {
+    "id": 188,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-20",
+    "rawText": "Dead 9/26/73\nEyes of the world… with horns???\nSeptember 73 was a horns tour",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1973-09-26"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 14
+  },
+  {
+    "id": 189,
+    "dateHeader": "3/26/25",
+    "date": "2025-04-05",
+    "rawText": "Johnny blue skies 4/5/25\nwe are so back baby (on nugs)\nThis Brace for Impact is sending me to another planet",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2025-04-05"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 21
+  },
+  {
+    "id": 190,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-07",
+    "rawText": "MGU 6/7/25",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2025-06-07"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "MGU 6/7/25"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 191,
+    "dateHeader": "3/26/25",
+    "date": "2025-07-24",
+    "rawText": "WSP 7/24/25",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-07-24"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "WSP 7/24/25"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 192,
+    "dateHeader": "3/26/25",
+    "date": "2025-07-24",
+    "rawText": "Grateful Dead 12/26/79\nDick’s picks 5\nBut I’m listening to Joani Walker / Charlie miller\nHoly second set",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1979-12-26"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 18
+  },
+  {
+    "id": 193,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-21",
+    "rawText": "Billy Strings 6/21/25\ntesticle difficulties\nMonster creek\nEncore was dope",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-06-21"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "Encore was dope"
+    ],
+    "wordCount": 10
+  },
+  {
+    "id": 194,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-21",
+    "rawText": "Sturgill / Johnny Blue Skies 11/21/2024\ngot til long white line",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2024-11-21"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 11
+  },
+  {
+    "id": 195,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-02",
+    "rawText": "Dead and co 8/2/2025\nbrown eyed women WOW chimenti show\nMorning Dew with Sturgill AKA StuDew was unreal\nHelp>slip>franklin then st Stephen. Yes please!\nI also listened to the Billy Strings Wharf Rat. wowie",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Dead & Company",
+        "count": 1
+      },
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Dead & Company",
+        "date": "2025-08-02"
+      }
+    ],
+    "songs": [
+      "Help on the Way",
+      "Slipknot!",
+      "Franklin Then St Stephen. Yes Please!"
+    ],
+    "transitions": [
+      "Help on the Way > Slipknot! > Franklin Then St Stephen. Yes Please!"
+    ],
+    "venues": [],
+    "sentiment": 5.5,
+    "highlights": [
+      "brown eyed women WOW chimenti show",
+      "Morning Dew with Sturgill AKA StuDew was unreal",
+      "Help>slip>franklin then st Stephen. Yes please!"
+    ],
+    "wordCount": 34
+  },
+  {
+    "id": 196,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-02",
+    "rawText": "Need to listen to Phish SPAC",
+    "artists": [
+      {
+        "name": "Phish",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "SPAC"
+    ],
+    "sentiment": 1.5,
+    "highlights": [
+      "Need to listen to Phish SPAC"
+    ],
+    "wordCount": 6
+  },
+  {
+    "id": 197,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-03",
+    "rawText": "Dead and co 8/3/2025\nTrey sit in",
+    "artists": [
+      {
+        "name": "Dead & Company",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Dead & Company",
+        "date": "2025-08-03"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 7
+  },
+  {
+    "id": 198,
+    "dateHeader": "3/26/25",
+    "date": "2025-07-15",
+    "rawText": "Billy Strings 7/15/25\naussie\nBest drifter’s escape ever?\nSt James hospital too\nCrazy second set",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-07-15"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [],
+    "wordCount": 15
+  },
+  {
+    "id": 199,
+    "dateHeader": "3/26/25",
+    "date": "2025-07-17",
+    "rawText": "Billy strings 7/17/25\nfire line > Reuben’s train set 1 closer. Hot damn",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-07-17"
+      }
+    ],
+    "songs": [
+      "Fire Line"
+    ],
+    "transitions": [
+      "Fire Line > Reuben’s train set 1 closer. Hot damn"
+    ],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "fire line > Reuben’s train set 1 closer. Hot damn"
+    ],
+    "wordCount": 13
+  },
+  {
+    "id": 200,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-01",
+    "rawText": "Grahame Lesh and friends 8/1/25\nhelp > slip > Liz Reed > franklins tower",
+    "artists": [
+      {
+        "name": "Grahame Lesh",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grahame Lesh",
+        "date": "2025-08-01"
+      }
+    ],
+    "songs": [
+      "Help on the Way",
+      "Slipknot!",
+      "Elizabeth Reed",
+      "Franklin's Tower"
+    ],
+    "transitions": [
+      "Help on the Way > Slipknot! > Elizabeth Reed > Franklin's Tower"
+    ],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 14
+  },
+  {
+    "id": 201,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-01",
+    "rawText": "Grateful Dead 5/21/74",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1974-05-21"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 202,
+    "dateHeader": "3/26/25",
+    "date": "2025-07-19",
+    "rawText": "Billy strings 7/19/25\nI’m so far behind\nInsane 7 weeks in county, under 10 mins. Just nonstop. INTO reverend",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-07-19"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2.5,
+    "highlights": [
+      "Insane 7 weeks in county, under 10 mins. Just nonstop. INTO reverend"
+    ],
+    "wordCount": 19
+  },
+  {
+    "id": 203,
+    "dateHeader": "3/26/25",
+    "date": "2025-07-22",
+    "rawText": "Billy strings 7/22/25",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-07-22"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 204,
+    "dateHeader": "3/26/25",
+    "date": "2025-07-22",
+    "rawText": "Johnny blue skies 11/23/24\ndidn’t finish. Got to it’s all flowers",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2024-11-23"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 11
+  },
+  {
+    "id": 205,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-23",
+    "rawText": "Widespread Panic 8/23/25\nholy shit dude this band is so insane\nHolden Oversoul\nCosmic Confidante\nSurprise Valley\nLow Spark of High Heeled Boys -> All Time Low -> Low Spark sandwich 🔥\nOh and a Surprise Valley mega sammy",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-08-23"
+      }
+    ],
+    "songs": [
+      "Low Spark Of High Heeled Boys",
+      "All Time Low",
+      "Low Spark Sandwich 🔥"
+    ],
+    "transitions": [
+      "Low Spark Of High Heeled Boys > All Time Low > Low Spark Sandwich 🔥"
+    ],
+    "venues": [],
+    "sentiment": 4,
+    "highlights": [
+      "holy shit dude this band is so insane"
+    ],
+    "wordCount": 39
+  },
+  {
+    "id": 206,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-01",
+    "rawText": "Billy strings 8/1/25 Golden Gate Park GD60\nI love the setlist details\nPig in a Pen",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-08-01",
+        "venue": "Golden Gate Park"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Golden Gate Park"
+    ],
+    "sentiment": 1,
+    "highlights": [],
+    "wordCount": 16
+  },
+  {
+    "id": 207,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-08",
+    "rawText": "Billy strings 8/8/25\nGHOST TRAIN\nEdmund. Fitzgerald.",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-08-08"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 3,
+    "highlights": [],
+    "wordCount": 7
+  },
+  {
+    "id": 208,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-09",
+    "rawText": "Billy strings 8/9/25\ntangled up in blue > all fall down\nMurder ballad trio of My Alice, Pretty Daughter, Psycho back to back to back",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-08-09"
+      }
+    ],
+    "songs": [
+      "Tangled Up In Blue",
+      "All Fall Down"
+    ],
+    "transitions": [
+      "Tangled Up In Blue > All Fall Down"
+    ],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 25
+  },
+  {
+    "id": 209,
+    "dateHeader": "3/26/25",
+    "date": "2025-06-12",
+    "rawText": "MGU 6/12/25",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2025-06-12"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "MGU 6/12/25"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 210,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-12",
+    "rawText": "Billy strings 8/12/25\nguitar peace > fearless is still the best opener\nNellie Kane",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-08-12"
+      }
+    ],
+    "songs": [
+      "Guitar Peace"
+    ],
+    "transitions": [
+      "Guitar Peace > fearless is still the best opener"
+    ],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [],
+    "wordCount": 14
+  },
+  {
+    "id": 211,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-15",
+    "rawText": "Billy strings 8/15/25\nfour sticks > doing things right\n\nHappy Englishtown Day to all those who observe",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-08-15"
+      }
+    ],
+    "songs": [
+      "Four Sticks",
+      "Doing Things Right"
+    ],
+    "transitions": [
+      "Four Sticks > Doing Things Right"
+    ],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 17
+  },
+  {
+    "id": 212,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-15",
+    "rawText": "WSP Baltimore 1997",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "WSP Baltimore 1997"
+    ],
+    "wordCount": 3
+  },
+  {
+    "id": 213,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-15",
+    "rawText": "Grateful Dead 3/28/81 Christopher Hazard\nmade it to NFA\nBonkers sugaree\nEstimated > he’s gone > the other one\nPete Townshend for the end of the second set",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1981-03-28"
+      }
+    ],
+    "songs": [
+      "Estimated",
+      "He’S Gone",
+      "The Other One",
+      "Not Fade Away"
+    ],
+    "transitions": [
+      "Estimated > He’S Gone > The Other One"
+    ],
+    "venues": [],
+    "sentiment": 2.5,
+    "highlights": [
+      "made it to NFA"
+    ],
+    "wordCount": 28
+  },
+  {
+    "id": 214,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-16",
+    "rawText": "Billy strings 8/16/25\nTRAIN TRAIN\n“I might drink a little water I think you should to” hydration king\nIn the Morning Light, but no All Time Low\nBye Bye Blues",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-08-16"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 3,
+    "highlights": [],
+    "wordCount": 30
+  },
+  {
+    "id": 215,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-16",
+    "rawText": "Widespread Panic 6/29/2019 red rocks\nSecond set Jimmy goodness me",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2019-06-29",
+        "venue": "Red Rocks Amphitheatre"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Red Rocks Amphitheatre"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 10
+  },
+  {
+    "id": 216,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-28",
+    "rawText": "MGU 8/28/2025 Cville",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2025-08-28"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "MGU 8/28/2025 Cville"
+    ],
+    "wordCount": 3
+  },
+  {
+    "id": 217,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-28",
+    "rawText": "ARU 6/29/91",
+    "artists": [
+      {
+        "name": "Aquarium Rescue Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Aquarium Rescue Unit",
+        "date": "1991-06-29"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "ARU 6/29/91"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 218,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-28",
+    "rawText": "ARU 5/2/92",
+    "artists": [
+      {
+        "name": "Aquarium Rescue Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Aquarium Rescue Unit",
+        "date": "1992-05-02"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "ARU 5/2/92"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 219,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-21",
+    "rawText": "Johnny blue skies 5/21/2025",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2025-05-21"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 4
+  },
+  {
+    "id": 220,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-12",
+    "rawText": "WSP 9/12/25",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-09-12"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "WSP 9/12/25"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 221,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-13",
+    "rawText": "WSP 9/13/25\ndidn’t know they played Harder They Come\nPigeons is sick",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-09-13"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2.5,
+    "highlights": [
+      "WSP 9/13/25",
+      "Pigeons is sick"
+    ],
+    "wordCount": 12
+  },
+  {
+    "id": 222,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-16",
+    "rawText": "Johnny blue skies 9/16/2025 red rocks\nlay down sally\nClockmaker closer insane",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2025-09-16",
+        "venue": "Red Rocks Amphitheatre"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Red Rocks Amphitheatre"
+    ],
+    "sentiment": 1,
+    "highlights": [
+      "Clockmaker closer insane"
+    ],
+    "wordCount": 12
+  },
+  {
+    "id": 223,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-19",
+    "rawText": "Billy Strings 8/19/25\nwillin",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-08-19"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 4
+  },
+  {
+    "id": 224,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-19",
+    "rawText": "Grateful Dead 6/28/74\nhunter seamons matrix\n\nOh word",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1974-06-28"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 8
+  },
+  {
+    "id": 225,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-04",
+    "rawText": "MGU 9/4/25 🚂\nJericho space jam",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2025-09-04"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "MGU 9/4/25 🚂"
+    ],
+    "wordCount": 6
+  },
+  {
+    "id": 226,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-20",
+    "rawText": "Billy strings 8/20/25\nSoft soulful opener - nah lol that was a fakeout time to go ape shit on turmoil\nDAWG",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-08-20"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [],
+    "wordCount": 21
+  },
+  {
+    "id": 227,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-20",
+    "rawText": "Relistened to Billy strings trains and animals",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 7
+  },
+  {
+    "id": 228,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-06",
+    "rawText": "MGU 9/6/25",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2025-09-06"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "MGU 9/6/25"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 229,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-06",
+    "rawText": "Grateful Dead 8/28/81",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1981-08-28"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 230,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-06",
+    "rawText": "ABB 10/6/09\nSusan Tedeschi sitting in for a slowed version of Don’t Think Twice it’s Alright\nJimmy Herring on Southbound",
+    "artists": [
+      {
+        "name": "Allman Brothers Band",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Allman Brothers Band",
+        "date": "2009-10-06"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "ABB 10/6/09"
+    ],
+    "wordCount": 20
+  },
+  {
+    "id": 231,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-06",
+    "rawText": "Billy Strings live in Oslo 10/3\nMore trains more animals",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 10
+  },
+  {
+    "id": 232,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-03",
+    "rawText": "WSP 10/3/25",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-10-03"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "WSP 10/3/25"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 233,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-04",
+    "rawText": "Goose 10/4/25 Mann",
+    "artists": [
+      {
+        "name": "Goose",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Goose",
+        "date": "2025-10-04",
+        "venue": "Mann Center"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Mann Center"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 234,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-04",
+    "rawText": "ABB 11/12/2010",
+    "artists": [
+      {
+        "name": "Allman Brothers Band",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Allman Brothers Band",
+        "date": "2010-11-12"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "ABB 11/12/2010"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 235,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-04",
+    "rawText": "WSP 10/4/25",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-10-04"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "WSP 10/4/25"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 236,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-22",
+    "rawText": "Billy strings 8/22/25\nst James hospital is such a good addition to the rotation",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-08-22"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 14
+  },
+  {
+    "id": 237,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-22",
+    "rawText": "Grateful Dead 10/13/80\nacoustic\nReckoning era probably",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1980-10-13"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 7
+  },
+  {
+    "id": 238,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-05",
+    "rawText": "MGU 9/5/25 Boston\nDAWG. Fish scale\nJerrytonesstore\nNikolai banjo",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2025-09-05"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 3,
+    "highlights": [
+      "MGU 9/5/25 Boston",
+      "DAWG. Fish scale"
+    ],
+    "wordCount": 9
+  },
+  {
+    "id": 239,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-12",
+    "rawText": "JRAD 9/12/25",
+    "artists": [
+      {
+        "name": "JRAD",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "JRAD",
+        "date": "2025-09-12"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "JRAD 9/12/25"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 240,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-12",
+    "rawText": "JEWGRASS NEFESH MOUNTAIN",
+    "artists": [
+      {
+        "name": "Nefesh Mountain",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 4.5,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 241,
+    "dateHeader": "3/26/25",
+    "date": "2025-08-23",
+    "rawText": "Billy strings 8/23/25",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-08-23"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 242,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-17",
+    "rawText": "Johnny blue skies / Sturgill 9/17/25 red rocks\nClockmaker. Get lucky",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2025-09-17",
+        "venue": "Red Rocks Amphitheatre"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Red Rocks Amphitheatre"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 11
+  },
+  {
+    "id": 243,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-14",
+    "rawText": "Billy strings 9/14/25 mother church ryman n1\nBilly, Bryan Sutton, Royal\nBela Fleck from Don’t Think Twice onward",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 3
+      },
+      {
+        "name": "Bela Fleck",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-09-14",
+        "venue": "Ryman Auditorium"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Ryman Auditorium"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 18
+  },
+  {
+    "id": 244,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-14",
+    "rawText": "Starting a Mac Miller chronological kick",
+    "artists": [
+      {
+        "name": "Mac Miller",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 6
+  },
+  {
+    "id": 245,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-14",
+    "rawText": "Grateful Dead 10/27/91",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1991-10-27"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 246,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-24",
+    "rawText": "WSP 10/24/25",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-10-24"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "WSP 10/24/25"
+    ],
+    "wordCount": 2
+  },
+  {
+    "id": 247,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-17",
+    "rawText": "Billy strings 9/17/25 Chattanooga\nSally Johnson rips\nLuke black\nBilly strings called MGU one of his favorite bands\nAll time turmoil and tinfoil with these two\n\nRIP Donna Jean",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 4
+      },
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-09-17"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 5,
+    "highlights": [
+      "Billy strings called MGU one of his favorite bands",
+      "RIP Donna Jean"
+    ],
+    "wordCount": 29
+  },
+  {
+    "id": 248,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-17",
+    "rawText": "Grateful Dead 2/3/78",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1978-02-03"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 249,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-31",
+    "rawText": "Billy strings 10/31/25 Halloween\nArabia. DAWG\nWreck onwards is unreal",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-10-31"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2.5,
+    "highlights": [
+      "Arabia. DAWG",
+      "Wreck onwards is unreal"
+    ],
+    "wordCount": 10
+  },
+  {
+    "id": 250,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-31",
+    "rawText": "JGB “don’t let go” 5/21/76",
+    "artists": [
+      {
+        "name": "JGB",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "JGB",
+        "date": "1976-05-21"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "JGB “don’t let go” 5/21/76"
+    ],
+    "wordCount": 5
+  },
+  {
+    "id": 251,
+    "dateHeader": "3/26/25",
+    "date": "2025-09-20",
+    "rawText": "Billy strings 9/20/25 farm aid",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-09-20"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 252,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-05",
+    "rawText": "Billy strings 10/5/25 Copenhagen\nLove a soft opener into a melting TnT or MMATC\nGod I love Dark Hollow\nMalfunction junction through hide and seek is a sick jam",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-10-05"
+      }
+    ],
+    "songs": [
+      "Meet Me at the Creek",
+      "Turmoil and Tinfoil"
+    ],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 4.5,
+    "highlights": [
+      "Love a soft opener into a melting TnT or MMATC",
+      "Malfunction junction through hide and seek is a sick jam"
+    ],
+    "wordCount": 29
+  },
+  {
+    "id": 253,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-12",
+    "rawText": "Billy strings 11/12/25 livestream Albany\nno beef with the people of Albany but I hope he plays all my least favorite songs please and thank you\nMatty Groves is great. Haunting. Beautiful\nFEARLESS. FUUUUUU",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-11-12"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 8,
+    "highlights": [
+      "FEARLESS. FUUUUUU"
+    ],
+    "wordCount": 34
+  },
+  {
+    "id": 254,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-07",
+    "rawText": "Billy strings 10/7/25 utrecht\nsome of my faves in here\nYes they have bass fishing in the Netherlands",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-10-07"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 18
+  },
+  {
+    "id": 255,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-25",
+    "rawText": "WSP 10/25/25\nradio child is dope\nPigeons\nHolden oversoul\nAin’t life grand encore",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-10-25"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2.5,
+    "highlights": [
+      "WSP 10/25/25",
+      "radio child is dope"
+    ],
+    "wordCount": 13
+  },
+  {
+    "id": 256,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-26",
+    "rawText": "WSP 10/26/25\nride me high > fishwater electric closer\nDoors cover",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-10-26"
+      }
+    ],
+    "songs": [
+      "Ride Me High"
+    ],
+    "transitions": [
+      "Ride Me High > fishwater electric closer"
+    ],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "WSP 10/26/25"
+    ],
+    "wordCount": 11
+  },
+  {
+    "id": 257,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-08",
+    "rawText": "Billy strings 10/8/25 utrecht\nLilly Phillips rag lmaoo\nMessed up lyrics\nRoyal forgot to grab his bass for the encore\nShenanigans at play",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-10-08"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 23
+  },
+  {
+    "id": 258,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-08",
+    "rawText": "11/19/72 dead in Houston\nPhil CRANKED up\nBox of rain <3\nRamble on rose\nDedicated to berry Oakley\nMonster PITB",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1972-11-19"
+      }
+    ],
+    "songs": [
+      "Playing in the Band"
+    ],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 5,
+    "highlights": [
+      "Phil CRANKED up",
+      "Monster PITB"
+    ],
+    "wordCount": 20
+  },
+  {
+    "id": 259,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-08",
+    "rawText": "11/20/73 dead in Denver, matrix\nGood show\n\nUJB encore!",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1973-11-20"
+      }
+    ],
+    "songs": [
+      "Uncle John's Band"
+    ],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "UJB encore!"
+    ],
+    "wordCount": 9
+  },
+  {
+    "id": 260,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-21",
+    "rawText": "11/21/25 WSP capitol theatre night 1\nBig fan of Goodpeople, Space Wrangler, Big Wooly Mammoth, Pigeons, Tackle Box Hero\nWorry is HOT\nSmokestack LIGHTNING\nSaint Ex",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-11-21",
+        "venue": "Capitol Theatre"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Capitol Theatre"
+    ],
+    "sentiment": 4.5,
+    "highlights": [
+      "11/21/25 WSP capitol theatre night 1",
+      "Worry is HOT",
+      "Smokestack LIGHTNING"
+    ],
+    "wordCount": 26
+  },
+  {
+    "id": 261,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-21",
+    "rawText": "Gonna run back my Billy strings shows then continue with WSP at the Cap then back to the dead",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      },
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "Gonna run back my Billy strings shows then continue with WSP at the Cap then back to the dead"
+    ],
+    "wordCount": 19
+  },
+  {
+    "id": 262,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-14",
+    "rawText": "Billy Strings 11/14/25\nage is great addition to the repertoire\nAbout as I remember\nSo Many Miles jam is so good. I wonder how often they extend the jam like that",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-11-14"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [],
+    "wordCount": 31
+  },
+  {
+    "id": 263,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-23",
+    "rawText": "WSP 11/23/25\nswinging out of the gates. Jimmy shredfest\nUp All Night, Love Tractor\nEntire second set ripped\nJust a great show",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-11-23"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 4.5,
+    "highlights": [
+      "WSP 11/23/25"
+    ],
+    "wordCount": 22
+  },
+  {
+    "id": 264,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-15",
+    "rawText": "Billy Strings 11/15/25\nIncredible first set, lackluster second set\nmorning light > all time low. Nuff said. This is the one.\nAmazing energy to start\nrip Todd snider",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-11-15"
+      }
+    ],
+    "songs": [
+      "Morning Light",
+      "All Time Low. Nuff Said. This Is The One."
+    ],
+    "transitions": [
+      "Morning Light > All Time Low. Nuff Said. This Is The One."
+    ],
+    "venues": [],
+    "sentiment": 2,
+    "highlights": [
+      "Incredible first set, lackluster second set"
+    ],
+    "wordCount": 28
+  },
+  {
+    "id": 265,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-22",
+    "rawText": "WSP 11/22/25\nfishwater opener predicted by stranger\nBust it BIG\nHalloween mf FACE\nHolden Oversoul > ride me high. Yes.\nWarren baby\nI missed the Blue Sky tease in surprise valley",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-11-22"
+      }
+    ],
+    "songs": [
+      "Holden Oversoul",
+      "Ride Me High. Yes."
+    ],
+    "transitions": [
+      "Holden Oversoul > Ride Me High. Yes."
+    ],
+    "venues": [],
+    "sentiment": 4.5,
+    "highlights": [
+      "WSP 11/22/25",
+      "Bust it BIG",
+      "Halloween mf FACE"
+    ],
+    "wordCount": 31
+  },
+  {
+    "id": 266,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-22",
+    "rawText": "Grateful Dead 12/4/71 felt forum, NYC\nbill graham: “the food that feeds us all, the Grateful Dead”\nThe theater at MSG\nRUN RUDOLPH RUN\nThe other one > mexicali blues > the other one sure why not",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 4
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1971-12-04",
+        "venue": "Felt Forum"
+      }
+    ],
+    "songs": [
+      "The Other One",
+      "Mexicali Blues",
+      "The Other One Sure Why Not"
+    ],
+    "transitions": [
+      "The Other One > Mexicali Blues > The Other One Sure Why Not"
+    ],
+    "venues": [
+      "Madison Square Garden",
+      "Felt Forum"
+    ],
+    "sentiment": 7.5,
+    "highlights": [
+      "Grateful Dead 12/4/71 felt forum, NYC",
+      "The theater at MSG"
+    ],
+    "wordCount": 37
+  },
+  {
+    "id": 267,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-22",
+    "rawText": "Grateful Dead 12/5/71 felt forum, NYC\ndid bill graham call Phil an erudite\nBob weir dirty softball player\nJerry with his take on the sit vs stand debate at the end of Comes A Time\nTasty dark star sandwich",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      },
+      {
+        "name": "Bob Weir",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1971-12-05",
+        "venue": "Felt Forum"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Felt Forum"
+    ],
+    "sentiment": 1.5,
+    "highlights": [
+      "Grateful Dead 12/5/71 felt forum, NYC"
+    ],
+    "wordCount": 39
+  },
+  {
+    "id": 268,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-22",
+    "rawText": "Grateful Dead 8/11/87 Red Rocks\nTobin MTX but there are so many options idk\nNot as good as the other 87 shows I’ve heard",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1987-08-11",
+        "venue": "Red Rocks Amphitheatre"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Red Rocks Amphitheatre"
+    ],
+    "sentiment": 1.5,
+    "highlights": [
+      "Tobin MTX but there are so many options idk"
+    ],
+    "wordCount": 24
+  },
+  {
+    "id": 269,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-22",
+    "rawText": "Billy 2/12/22 Norfolk\ndust and regret",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2022-02-12"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 6
+  },
+  {
+    "id": 270,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-22",
+    "rawText": "Both goosemas shows",
+    "artists": [
+      {
+        "name": "Goose",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 3
+  },
+  {
+    "id": 271,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-22",
+    "rawText": "Dead 12/19/73 Tampa\ndick’s Picks 1, but I’m listening to the full show Matrix\nRemember your hippie training\nThis shit is so good\nActually enjoyed PITB - some Jerry flat picking\nMe & Bobby McGee… under appreciated?\nLove the full WRS\nObviously the best ever here comes sunshine",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1973-12-19"
+      }
+    ],
+    "songs": [
+      "Playing in the Band",
+      "Weather Report Suite"
+    ],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 5,
+    "highlights": [
+      "Actually enjoyed PITB - some Jerry flat picking",
+      "Love the full WRS"
+    ],
+    "wordCount": 48
+  },
+  {
+    "id": 272,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-22",
+    "rawText": "Dead 11/23/78, Capitol Centre in Landover MD\nhalf step > franklins opener? Are you kidding? One of my favorite openings to a show ever\nThanksgiving show!\nGood Tennessee Jed\nPassenger\nOllin Arageed\nImma need more 78 listenin",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1978-11-23"
+      }
+    ],
+    "songs": [
+      "Half Step"
+    ],
+    "transitions": [
+      "Half Step > franklins opener? Are you kidding? One of my favorite openings to a show ever"
+    ],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "Thanksgiving show!"
+    ],
+    "wordCount": 37
+  },
+  {
+    "id": 273,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-29",
+    "rawText": "Phish 12/29/2025",
+    "artists": [
+      {
+        "name": "Phish",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Phish",
+        "date": "2025-12-29"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 2
+  },
+  {
+    "id": 274,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-29",
+    "rawText": "MSG2 Recap: 30 Years Later - Phish.net\n\nCarini > Plasma > Carini opener is the highlight\nQuadraphonic Toppling is cool\nThe Curtain With is actually really cool but the chorus kinda ruins it. The “With” part is sick\nNot a huge Bathtub Gin fan, but good peaky jam\nNICU: fun, composed, eh\nEvolve, Mountains in the Mist are a little slow for my liking\nFluffhead. Rips.\nMike’s Song is fine. I could do without the vocal effects\nFinal Hurrah is fun\nNot a fan of Weekapaug Groove\nI like A Wave of Hope\nTwenty years later is meh\nGolden Age is awesome\nI don’t get the Character Zero hype\nLizards is fun\n\nPIZZA TAPES",
+    "artists": [
+      {
+        "name": "Phish",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [
+      "Carini",
+      "Plasma"
+    ],
+    "transitions": [
+      "Carini > Plasma > Carini opener is the highlight"
+    ],
+    "venues": [],
+    "sentiment": 5.5,
+    "highlights": [
+      "The Curtain With is actually really cool but the chorus kinda ruins it. The “With” part is sick",
+      "NICU: fun, composed, eh"
+    ],
+    "wordCount": 114
+  },
+  {
+    "id": 275,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-29",
+    "rawText": "8/5/67 Dead in Toronto\nPhil Lesh, Searching For the Sound: We rolled into Toronto to perform at the O'Keefe Center (considered by the locals to be the Carnegie Hall of Canada) and immediately hit snags. The sound system had a buzzsaw noise in it, probably caused by one of the stage-light dimmers. Also, for the first time, Jerry and I started grumbling to each other about the music. With too many shows and not enough rehearsal, the music wasn't moving forward to our satisfaction; Bobby, being years younger and a bit spaced, became our target. We confronted him after the show about working harder to keep up. The end result, whether because of the confrontation or not: We all played better the next night. As we later learned, it's never that had two nishts in a row\nSuper high tempo Cold Rain and Snow\nAlternate lyrics for The Other One\nI think that China Cat > Rider is the epitome of the Dead, but That’s It For The Other One might be the answer\nOne of the best Dancin’s ever…???\nAmazing morning dew",
+    "artists": [
+      {
+        "name": "Grateful Dead",
+        "count": 2
+      },
+      {
+        "name": "Bob Weir",
+        "count": 1
+      },
+      {
+        "name": "Phil Lesh",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Grateful Dead",
+        "date": "1967-08-05"
+      }
+    ],
+    "songs": [],
+    "transitions": [
+      "I think that China Cat > Rider is the epitome of the Dead, but That’s It For The Other One might be the answer"
+    ],
+    "venues": [
+      "O'Keefe Center"
+    ],
+    "sentiment": 2,
+    "highlights": [],
+    "wordCount": 183
+  },
+  {
+    "id": 276,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-29",
+    "rawText": "12/29/25 WSP atlanta\nConrad… dope\nKing Solomon’s marbles tease in Machine\nGoodpeople > dark bar > Goodpeople\nBMFS\nPAYMH > Stop Breakin’ Down Blues. Amazing jam w Billy\nIt’s just all insane. Fishwater and Surprise Valley\nUnreal There Is A Time",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-12-29"
+      }
+    ],
+    "songs": [
+      "Goodpeople",
+      "Dark Bar",
+      "PAYMH",
+      "Stop Breakin’ Down Blues. Amazing Jam W Billy",
+      "Porch Song"
+    ],
+    "transitions": [
+      "Goodpeople > Dark Bar > Goodpeople",
+      "PAYMH > Stop Breakin’ Down Blues. Amazing Jam W Billy"
+    ],
+    "venues": [],
+    "sentiment": 8.5,
+    "highlights": [
+      "12/29/25 WSP atlanta",
+      "Conrad… dope",
+      "PAYMH > Stop Breakin’ Down Blues. Amazing jam w Billy",
+      "It’s just all insane. Fishwater and Surprise Valley",
+      "Unreal There Is A Time"
+    ],
+    "wordCount": 41
+  },
+  {
+    "id": 277,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-31",
+    "rawText": "12/31/25 Magoo\nWowza\nNew years countdown mid jam is cool\nReally good takes on Black Clouds and West Dakota Rose\nRippin’ Richard rips!",
+    "artists": [
+      {
+        "name": "Magoo",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Magoo",
+        "date": "2025-12-31"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "Rippin’ Richard rips!"
+    ],
+    "wordCount": 23
+  },
+  {
+    "id": 278,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-30",
+    "rawText": "WSP 12/30/25\nSaint Ex, second skin\nChilly water closer\nPickin up the pieces RIPS with Jimmy and Billy",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-12-30"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 4,
+    "highlights": [
+      "WSP 12/30/25",
+      "Pickin up the pieces RIPS with Jimmy and Billy"
+    ],
+    "wordCount": 18
+  },
+  {
+    "id": 279,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-30",
+    "rawText": "Rest in peace, Bobby fuckin Weir",
+    "artists": [
+      {
+        "name": "Bob Weir",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 6
+  },
+  {
+    "id": 280,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-30",
+    "rawText": "8/8/22 John Mayer and Bobby Weir, Montana",
+    "artists": [
+      {
+        "name": "Bob Weir",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Bob Weir",
+        "date": "2022-08-08"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 7
+  },
+  {
+    "id": 281,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-30",
+    "rawText": "4/3/22 Ace 50th anniversary, radio city music hall",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "2022-04-03",
+        "venue": "Radio City Music Hall"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Radio City Music Hall"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 8
+  },
+  {
+    "id": 282,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-30",
+    "rawText": "Bobby weir and wolf bros live in colorado",
+    "artists": [
+      {
+        "name": "Bob Weir",
+        "count": 3
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 8
+  },
+  {
+    "id": 283,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-30",
+    "rawText": "8/10/82 Iowa Hunter Seamons matrix\nbossman near the mic really wants Passenger. Me too\nStagger Lee!\nSmoking China > Rider\nI love Lost Sailor > Saint of Circumstance\nCocaine fueled Eyes. Kinda sloppy\nPretty Stella Blue",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "1982-08-10"
+      }
+    ],
+    "songs": [
+      "Smoking China",
+      "I Know You Rider",
+      "Saint Of Circumstance"
+    ],
+    "transitions": [
+      "Smoking China > I Know You Rider",
+      "I love Lost Sailor > Saint Of Circumstance"
+    ],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "Stagger Lee!"
+    ],
+    "wordCount": 36
+  },
+  {
+    "id": 284,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-30",
+    "rawText": "Need Spafford TOO and Eggy Cassidy",
+    "artists": [
+      {
+        "name": "Eggy",
+        "count": 1
+      },
+      {
+        "name": "Spafford",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "Need Spafford TOO and Eggy Cassidy"
+    ],
+    "wordCount": 6
+  },
+  {
+    "id": 285,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-30",
+    "rawText": "Blue Mountain",
+    "artists": [
+      {
+        "name": "Blue Mountain",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 2
+  },
+  {
+    "id": 286,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-30",
+    "rawText": "3/2/2018 Bob and Phil, radio city music hall",
+    "artists": [],
+    "shows": [
+      {
+        "artist": "Unknown",
+        "date": "2018-03-02",
+        "venue": "Radio City Music Hall"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Radio City Music Hall"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 8
+  },
+  {
+    "id": 287,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-30",
+    "rawText": "Live in the Classic City WSP",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 2.5,
+    "highlights": [
+      "Live in the Classic City WSP"
+    ],
+    "wordCount": 6
+  },
+  {
+    "id": 288,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-23",
+    "rawText": "Johnny blue skies 5/23/25 Charleston\nwhile skiing at steamboat\nFire show",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2025-05-23"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1,
+    "highlights": [
+      "Fire show"
+    ],
+    "wordCount": 11
+  },
+  {
+    "id": 289,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-23",
+    "rawText": "WSP 7/18/97 Memphis\nalso while at steamboat",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "1997-07-18"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "WSP 7/18/97 Memphis"
+    ],
+    "wordCount": 7
+  },
+  {
+    "id": 290,
+    "dateHeader": "3/26/25",
+    "date": "2026-01-15",
+    "rawText": "Railroad Earth 1/15/26 NYC",
+    "artists": [
+      {
+        "name": "Railroad Earth",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Railroad Earth",
+        "date": "2026-01-15"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "Railroad Earth 1/15/26 NYC"
+    ],
+    "wordCount": 4
+  },
+  {
+    "id": 291,
+    "dateHeader": "3/26/25",
+    "date": "2026-01-24",
+    "rawText": "MGU 1/24/26 mission ballroom Denver\ndawg (opus 57)",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2026-01-24",
+        "venue": "Mission Ballroom"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Mission Ballroom"
+    ],
+    "sentiment": 1.5,
+    "highlights": [
+      "MGU 1/24/26 mission ballroom Denver"
+    ],
+    "wordCount": 8
+  },
+  {
+    "id": 292,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-10",
+    "rawText": "Billy Strings 10/10/25 Royal Albert Hall\nLeaving London in London\ndawg’s rag",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-10-10",
+        "venue": "Royal Albert Hall"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [
+      "Royal Albert Hall"
+    ],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 12
+  },
+  {
+    "id": 293,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-12",
+    "rawText": "Billy Strings 10/12/25 Dublin\nthis show is really good",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-10-12"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 9
+  },
+  {
+    "id": 294,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-23",
+    "rawText": "Billy Strings 10/23/25 Huntsville",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-10-23"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 4
+  },
+  {
+    "id": 295,
+    "dateHeader": "3/26/25",
+    "date": "2025-05-16",
+    "rawText": "Johnny Blue Skies 5/16/25 Knoxville",
+    "artists": [
+      {
+        "name": "Sturgill Simpson",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Sturgill Simpson",
+        "date": "2025-05-16"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 5
+  },
+  {
+    "id": 296,
+    "dateHeader": "3/26/25",
+    "date": "2026-01-28",
+    "rawText": "MGU 1/28/26 Cleveland",
+    "artists": [
+      {
+        "name": "Mountain Grass Unit",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Mountain Grass Unit",
+        "date": "2026-01-28"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "MGU 1/28/26 Cleveland"
+    ],
+    "wordCount": 3
+  },
+  {
+    "id": 297,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-24",
+    "rawText": "Billy Strings 10/24/25 Huntsville",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-10-24"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 4
+  },
+  {
+    "id": 298,
+    "dateHeader": "3/26/25",
+    "date": "2025-10-25",
+    "rawText": "Billy Strings 10/25/25 Huntsville\nLeaning on a traveling song - need that opener\ngetting Déjà vu from tangled up in blue > all fall down\nLeadfoot encore",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-10-25"
+      }
+    ],
+    "songs": [
+      "Getting DéJà Vu From Tangled Up In Blue",
+      "All Fall Down"
+    ],
+    "transitions": [
+      "Getting DéJà Vu From Tangled Up In Blue > All Fall Down"
+    ],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 27
+  },
+  {
+    "id": 299,
+    "dateHeader": "3/26/25",
+    "date": "2025-12-31",
+    "rawText": "WSP 12/31/25 Atlanta\nbilly",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 1
+      },
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2025-12-31"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "WSP 12/31/25 Atlanta"
+    ],
+    "wordCount": 4
+  },
+  {
+    "id": 300,
+    "dateHeader": "3/26/25",
+    "date": "2026-01-21",
+    "rawText": "WSP 1/21/26 Mexico\nskiing at Snowshoe",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2026-01-21"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 1.5,
+    "highlights": [
+      "WSP 1/21/26 Mexico"
+    ],
+    "wordCount": 6
+  },
+  {
+    "id": 301,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-01",
+    "rawText": "Billy Strings 11/1/25 Baltimore\nmy alice opener\nDad and Emily were here\nLeftover Salmon sit in\nCory Henry",
+    "artists": [
+      {
+        "name": "Billy Strings",
+        "count": 2
+      },
+      {
+        "name": "Leftover Salmon",
+        "count": 1
+      },
+      {
+        "name": "Cory Henry",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Billy Strings",
+        "date": "2025-11-01"
+      }
+    ],
+    "songs": [],
+    "transitions": [],
+    "venues": [],
+    "sentiment": 0,
+    "highlights": [],
+    "wordCount": 18
+  },
+  {
+    "id": 302,
+    "dateHeader": "3/26/25",
+    "date": "2025-11-01",
+    "rawText": "WSP 7/26/08 Charlotte\nLife During Wartime > Chilly Water!!!!!\nWeird techno DJ stuff throughout",
+    "artists": [
+      {
+        "name": "Widespread Panic",
+        "count": 1
+      }
+    ],
+    "shows": [
+      {
+        "artist": "Widespread Panic",
+        "date": "2008-07-26"
+      }
+    ],
+    "songs": [
+      "Life During Wartime",
+      "Chilly Water!!!!!"
+    ],
+    "transitions": [
+      "Life During Wartime > Chilly Water!!!!!"
+    ],
+    "venues": [],
+    "sentiment": 4,
+    "highlights": [
+      "WSP 7/26/08 Charlotte",
+      "Life During Wartime > Chilly Water!!!!!"
+    ],
+    "wordCount": 14
+  }
+]

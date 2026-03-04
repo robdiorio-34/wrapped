@@ -1,0 +1,4730 @@
+{
+  "totalEntries": 302,
+  "totalWords": 5480,
+  "totalShows": 347,
+  "uniqueArtists": 43,
+  "uniqueSongs": 115,
+  "uniqueVenues": 26,
+  "totalTransitions": 67,
+  "dateRange": {
+    "start": "2024-08-18",
+    "end": "2026-02-13"
+  },
+  "daysSpan": 544,
+  "entriesPerWeek": 3.9,
+  "artistRankings": [
+    {
+      "name": "Billy Strings",
+      "totalMentions": 194,
+      "entryCount": 114,
+      "showCount": 115,
+      "firstMention": "2024-08-10",
+      "lastMention": "2025-12-31",
+      "topSongs": [
+        "Meet Me at the Creek",
+        "Guitar Peace",
+        "All Fall Down",
+        "Turmoil and Tinfoil",
+        "UJB"
+      ],
+      "topVenues": [
+        "Ryman Auditorium",
+        "The Gorge Amphitheatre",
+        "Madison Square Garden",
+        "Fillmore East",
+        "Fillmore"
+      ],
+      "avgSentiment": 1.8
+    },
+    {
+      "name": "Grateful Dead",
+      "totalMentions": 90,
+      "entryCount": 61,
+      "showCount": 61,
+      "firstMention": "2024-08-19",
+      "lastMention": "2025-12-29",
+      "topSongs": [
+        "The Other One",
+        "Playing in the Band",
+        "St Stephen",
+        "The Eleven",
+        "Uncle John's Band"
+      ],
+      "topVenues": [
+        "Winterland",
+        "Madison Square Garden",
+        "Felt Forum",
+        "Fillmore East",
+        "Fillmore"
+      ],
+      "avgSentiment": 1.5
+    },
+    {
+      "name": "Widespread Panic",
+      "totalMentions": 24,
+      "entryCount": 24,
+      "showCount": 21,
+      "firstMention": "2025-04-19",
+      "lastMention": "2026-01-21",
+      "topSongs": [
+        "Low Spark Of High Heeled Boys",
+        "All Time Low",
+        "Low Spark Sandwich 🔥",
+        "Ride Me High",
+        "Life During Wartime"
+      ],
+      "topVenues": [
+        "Red Rocks Amphitheatre",
+        "Capitol Theatre"
+      ],
+      "avgSentiment": 2.5
+    },
+    {
+      "name": "Sturgill Simpson",
+      "totalMentions": 27,
+      "entryCount": 23,
+      "showCount": 18,
+      "firstMention": "2024-10-02",
+      "lastMention": "2025-09-17",
+      "topSongs": [
+        "Likes Of Me",
+        "Pyramid Country Always Fucks",
+        "Scarlet Begonias",
+        "Fire on the Mountain",
+        "Help on the Way"
+      ],
+      "topVenues": [
+        "Red Rocks Amphitheatre",
+        "Forest Hills Stadium",
+        "Skinny Dennis",
+        "The Gorge Amphitheatre",
+        "Hampton Coliseum"
+      ],
+      "avgSentiment": 0.9
+    },
+    {
+      "name": "Mountain Grass Unit",
+      "totalMentions": 20,
+      "entryCount": 20,
+      "showCount": 18,
+      "firstMention": "2024-08-28",
+      "lastMention": "2026-01-28",
+      "topSongs": [
+        "Doin That Rag",
+        "Need To Dig Into That One More",
+        "Cryptical",
+        "Drums",
+        "The Other One"
+      ],
+      "topVenues": [
+        "Ryman Auditorium",
+        "Mission Ballroom"
+      ],
+      "avgSentiment": 2.1
+    },
+    {
+      "name": "Eggy",
+      "totalMentions": 21,
+      "entryCount": 18,
+      "showCount": 22,
+      "firstMention": "2024-09-09",
+      "lastMention": "2025-12-30",
+      "topSongs": [
+        "Buying Time",
+        "Birdland",
+        "Jumping Jack Flash",
+        "West LA Fadeaway Unreal Jam",
+        "Reuben’S Train"
+      ],
+      "topVenues": [
+        "Fillmore East",
+        "Fillmore",
+        "High Noon Saloon",
+        "Roosevelt Stadium",
+        "Sphere"
+      ],
+      "avgSentiment": 1.2
+    },
+    {
+      "name": "Goose",
+      "totalMentions": 14,
+      "entryCount": 14,
+      "showCount": 9,
+      "firstMention": "2022-10-23",
+      "lastMention": "2025-11-22",
+      "topSongs": [
+        "Help on the Way",
+        "Slipknot!",
+        "Franklin's Tower",
+        "Myst",
+        "Organos"
+      ],
+      "topVenues": [
+        "Ryman Auditorium",
+        "Greek Theatre",
+        "Madison Square Garden",
+        "Mann Center"
+      ],
+      "avgSentiment": 1.4
+    },
+    {
+      "name": "Bob Weir",
+      "totalMentions": 18,
+      "entryCount": 13,
+      "showCount": 6,
+      "firstMention": "2024-08-20",
+      "lastMention": "2025-12-30",
+      "topSongs": [
+        "Myst",
+        "Organos",
+        "Playing in the Band",
+        "Eyes",
+        "What’S Going On"
+      ],
+      "topVenues": [
+        "Winterland",
+        "Felt Forum",
+        "O'Keefe Center"
+      ],
+      "avgSentiment": 2
+    },
+    {
+      "name": "Leftover Salmon",
+      "totalMentions": 10,
+      "entryCount": 10,
+      "showCount": 7,
+      "firstMention": "2024-08-22",
+      "lastMention": "2025-11-01",
+      "topSongs": [
+        "Fire Line",
+        "Buying Time",
+        "Birdland",
+        "Eyes",
+        "What’S Going On"
+      ],
+      "topVenues": [],
+      "avgSentiment": 1.3
+    },
+    {
+      "name": "Daniel Donato",
+      "totalMentions": 14,
+      "entryCount": 9,
+      "showCount": 8,
+      "firstMention": "2024-08-30",
+      "lastMention": "2025-02-17",
+      "topSongs": [
+        "St Stephen",
+        "Brown Eyed Women",
+        "Reuben’S Train"
+      ],
+      "topVenues": [
+        "Fillmore East",
+        "Fillmore",
+        "Ryman Auditorium",
+        "Roosevelt Stadium"
+      ],
+      "avgSentiment": 2.1
+    },
+    {
+      "name": "Phish",
+      "totalMentions": 9,
+      "entryCount": 9,
+      "showCount": 5,
+      "firstMention": "2024-09-13",
+      "lastMention": "2025-12-29",
+      "topSongs": [
+        "The Other One",
+        "Sitting On Top Of The World",
+        "Carini",
+        "Plasma"
+      ],
+      "topVenues": [
+        "Ryman Auditorium",
+        "Madison Square Garden",
+        "SPAC"
+      ],
+      "avgSentiment": 1.6
+    },
+    {
+      "name": "Dead & Company",
+      "totalMentions": 9,
+      "entryCount": 7,
+      "showCount": 8,
+      "firstMention": "2025-03-21",
+      "lastMention": "2025-08-03",
+      "topSongs": [
+        "Help on the Way",
+        "Slipknot!",
+        "Franklin Then St Stephen. Yes Please!"
+      ],
+      "topVenues": [
+        "Fenway Park",
+        "Sphere"
+      ],
+      "avgSentiment": 0.8
+    },
+    {
+      "name": "Allman Brothers Band",
+      "totalMentions": 6,
+      "entryCount": 6,
+      "showCount": 6,
+      "firstMention": "2025-02-03",
+      "lastMention": "2025-10-04",
+      "topSongs": [
+        "Scarlet Begonias",
+        "Fire on the Mountain"
+      ],
+      "topVenues": [],
+      "avgSentiment": 1.8
+    },
+    {
+      "name": "Phil Lesh",
+      "totalMentions": 5,
+      "entryCount": 5,
+      "showCount": 4,
+      "firstMention": "2025-03-13",
+      "lastMention": "2025-12-29",
+      "topSongs": [
+        "Dark Star",
+        "Blues For Allah",
+        "Help on the Way",
+        "Slipknot!",
+        "Franklin's Tower"
+      ],
+      "topVenues": [
+        "Red Rocks Amphitheatre",
+        "O'Keefe Center"
+      ],
+      "avgSentiment": 1
+    },
+    {
+      "name": "Dead Ahead",
+      "totalMentions": 4,
+      "entryCount": 4,
+      "showCount": 5,
+      "firstMention": "2025-01-14",
+      "lastMention": "2025-02-05",
+      "topSongs": [
+        "Scarlet Begonias",
+        "Fire on the Mountain"
+      ],
+      "topVenues": [],
+      "avgSentiment": 0.9
+    },
+    {
+      "name": "Grahame Lesh",
+      "totalMentions": 4,
+      "entryCount": 4,
+      "showCount": 3,
+      "firstMention": "2025-02-17",
+      "lastMention": "2025-08-01",
+      "topSongs": [
+        "Reuben’S Train",
+        "Help on the Way",
+        "Slipknot!",
+        "Elizabeth Reed",
+        "Franklin's Tower"
+      ],
+      "topVenues": [
+        "Roosevelt Stadium"
+      ],
+      "avgSentiment": 1
+    },
+    {
+      "name": "JRAD",
+      "totalMentions": 3,
+      "entryCount": 3,
+      "showCount": 3,
+      "firstMention": "2022-10-23",
+      "lastMention": "2025-09-12",
+      "topSongs": [
+        "Help on the Way",
+        "Slipknot!",
+        "Franklin's Tower",
+        "Brown Eyed Women"
+      ],
+      "topVenues": [],
+      "avgSentiment": 2
+    },
+    {
+      "name": "JGB",
+      "totalMentions": 3,
+      "entryCount": 3,
+      "showCount": 2,
+      "firstMention": "2024-08-19",
+      "lastMention": "2025-10-31",
+      "topSongs": [
+        "Dust In A Baggie",
+        "Back On The Train",
+        "Riders On The Storm",
+        "Turmoil and Tinfoil"
+      ],
+      "topVenues": [],
+      "avgSentiment": 4.3
+    },
+    {
+      "name": "King Gizzard",
+      "totalMentions": 5,
+      "entryCount": 3,
+      "showCount": 2,
+      "firstMention": "2024-09-17",
+      "lastMention": "2025-04-19",
+      "topSongs": [
+        "Ice V",
+        "The River",
+        "Crumbling Castle"
+      ],
+      "topVenues": [
+        "Winterland",
+        "The Anthem"
+      ],
+      "avgSentiment": 1.2
+    },
+    {
+      "name": "Mac Miller",
+      "totalMentions": 2,
+      "entryCount": 2,
+      "showCount": 0,
+      "firstMention": "2024-08-22",
+      "lastMention": "2025-09-14",
+      "topSongs": [
+        "Fire Line"
+      ],
+      "topVenues": [],
+      "avgSentiment": 2.5
+    },
+    {
+      "name": "Little Feat",
+      "totalMentions": 2,
+      "entryCount": 2,
+      "showCount": 1,
+      "firstMention": "2024-09-13",
+      "lastMention": "2024-12-18",
+      "topSongs": [],
+      "topVenues": [
+        "Ryman Auditorium"
+      ],
+      "avgSentiment": 1.3
+    },
+    {
+      "name": "Kitchen Dwellers",
+      "totalMentions": 2,
+      "entryCount": 2,
+      "showCount": 1,
+      "firstMention": "2024-10-29",
+      "lastMention": "2025-02-18",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 1.5
+    },
+    {
+      "name": "Railroad Earth",
+      "totalMentions": 4,
+      "entryCount": 2,
+      "showCount": 2,
+      "firstMention": "2025-02-18",
+      "lastMention": "2026-01-15",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 1.8
+    },
+    {
+      "name": "Bela Fleck",
+      "totalMentions": 2,
+      "entryCount": 2,
+      "showCount": 0,
+      "firstMention": "2025-04-19",
+      "lastMention": "2025-09-14",
+      "topSongs": [],
+      "topVenues": [
+        "Ryman Auditorium"
+      ],
+      "avgSentiment": 0.8
+    },
+    {
+      "name": "Aquarium Rescue Unit",
+      "totalMentions": 2,
+      "entryCount": 2,
+      "showCount": 2,
+      "firstMention": "2025-08-28",
+      "lastMention": "2025-08-28",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 1.5
+    },
+    {
+      "name": "Joy Division",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2024-08-20",
+      "lastMention": "2024-08-20",
+      "topSongs": [],
+      "topVenues": [
+        "Winterland"
+      ],
+      "avgSentiment": 4
+    },
+    {
+      "name": "Pavement",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2024-08-21",
+      "lastMention": "2024-08-21",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 10
+    },
+    {
+      "name": "The Band",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2024-09-05",
+      "lastMention": "2024-09-05",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 1
+    },
+    {
+      "name": "Black Sabbath",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2024-09-11",
+      "lastMention": "2024-09-11",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 5.5
+    },
+    {
+      "name": "Joe Cocker",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 2,
+      "firstMention": "2024-09-16",
+      "lastMention": "2024-09-16",
+      "topSongs": [
+        "Help on the Way",
+        "Slipknot!",
+        "Not Fade Away"
+      ],
+      "topVenues": [],
+      "avgSentiment": 9
+    },
+    {
+      "name": "Tedeschi Trucks Band",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2024-09-30",
+      "lastMention": "2024-09-30",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 5.5
+    },
+    {
+      "name": "Rattlesnake Milk",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2024-10-02",
+      "lastMention": "2024-10-02",
+      "topSongs": [],
+      "topVenues": [
+        "Forest Hills Stadium",
+        "Skinny Dennis"
+      ],
+      "avgSentiment": 4
+    },
+    {
+      "name": "Yonder Mountain String Band",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2024-10-08",
+      "lastMention": "2024-10-08",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 4
+    },
+    {
+      "name": "Pink Floyd",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2024-10-08",
+      "lastMention": "2024-10-08",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 4
+    },
+    {
+      "name": "Old and in the Way",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2024-10-14",
+      "lastMention": "2024-10-14",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 1
+    },
+    {
+      "name": "Jarrod Walker",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2024-10-15",
+      "lastMention": "2024-10-15",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 1.5
+    },
+    {
+      "name": "The Doors",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2025-01-21",
+      "lastMention": "2025-01-21",
+      "topSongs": [],
+      "topVenues": [
+        "The Gorge Amphitheatre"
+      ],
+      "avgSentiment": 0
+    },
+    {
+      "name": "Punch Brothers",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2025-06-14",
+      "lastMention": "2025-06-14",
+      "topSongs": [
+        "EMD Holyyy",
+        "Meet Me at the Creek",
+        "Eat My Dust"
+      ],
+      "topVenues": [],
+      "avgSentiment": 4
+    },
+    {
+      "name": "Nefesh Mountain",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2025-09-12",
+      "lastMention": "2025-09-12",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 4.5
+    },
+    {
+      "name": "Cory Henry",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2025-11-01",
+      "lastMention": "2025-11-01",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 0
+    },
+    {
+      "name": "Spafford",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2025-12-30",
+      "lastMention": "2025-12-30",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 1.5
+    },
+    {
+      "name": "Blue Mountain",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 0,
+      "firstMention": "2025-12-30",
+      "lastMention": "2025-12-30",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 0
+    },
+    {
+      "name": "Magoo",
+      "totalMentions": 1,
+      "entryCount": 1,
+      "showCount": 1,
+      "firstMention": "2025-12-31",
+      "lastMention": "2025-12-31",
+      "topSongs": [],
+      "topVenues": [],
+      "avgSentiment": 1.5
+    }
+  ],
+  "monthlyActivity": [
+    {
+      "month": "2022-10",
+      "label": "Oct '22",
+      "entryCount": 1,
+      "artistCount": 2,
+      "showCount": 1,
+      "avgSentiment": 0.5
+    },
+    {
+      "month": "2024-08",
+      "label": "Aug '24",
+      "entryCount": 11,
+      "artistCount": 11,
+      "showCount": 14,
+      "avgSentiment": 5.3
+    },
+    {
+      "month": "2024-09",
+      "label": "Sep '24",
+      "entryCount": 11,
+      "artistCount": 14,
+      "showCount": 16,
+      "avgSentiment": 3.8
+    },
+    {
+      "month": "2024-10",
+      "label": "Oct '24",
+      "entryCount": 16,
+      "artistCount": 15,
+      "showCount": 21,
+      "avgSentiment": 2.7
+    },
+    {
+      "month": "2024-11",
+      "label": "Nov '24",
+      "entryCount": 10,
+      "artistCount": 5,
+      "showCount": 15,
+      "avgSentiment": 2.5
+    },
+    {
+      "month": "2024-12",
+      "label": "Dec '24",
+      "entryCount": 15,
+      "artistCount": 8,
+      "showCount": 20,
+      "avgSentiment": 1
+    },
+    {
+      "month": "2025-01",
+      "label": "Jan '25",
+      "entryCount": 18,
+      "artistCount": 9,
+      "showCount": 27,
+      "avgSentiment": 0.8
+    },
+    {
+      "month": "2025-02",
+      "label": "Feb '25",
+      "entryCount": 18,
+      "artistCount": 12,
+      "showCount": 33,
+      "avgSentiment": 1
+    },
+    {
+      "month": "2025-03",
+      "label": "Mar '25",
+      "entryCount": 24,
+      "artistCount": 9,
+      "showCount": 27,
+      "avgSentiment": 0.7
+    },
+    {
+      "month": "2025-04",
+      "label": "Apr '25",
+      "entryCount": 28,
+      "artistCount": 11,
+      "showCount": 31,
+      "avgSentiment": 0.6
+    },
+    {
+      "month": "2025-05",
+      "label": "May '25",
+      "entryCount": 14,
+      "artistCount": 5,
+      "showCount": 20,
+      "avgSentiment": 1.3
+    },
+    {
+      "month": "2025-06",
+      "label": "Jun '25",
+      "entryCount": 31,
+      "artistCount": 10,
+      "showCount": 31,
+      "avgSentiment": 0.8
+    },
+    {
+      "month": "2025-07",
+      "label": "Jul '25",
+      "entryCount": 7,
+      "artistCount": 4,
+      "showCount": 7,
+      "avgSentiment": 1
+    },
+    {
+      "month": "2025-08",
+      "label": "Aug '25",
+      "entryCount": 25,
+      "artistCount": 9,
+      "showCount": 22,
+      "avgSentiment": 1.2
+    },
+    {
+      "month": "2025-09",
+      "label": "Sep '25",
+      "entryCount": 18,
+      "artistCount": 10,
+      "showCount": 15,
+      "avgSentiment": 1.3
+    },
+    {
+      "month": "2025-10",
+      "label": "Oct '25",
+      "entryCount": 19,
+      "artistCount": 6,
+      "showCount": 19,
+      "avgSentiment": 1.3
+    },
+    {
+      "month": "2025-11",
+      "label": "Nov '25",
+      "entryCount": 16,
+      "artistCount": 7,
+      "showCount": 14,
+      "avgSentiment": 2.9
+    },
+    {
+      "month": "2025-12",
+      "label": "Dec '25",
+      "entryCount": 16,
+      "artistCount": 10,
+      "showCount": 10,
+      "avgSentiment": 1.8
+    },
+    {
+      "month": "2026-01",
+      "label": "Jan '26",
+      "entryCount": 4,
+      "artistCount": 3,
+      "showCount": 4,
+      "avgSentiment": 1.5
+    }
+  ],
+  "calendarDays": [
+    {
+      "date": "2022-10-23",
+      "entryCount": 1,
+      "sentiment": 0.5,
+      "artists": [
+        "Goose",
+        "JRAD"
+      ]
+    },
+    {
+      "date": "2024-08-10",
+      "entryCount": 1,
+      "sentiment": 10,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-08-18",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-08-19",
+      "entryCount": 1,
+      "sentiment": 10,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead",
+        "JGB"
+      ]
+    },
+    {
+      "date": "2024-08-20",
+      "entryCount": 1,
+      "sentiment": 4,
+      "artists": [
+        "Grateful Dead",
+        "Bob Weir",
+        "Joy Division"
+      ]
+    },
+    {
+      "date": "2024-08-21",
+      "entryCount": 1,
+      "sentiment": 10,
+      "artists": [
+        "Billy Strings",
+        "Pavement"
+      ]
+    },
+    {
+      "date": "2024-08-22",
+      "entryCount": 1,
+      "sentiment": 5,
+      "artists": [
+        "Leftover Salmon",
+        "Mac Miller"
+      ]
+    },
+    {
+      "date": "2024-08-23",
+      "entryCount": 1,
+      "sentiment": 4.5,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-08-26",
+      "entryCount": 1,
+      "sentiment": 3.5,
+      "artists": [
+        "Billy Strings",
+        "Goose"
+      ]
+    },
+    {
+      "date": "2024-08-27",
+      "entryCount": 1,
+      "sentiment": 5,
+      "artists": []
+    },
+    {
+      "date": "2024-08-28",
+      "entryCount": 1,
+      "sentiment": 2,
+      "artists": [
+        "Mountain Grass Unit"
+      ]
+    },
+    {
+      "date": "2024-08-30",
+      "entryCount": 1,
+      "sentiment": 3,
+      "artists": [
+        "Daniel Donato",
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-09-05",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "The Band"
+      ]
+    },
+    {
+      "date": "2024-09-09",
+      "entryCount": 1,
+      "sentiment": 4.5,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead",
+        "Daniel Donato",
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2024-09-10",
+      "entryCount": 1,
+      "sentiment": 7,
+      "artists": [
+        "Goose",
+        "Bob Weir"
+      ]
+    },
+    {
+      "date": "2024-09-11",
+      "entryCount": 1,
+      "sentiment": 5.5,
+      "artists": [
+        "Grateful Dead",
+        "Billy Strings",
+        "Black Sabbath"
+      ]
+    },
+    {
+      "date": "2024-09-13",
+      "entryCount": 1,
+      "sentiment": 2,
+      "artists": [
+        "Goose",
+        "Daniel Donato",
+        "Phish",
+        "Little Feat"
+      ]
+    },
+    {
+      "date": "2024-09-16",
+      "entryCount": 1,
+      "sentiment": 9,
+      "artists": [
+        "Joe Cocker"
+      ]
+    },
+    {
+      "date": "2024-09-17",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "King Gizzard",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2024-09-20",
+      "entryCount": 1,
+      "sentiment": 2.5,
+      "artists": [
+        "Mountain Grass Unit",
+        "King Gizzard"
+      ]
+    },
+    {
+      "date": "2024-09-24",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Daniel Donato"
+      ]
+    },
+    {
+      "date": "2024-09-25",
+      "entryCount": 1,
+      "sentiment": 4,
+      "artists": [
+        "Billy Strings",
+        "Goose"
+      ]
+    },
+    {
+      "date": "2024-09-30",
+      "entryCount": 1,
+      "sentiment": 5.5,
+      "artists": [
+        "Billy Strings",
+        "Mountain Grass Unit",
+        "Tedeschi Trucks Band"
+      ]
+    },
+    {
+      "date": "2024-10-01",
+      "entryCount": 1,
+      "sentiment": 4,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2024-10-02",
+      "entryCount": 1,
+      "sentiment": 4,
+      "artists": [
+        "Sturgill Simpson",
+        "Rattlesnake Milk"
+      ]
+    },
+    {
+      "date": "2024-10-06",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2024-10-08",
+      "entryCount": 1,
+      "sentiment": 4,
+      "artists": [
+        "Yonder Mountain String Band",
+        "Pink Floyd"
+      ]
+    },
+    {
+      "date": "2024-10-09",
+      "entryCount": 2,
+      "sentiment": 1,
+      "artists": [
+        "Daniel Donato",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2024-10-10",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-10-11",
+      "entryCount": 1,
+      "sentiment": 6,
+      "artists": []
+    },
+    {
+      "date": "2024-10-14",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Billy Strings",
+        "Old and in the Way"
+      ]
+    },
+    {
+      "date": "2024-10-15",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Daniel Donato",
+        "Jarrod Walker"
+      ]
+    },
+    {
+      "date": "2024-10-16",
+      "entryCount": 1,
+      "sentiment": 0.5,
+      "artists": [
+        "Billy Strings",
+        "Leftover Salmon"
+      ]
+    },
+    {
+      "date": "2024-10-17",
+      "entryCount": 1,
+      "sentiment": 5,
+      "artists": []
+    },
+    {
+      "date": "2024-10-18",
+      "entryCount": 1,
+      "sentiment": 7,
+      "artists": []
+    },
+    {
+      "date": "2024-10-22",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Billy Strings",
+        "Eggy",
+        "Leftover Salmon"
+      ]
+    },
+    {
+      "date": "2024-10-29",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Grateful Dead",
+        "Goose",
+        "Kitchen Dwellers"
+      ]
+    },
+    {
+      "date": "2024-10-31",
+      "entryCount": 1,
+      "sentiment": 4,
+      "artists": [
+        "Billy Strings",
+        "Mountain Grass Unit",
+        "Phish"
+      ]
+    },
+    {
+      "date": "2024-11-01",
+      "entryCount": 1,
+      "sentiment": 2.5,
+      "artists": [
+        "Bob Weir"
+      ]
+    },
+    {
+      "date": "2024-11-04",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Leftover Salmon",
+        "Bob Weir"
+      ]
+    },
+    {
+      "date": "2024-11-05",
+      "entryCount": 1,
+      "sentiment": 4,
+      "artists": [
+        "Billy Strings",
+        "Leftover Salmon",
+        "Bob Weir"
+      ]
+    },
+    {
+      "date": "2024-11-11",
+      "entryCount": 1,
+      "sentiment": 8.5,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-11-13",
+      "entryCount": 1,
+      "sentiment": 3.5,
+      "artists": []
+    },
+    {
+      "date": "2024-11-19",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead",
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2024-11-20",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2024-11-21",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Grateful Dead",
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2024-11-25",
+      "entryCount": 1,
+      "sentiment": 2,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-11-26",
+      "entryCount": 1,
+      "sentiment": 2,
+      "artists": []
+    },
+    {
+      "date": "2024-12-02",
+      "entryCount": 1,
+      "sentiment": 0.5,
+      "artists": [
+        "Billy Strings",
+        "Daniel Donato",
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2024-12-03",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-12-04",
+      "entryCount": 1,
+      "sentiment": 3,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-12-06",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Billy Strings",
+        "Leftover Salmon"
+      ]
+    },
+    {
+      "date": "2024-12-09",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-12-11",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2024-12-12",
+      "entryCount": 1,
+      "sentiment": 2,
+      "artists": [
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2024-12-13",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-12-14",
+      "entryCount": 1,
+      "sentiment": 3,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-12-16",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2024-12-18",
+      "entryCount": 1,
+      "sentiment": 0.5,
+      "artists": [
+        "Billy Strings",
+        "Little Feat"
+      ]
+    },
+    {
+      "date": "2024-12-20",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings",
+        "Mountain Grass Unit"
+      ]
+    },
+    {
+      "date": "2024-12-29",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2024-12-30",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Grateful Dead",
+        "Phish"
+      ]
+    },
+    {
+      "date": "2024-12-31",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-01-01",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Grateful Dead",
+        "Phish"
+      ]
+    },
+    {
+      "date": "2025-01-02",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-01-03",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Eggy",
+        "Bob Weir"
+      ]
+    },
+    {
+      "date": "2025-01-07",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2025-01-08",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Leftover Salmon"
+      ]
+    },
+    {
+      "date": "2025-01-09",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Leftover Salmon",
+        "Phish"
+      ]
+    },
+    {
+      "date": "2025-01-10",
+      "entryCount": 1,
+      "sentiment": 2,
+      "artists": [
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-01-12",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-01-13",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-01-14",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Dead Ahead"
+      ]
+    },
+    {
+      "date": "2025-01-15",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Dead Ahead",
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2025-01-21",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Sturgill Simpson",
+        "The Doors"
+      ]
+    },
+    {
+      "date": "2025-01-23",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-01-25",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": []
+    },
+    {
+      "date": "2025-01-27",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings",
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2025-01-28",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-01-29",
+      "entryCount": 1,
+      "sentiment": 4,
+      "artists": [
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-01-31",
+      "entryCount": 1,
+      "sentiment": 4.5,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-02-03",
+      "entryCount": 1,
+      "sentiment": 3.5,
+      "artists": [
+        "Dead Ahead",
+        "Sturgill Simpson",
+        "Bob Weir",
+        "Allman Brothers Band"
+      ]
+    },
+    {
+      "date": "2025-02-04",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Grateful Dead",
+        "Allman Brothers Band"
+      ]
+    },
+    {
+      "date": "2025-02-05",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Dead Ahead"
+      ]
+    },
+    {
+      "date": "2025-02-06",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-02-09",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Eggy",
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-02-11",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings",
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2025-02-13",
+      "entryCount": 1,
+      "sentiment": 4,
+      "artists": [
+        "Daniel Donato",
+        "JRAD"
+      ]
+    },
+    {
+      "date": "2025-02-14",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2025-02-17",
+      "entryCount": 1,
+      "sentiment": 2,
+      "artists": [
+        "Grateful Dead",
+        "Billy Strings",
+        "Daniel Donato",
+        "Eggy",
+        "Grahame Lesh"
+      ]
+    },
+    {
+      "date": "2025-02-18",
+      "entryCount": 1,
+      "sentiment": 2,
+      "artists": [
+        "Grateful Dead",
+        "Railroad Earth",
+        "Billy Strings",
+        "Kitchen Dwellers"
+      ]
+    },
+    {
+      "date": "2025-02-21",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2025-02-22",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-02-23",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-02-24",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-02-25",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2025-02-26",
+      "entryCount": 1,
+      "sentiment": 2.5,
+      "artists": [
+        "Billy Strings",
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2025-02-27",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2025-02-28",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Grateful Dead",
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2025-03-03",
+      "entryCount": 1,
+      "sentiment": 3,
+      "artists": [
+        "Billy Strings",
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2025-03-04",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": []
+    },
+    {
+      "date": "2025-03-05",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-03-06",
+      "entryCount": 1,
+      "sentiment": 2,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-03-10",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": []
+    },
+    {
+      "date": "2025-03-11",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-03-12",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2025-03-13",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Sturgill Simpson",
+        "Phil Lesh"
+      ]
+    },
+    {
+      "date": "2025-03-14",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Grahame Lesh"
+      ]
+    },
+    {
+      "date": "2025-03-16",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Phil Lesh"
+      ]
+    },
+    {
+      "date": "2025-03-17",
+      "entryCount": 3,
+      "sentiment": 2,
+      "artists": [
+        "Billy Strings",
+        "Grahame Lesh",
+        "Mountain Grass Unit"
+      ]
+    },
+    {
+      "date": "2025-03-18",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Sturgill Simpson",
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2025-03-19",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2025-03-21",
+      "entryCount": 2,
+      "sentiment": 0,
+      "artists": [
+        "Dead & Company"
+      ]
+    },
+    {
+      "date": "2025-03-22",
+      "entryCount": 2,
+      "sentiment": 0,
+      "artists": [
+        "Grateful Dead",
+        "Leftover Salmon"
+      ]
+    },
+    {
+      "date": "2025-03-24",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Dead & Company"
+      ]
+    },
+    {
+      "date": "2025-03-25",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Dead & Company"
+      ]
+    },
+    {
+      "date": "2025-03-26",
+      "entryCount": 2,
+      "sentiment": 1,
+      "artists": [
+        "Dead & Company"
+      ]
+    },
+    {
+      "date": "2025-03-29",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Dead & Company"
+      ]
+    },
+    {
+      "date": "2025-04-03",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-04-04",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-04-05",
+      "entryCount": 2,
+      "sentiment": 1,
+      "artists": [
+        "Billy Strings",
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2025-04-11",
+      "entryCount": 4,
+      "sentiment": 2,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead",
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2025-04-12",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-04-15",
+      "entryCount": 1,
+      "sentiment": 0.5,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-04-16",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Phish"
+      ]
+    },
+    {
+      "date": "2025-04-17",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-04-18",
+      "entryCount": 1,
+      "sentiment": 2,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-04-19",
+      "entryCount": 13,
+      "sentiment": 3,
+      "artists": [
+        "Billy Strings",
+        "Mountain Grass Unit",
+        "Widespread Panic",
+        "Grateful Dead",
+        "King Gizzard",
+        "JGB",
+        "Bela Fleck"
+      ]
+    },
+    {
+      "date": "2025-04-24",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Goose"
+      ]
+    },
+    {
+      "date": "2025-04-26",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Eggy"
+      ]
+    },
+    {
+      "date": "2025-05-13",
+      "entryCount": 1,
+      "sentiment": 6,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-05-16",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2025-05-21",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2025-05-22",
+      "entryCount": 4,
+      "sentiment": 2.5,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-05-23",
+      "entryCount": 2,
+      "sentiment": 1.5,
+      "artists": [
+        "Sturgill Simpson",
+        "Widespread Panic"
+      ]
+    },
+    {
+      "date": "2025-05-30",
+      "entryCount": 2,
+      "sentiment": 3,
+      "artists": [
+        "Billy Strings",
+        "Mountain Grass Unit"
+      ]
+    },
+    {
+      "date": "2025-05-31",
+      "entryCount": 3,
+      "sentiment": 2.5,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-06-01",
+      "entryCount": 3,
+      "sentiment": 1.5,
+      "artists": [
+        "Mountain Grass Unit",
+        "Grateful Dead",
+        "Allman Brothers Band"
+      ]
+    },
+    {
+      "date": "2025-06-05",
+      "entryCount": 2,
+      "sentiment": 2,
+      "artists": [
+        "Billy Strings",
+        "Widespread Panic",
+        "Phil Lesh"
+      ]
+    },
+    {
+      "date": "2025-06-06",
+      "entryCount": 4,
+      "sentiment": 2.5,
+      "artists": [
+        "Goose",
+        "Billy Strings",
+        "Mountain Grass Unit",
+        "Allman Brothers Band"
+      ]
+    },
+    {
+      "date": "2025-06-07",
+      "entryCount": 4,
+      "sentiment": 1.5,
+      "artists": [
+        "Goose",
+        "Billy Strings",
+        "Phil Lesh",
+        "Mountain Grass Unit"
+      ]
+    },
+    {
+      "date": "2025-06-11",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-06-12",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Mountain Grass Unit"
+      ]
+    },
+    {
+      "date": "2025-06-13",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-06-14",
+      "entryCount": 1,
+      "sentiment": 4,
+      "artists": [
+        "Billy Strings",
+        "Punch Brothers"
+      ]
+    },
+    {
+      "date": "2025-06-19",
+      "entryCount": 3,
+      "sentiment": 0,
+      "artists": [
+        "Goose",
+        "Billy Strings",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-06-20",
+      "entryCount": 3,
+      "sentiment": 1.5,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-06-21",
+      "entryCount": 3,
+      "sentiment": 1,
+      "artists": [
+        "Bob Weir",
+        "Billy Strings",
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2025-06-25",
+      "entryCount": 3,
+      "sentiment": 1.5,
+      "artists": [
+        "Mountain Grass Unit",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-06-28",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Goose"
+      ]
+    },
+    {
+      "date": "2025-06-29",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Goose"
+      ]
+    },
+    {
+      "date": "2025-07-15",
+      "entryCount": 1,
+      "sentiment": 2,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-07-17",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-07-19",
+      "entryCount": 1,
+      "sentiment": 2.5,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-07-22",
+      "entryCount": 2,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings",
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2025-07-24",
+      "entryCount": 2,
+      "sentiment": 1.5,
+      "artists": [
+        "Widespread Panic",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-08-01",
+      "entryCount": 3,
+      "sentiment": 1,
+      "artists": [
+        "Grahame Lesh",
+        "Grateful Dead",
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-08-02",
+      "entryCount": 2,
+      "sentiment": 5.5,
+      "artists": [
+        "Billy Strings",
+        "Dead & Company",
+        "Sturgill Simpson",
+        "Phish"
+      ]
+    },
+    {
+      "date": "2025-08-03",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Dead & Company"
+      ]
+    },
+    {
+      "date": "2025-08-08",
+      "entryCount": 1,
+      "sentiment": 3,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-08-09",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-08-12",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-08-15",
+      "entryCount": 3,
+      "sentiment": 2.5,
+      "artists": [
+        "Billy Strings",
+        "Widespread Panic",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-08-16",
+      "entryCount": 2,
+      "sentiment": 3,
+      "artists": [
+        "Billy Strings",
+        "Widespread Panic"
+      ]
+    },
+    {
+      "date": "2025-08-19",
+      "entryCount": 2,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-08-20",
+      "entryCount": 2,
+      "sentiment": 1.5,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-08-22",
+      "entryCount": 2,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-08-23",
+      "entryCount": 2,
+      "sentiment": 4,
+      "artists": [
+        "Widespread Panic",
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-08-28",
+      "entryCount": 3,
+      "sentiment": 1.5,
+      "artists": [
+        "Mountain Grass Unit",
+        "Aquarium Rescue Unit"
+      ]
+    },
+    {
+      "date": "2025-09-04",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Mountain Grass Unit"
+      ]
+    },
+    {
+      "date": "2025-09-05",
+      "entryCount": 1,
+      "sentiment": 3,
+      "artists": [
+        "Mountain Grass Unit"
+      ]
+    },
+    {
+      "date": "2025-09-06",
+      "entryCount": 4,
+      "sentiment": 1.5,
+      "artists": [
+        "Mountain Grass Unit",
+        "Grateful Dead",
+        "Allman Brothers Band",
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-09-12",
+      "entryCount": 3,
+      "sentiment": 4.5,
+      "artists": [
+        "Widespread Panic",
+        "JRAD",
+        "Nefesh Mountain"
+      ]
+    },
+    {
+      "date": "2025-09-13",
+      "entryCount": 1,
+      "sentiment": 2.5,
+      "artists": [
+        "Widespread Panic"
+      ]
+    },
+    {
+      "date": "2025-09-14",
+      "entryCount": 3,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings",
+        "Bela Fleck",
+        "Mac Miller",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-09-16",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Sturgill Simpson"
+      ]
+    },
+    {
+      "date": "2025-09-17",
+      "entryCount": 3,
+      "sentiment": 5,
+      "artists": [
+        "Sturgill Simpson",
+        "Billy Strings",
+        "Mountain Grass Unit",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-09-20",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-10-03",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Widespread Panic"
+      ]
+    },
+    {
+      "date": "2025-10-04",
+      "entryCount": 3,
+      "sentiment": 1.5,
+      "artists": [
+        "Goose",
+        "Allman Brothers Band",
+        "Widespread Panic"
+      ]
+    },
+    {
+      "date": "2025-10-05",
+      "entryCount": 1,
+      "sentiment": 4.5,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-10-07",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-10-08",
+      "entryCount": 3,
+      "sentiment": 5,
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-10-10",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-10-12",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-10-23",
+      "entryCount": 1,
+      "sentiment": 0,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-10-24",
+      "entryCount": 2,
+      "sentiment": 1.5,
+      "artists": [
+        "Widespread Panic",
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-10-25",
+      "entryCount": 2,
+      "sentiment": 2.5,
+      "artists": [
+        "Widespread Panic",
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-10-26",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Widespread Panic"
+      ]
+    },
+    {
+      "date": "2025-10-31",
+      "entryCount": 2,
+      "sentiment": 2.5,
+      "artists": [
+        "Billy Strings",
+        "JGB"
+      ]
+    },
+    {
+      "date": "2025-11-01",
+      "entryCount": 2,
+      "sentiment": 4,
+      "artists": [
+        "Billy Strings",
+        "Leftover Salmon",
+        "Cory Henry",
+        "Widespread Panic"
+      ]
+    },
+    {
+      "date": "2025-11-12",
+      "entryCount": 1,
+      "sentiment": 8,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-11-14",
+      "entryCount": 1,
+      "sentiment": 1,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-11-15",
+      "entryCount": 1,
+      "sentiment": 2,
+      "artists": [
+        "Billy Strings"
+      ]
+    },
+    {
+      "date": "2025-11-21",
+      "entryCount": 2,
+      "sentiment": 4.5,
+      "artists": [
+        "Widespread Panic",
+        "Billy Strings",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "date": "2025-11-22",
+      "entryCount": 8,
+      "sentiment": 7.5,
+      "artists": [
+        "Widespread Panic",
+        "Grateful Dead",
+        "Bob Weir",
+        "Billy Strings",
+        "Goose"
+      ]
+    },
+    {
+      "date": "2025-11-23",
+      "entryCount": 1,
+      "sentiment": 4.5,
+      "artists": [
+        "Widespread Panic"
+      ]
+    },
+    {
+      "date": "2025-12-29",
+      "entryCount": 4,
+      "sentiment": 8.5,
+      "artists": [
+        "Phish",
+        "Grateful Dead",
+        "Bob Weir",
+        "Phil Lesh",
+        "Billy Strings",
+        "Widespread Panic"
+      ]
+    },
+    {
+      "date": "2025-12-30",
+      "entryCount": 10,
+      "sentiment": 4,
+      "artists": [
+        "Billy Strings",
+        "Widespread Panic",
+        "Bob Weir",
+        "Eggy",
+        "Spafford",
+        "Blue Mountain"
+      ]
+    },
+    {
+      "date": "2025-12-31",
+      "entryCount": 2,
+      "sentiment": 1.5,
+      "artists": [
+        "Magoo",
+        "Billy Strings",
+        "Widespread Panic"
+      ]
+    },
+    {
+      "date": "2026-01-15",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Railroad Earth"
+      ]
+    },
+    {
+      "date": "2026-01-21",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Widespread Panic"
+      ]
+    },
+    {
+      "date": "2026-01-24",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Mountain Grass Unit"
+      ]
+    },
+    {
+      "date": "2026-01-28",
+      "entryCount": 1,
+      "sentiment": 1.5,
+      "artists": [
+        "Mountain Grass Unit"
+      ]
+    }
+  ],
+  "topSongs": [
+    {
+      "song": "Slipknot!",
+      "count": 6
+    },
+    {
+      "song": "Help on the Way",
+      "count": 5
+    },
+    {
+      "song": "The Other One",
+      "count": 5
+    },
+    {
+      "song": "Meet Me at the Creek",
+      "count": 5
+    },
+    {
+      "song": "Franklin's Tower",
+      "count": 4
+    },
+    {
+      "song": "Playing in the Band",
+      "count": 4
+    },
+    {
+      "song": "Fire Line",
+      "count": 3
+    },
+    {
+      "song": "Eat My Dust",
+      "count": 3
+    },
+    {
+      "song": "Uncle John's Band",
+      "count": 3
+    },
+    {
+      "song": "Dark Star",
+      "count": 3
+    },
+    {
+      "song": "Guitar Peace",
+      "count": 3
+    },
+    {
+      "song": "All Fall Down",
+      "count": 3
+    },
+    {
+      "song": "Turmoil and Tinfoil",
+      "count": 2
+    },
+    {
+      "song": "Drums",
+      "count": 2
+    },
+    {
+      "song": "Not Fade Away",
+      "count": 2
+    },
+    {
+      "song": "St Stephen",
+      "count": 2
+    },
+    {
+      "song": "UJB",
+      "count": 2
+    },
+    {
+      "song": "I Know You Rider",
+      "count": 2
+    },
+    {
+      "song": "The Eleven",
+      "count": 2
+    },
+    {
+      "song": "Weather Report Suite",
+      "count": 2
+    },
+    {
+      "song": "Tangled Up In Blue",
+      "count": 2
+    },
+    {
+      "song": "Dust In A Baggie",
+      "count": 1
+    },
+    {
+      "song": "Back On The Train",
+      "count": 1
+    },
+    {
+      "song": "Riders On The Storm",
+      "count": 1
+    },
+    {
+      "song": "Stratosphere Blues",
+      "count": 1
+    },
+    {
+      "song": "Creek",
+      "count": 1
+    },
+    {
+      "song": "Hyacinth House",
+      "count": 1
+    },
+    {
+      "song": "Reuben’S Train Insane End",
+      "count": 1
+    },
+    {
+      "song": "Doin That Rag",
+      "count": 1
+    },
+    {
+      "song": "Need To Dig Into That One More",
+      "count": 1
+    }
+  ],
+  "topTransitions": [
+    {
+      "from": "Help on the Way",
+      "to": "Slipknot!",
+      "count": 5
+    },
+    {
+      "from": "Slipknot!",
+      "to": "Franklin's Tower",
+      "count": 3
+    },
+    {
+      "from": "Drums",
+      "to": "The Other One",
+      "count": 2
+    },
+    {
+      "from": "Tangled Up In Blue",
+      "to": "All Fall Down",
+      "count": 2
+    },
+    {
+      "from": "And Mutilator",
+      "to": "Dust In A Baggie",
+      "count": 1
+    },
+    {
+      "from": "Dust In A Baggie",
+      "to": "Back On The Train",
+      "count": 1
+    },
+    {
+      "from": "MMM TASTY SANDWICH turmoil and tinfoil",
+      "to": "Riders On The Storm",
+      "count": 1
+    },
+    {
+      "from": "Riders On The Storm",
+      "to": "Turmoil and Tinfoil",
+      "count": 1
+    },
+    {
+      "from": "Fire Line",
+      "to": "ice bridges opener brought the energy",
+      "count": 1
+    },
+    {
+      "from": "Stratosphere Blues",
+      "to": "I Believe in You",
+      "count": 1
+    },
+    {
+      "from": "Creek",
+      "to": "Hyacinth House",
+      "count": 1
+    },
+    {
+      "from": "Hyacinth House",
+      "to": "Creek",
+      "count": 1
+    },
+    {
+      "from": "Fire Line",
+      "to": "Reuben’S Train Insane End",
+      "count": 1
+    },
+    {
+      "from": "Doin That Rag",
+      "to": "Need To Dig Into That One More",
+      "count": 1
+    },
+    {
+      "from": "Cryptical",
+      "to": "Drums",
+      "count": 1
+    },
+    {
+      "from": "The Other One",
+      "to": "Cryptical",
+      "count": 1
+    },
+    {
+      "from": "Cryptical",
+      "to": "Death Don’T Have No Mercy",
+      "count": 1
+    },
+    {
+      "from": "Great great show. Tumble, then organos",
+      "to": "Myst",
+      "count": 1
+    },
+    {
+      "from": "Myst",
+      "to": "Organos",
+      "count": 1
+    },
+    {
+      "from": "Ice V",
+      "to": "The River",
+      "count": 1
+    }
+  ],
+  "topVenues": [
+    {
+      "venue": "Red Rocks Amphitheatre",
+      "count": 5
+    },
+    {
+      "venue": "Madison Square Garden",
+      "count": 4
+    },
+    {
+      "venue": "Ryman Auditorium",
+      "count": 4
+    },
+    {
+      "venue": "The Gorge Amphitheatre",
+      "count": 2
+    },
+    {
+      "venue": "Winterland",
+      "count": 2
+    },
+    {
+      "venue": "Fenway Park",
+      "count": 2
+    },
+    {
+      "venue": "Sphere",
+      "count": 2
+    },
+    {
+      "venue": "Felt Forum",
+      "count": 2
+    },
+    {
+      "venue": "Radio City Music Hall",
+      "count": 2
+    },
+    {
+      "venue": "Barclays Center",
+      "count": 1
+    },
+    {
+      "venue": "Fillmore East",
+      "count": 1
+    },
+    {
+      "venue": "Fillmore",
+      "count": 1
+    },
+    {
+      "venue": "The Anthem",
+      "count": 1
+    },
+    {
+      "venue": "Greek Theatre",
+      "count": 1
+    },
+    {
+      "venue": "Forest Hills Stadium",
+      "count": 1
+    }
+  ],
+  "sentimentOverTime": [
+    {
+      "date": "2022-10-23",
+      "sentiment": 0.5,
+      "label": "10/23/22"
+    },
+    {
+      "date": "2024-08-10",
+      "sentiment": 10,
+      "label": "8/10/24"
+    },
+    {
+      "date": "2024-08-18",
+      "sentiment": 1.5,
+      "label": "8/18/24"
+    },
+    {
+      "date": "2024-08-19",
+      "sentiment": 10,
+      "label": "8/19/24"
+    },
+    {
+      "date": "2024-08-20",
+      "sentiment": 4,
+      "label": "8/20/24"
+    },
+    {
+      "date": "2024-08-21",
+      "sentiment": 10,
+      "label": "8/21/24"
+    },
+    {
+      "date": "2024-08-22",
+      "sentiment": 5,
+      "label": "8/22/24"
+    },
+    {
+      "date": "2024-08-23",
+      "sentiment": 4.5,
+      "label": "8/23/24"
+    },
+    {
+      "date": "2024-08-26",
+      "sentiment": 3.5,
+      "label": "8/26/24"
+    },
+    {
+      "date": "2024-08-27",
+      "sentiment": 5,
+      "label": "8/27/24"
+    },
+    {
+      "date": "2024-08-28",
+      "sentiment": 2,
+      "label": "8/28/24"
+    },
+    {
+      "date": "2024-08-30",
+      "sentiment": 3,
+      "label": "8/30/24"
+    },
+    {
+      "date": "2024-09-05",
+      "sentiment": 1,
+      "label": "9/5/24"
+    },
+    {
+      "date": "2024-09-09",
+      "sentiment": 4.5,
+      "label": "9/9/24"
+    },
+    {
+      "date": "2024-09-10",
+      "sentiment": 7,
+      "label": "9/10/24"
+    },
+    {
+      "date": "2024-09-11",
+      "sentiment": 5.5,
+      "label": "9/11/24"
+    },
+    {
+      "date": "2024-09-13",
+      "sentiment": 2,
+      "label": "9/13/24"
+    },
+    {
+      "date": "2024-09-16",
+      "sentiment": 9,
+      "label": "9/16/24"
+    },
+    {
+      "date": "2024-09-17",
+      "sentiment": 1,
+      "label": "9/17/24"
+    },
+    {
+      "date": "2024-09-20",
+      "sentiment": 2.5,
+      "label": "9/20/24"
+    },
+    {
+      "date": "2024-09-24",
+      "sentiment": 0,
+      "label": "9/24/24"
+    },
+    {
+      "date": "2024-09-25",
+      "sentiment": 4,
+      "label": "9/25/24"
+    },
+    {
+      "date": "2024-09-30",
+      "sentiment": 5.5,
+      "label": "9/30/24"
+    },
+    {
+      "date": "2024-10-01",
+      "sentiment": 4,
+      "label": "10/1/24"
+    },
+    {
+      "date": "2024-10-02",
+      "sentiment": 4,
+      "label": "10/2/24"
+    },
+    {
+      "date": "2024-10-06",
+      "sentiment": 1.5,
+      "label": "10/6/24"
+    },
+    {
+      "date": "2024-10-08",
+      "sentiment": 4,
+      "label": "10/8/24"
+    },
+    {
+      "date": "2024-10-09",
+      "sentiment": 1,
+      "label": "10/9/24"
+    },
+    {
+      "date": "2024-10-09",
+      "sentiment": 1,
+      "label": "10/9/24"
+    },
+    {
+      "date": "2024-10-10",
+      "sentiment": 0,
+      "label": "10/10/24"
+    },
+    {
+      "date": "2024-10-11",
+      "sentiment": 6,
+      "label": "10/11/24"
+    },
+    {
+      "date": "2024-10-14",
+      "sentiment": 1,
+      "label": "10/14/24"
+    },
+    {
+      "date": "2024-10-15",
+      "sentiment": 1.5,
+      "label": "10/15/24"
+    },
+    {
+      "date": "2024-10-16",
+      "sentiment": 0.5,
+      "label": "10/16/24"
+    },
+    {
+      "date": "2024-10-17",
+      "sentiment": 5,
+      "label": "10/17/24"
+    },
+    {
+      "date": "2024-10-18",
+      "sentiment": 7,
+      "label": "10/18/24"
+    },
+    {
+      "date": "2024-10-22",
+      "sentiment": 1,
+      "label": "10/22/24"
+    },
+    {
+      "date": "2024-10-29",
+      "sentiment": 1,
+      "label": "10/29/24"
+    },
+    {
+      "date": "2024-10-31",
+      "sentiment": 4,
+      "label": "10/31/24"
+    },
+    {
+      "date": "2024-11-01",
+      "sentiment": 2.5,
+      "label": "11/1/24"
+    },
+    {
+      "date": "2024-11-04",
+      "sentiment": 1,
+      "label": "11/4/24"
+    },
+    {
+      "date": "2024-11-05",
+      "sentiment": 4,
+      "label": "11/5/2024"
+    },
+    {
+      "date": "2024-11-11",
+      "sentiment": 8.5,
+      "label": "11/11/2024"
+    },
+    {
+      "date": "2024-11-13",
+      "sentiment": 3.5,
+      "label": "11/13/2024"
+    },
+    {
+      "date": "2024-11-19",
+      "sentiment": 1,
+      "label": "11/19/24"
+    },
+    {
+      "date": "2024-11-20",
+      "sentiment": 0,
+      "label": "11/20/2024"
+    },
+    {
+      "date": "2024-11-21",
+      "sentiment": 0,
+      "label": "11/21/2024"
+    },
+    {
+      "date": "2024-11-25",
+      "sentiment": 2,
+      "label": "11/25/2024"
+    },
+    {
+      "date": "2024-11-26",
+      "sentiment": 2,
+      "label": "11/26/2024"
+    },
+    {
+      "date": "2024-12-02",
+      "sentiment": 0.5,
+      "label": "12/2/2024"
+    },
+    {
+      "date": "2024-12-03",
+      "sentiment": 1,
+      "label": "12/3/2024"
+    },
+    {
+      "date": "2024-12-04",
+      "sentiment": 3,
+      "label": "12/4/2024"
+    },
+    {
+      "date": "2024-12-06",
+      "sentiment": 1,
+      "label": "12/6/2024"
+    },
+    {
+      "date": "2024-12-09",
+      "sentiment": 1.5,
+      "label": "12/9/2024"
+    },
+    {
+      "date": "2024-12-11",
+      "sentiment": 0,
+      "label": "12/11/2024"
+    },
+    {
+      "date": "2024-12-12",
+      "sentiment": 2,
+      "label": "12/12/2024"
+    },
+    {
+      "date": "2024-12-13",
+      "sentiment": 0,
+      "label": "12/13/2024"
+    },
+    {
+      "date": "2024-12-14",
+      "sentiment": 3,
+      "label": "12/14/2024"
+    },
+    {
+      "date": "2024-12-16",
+      "sentiment": 0,
+      "label": "12/16/2024"
+    },
+    {
+      "date": "2024-12-18",
+      "sentiment": 0.5,
+      "label": "12/18/2024"
+    },
+    {
+      "date": "2024-12-20",
+      "sentiment": 0,
+      "label": "12/20/2024"
+    },
+    {
+      "date": "2024-12-29",
+      "sentiment": 1,
+      "label": "12/29/24"
+    },
+    {
+      "date": "2024-12-30",
+      "sentiment": 1.5,
+      "label": "12/30/24"
+    },
+    {
+      "date": "2024-12-31",
+      "sentiment": 0,
+      "label": "12/31/24"
+    },
+    {
+      "date": "2025-01-01",
+      "sentiment": 0,
+      "label": "1/1/25"
+    },
+    {
+      "date": "2025-01-02",
+      "sentiment": 0,
+      "label": "1/2/25"
+    },
+    {
+      "date": "2025-01-03",
+      "sentiment": 1,
+      "label": "1/3/25"
+    },
+    {
+      "date": "2025-01-07",
+      "sentiment": 1,
+      "label": "1/7/25"
+    },
+    {
+      "date": "2025-01-08",
+      "sentiment": 0,
+      "label": "1/8/25"
+    },
+    {
+      "date": "2025-01-09",
+      "sentiment": 0,
+      "label": "1/9/25"
+    },
+    {
+      "date": "2025-01-10",
+      "sentiment": 2,
+      "label": "1/10/25"
+    },
+    {
+      "date": "2025-01-12",
+      "sentiment": 1.5,
+      "label": "1/12/25"
+    },
+    {
+      "date": "2025-01-13",
+      "sentiment": 0,
+      "label": "1/13/25"
+    },
+    {
+      "date": "2025-01-14",
+      "sentiment": 0,
+      "label": "1/14/25"
+    },
+    {
+      "date": "2025-01-15",
+      "sentiment": 0,
+      "label": "1/15/25"
+    },
+    {
+      "date": "2025-01-21",
+      "sentiment": 0,
+      "label": "1/21/25"
+    },
+    {
+      "date": "2025-01-23",
+      "sentiment": 0,
+      "label": "1/23/25"
+    },
+    {
+      "date": "2025-01-25",
+      "sentiment": 0,
+      "label": "1/25/25"
+    },
+    {
+      "date": "2025-01-27",
+      "sentiment": 0,
+      "label": "1/27/25"
+    },
+    {
+      "date": "2025-01-28",
+      "sentiment": 0,
+      "label": "1/28/25"
+    },
+    {
+      "date": "2025-01-29",
+      "sentiment": 4,
+      "label": "1/29/25"
+    },
+    {
+      "date": "2025-01-31",
+      "sentiment": 4.5,
+      "label": "1/31/25"
+    },
+    {
+      "date": "2025-02-03",
+      "sentiment": 3.5,
+      "label": "2/3/25"
+    },
+    {
+      "date": "2025-02-04",
+      "sentiment": 1.5,
+      "label": "2/4/25"
+    },
+    {
+      "date": "2025-02-05",
+      "sentiment": 0,
+      "label": "2/5/25"
+    },
+    {
+      "date": "2025-02-06",
+      "sentiment": 0,
+      "label": "2/6/25"
+    },
+    {
+      "date": "2025-02-09",
+      "sentiment": 1.5,
+      "label": "2/9/25"
+    },
+    {
+      "date": "2025-02-11",
+      "sentiment": 0,
+      "label": "2/11/25"
+    },
+    {
+      "date": "2025-02-13",
+      "sentiment": 4,
+      "label": "2/13/25"
+    },
+    {
+      "date": "2025-02-14",
+      "sentiment": 0,
+      "label": "2/14/25"
+    },
+    {
+      "date": "2025-02-17",
+      "sentiment": 2,
+      "label": "2/17/25"
+    },
+    {
+      "date": "2025-02-18",
+      "sentiment": 2,
+      "label": "2/18/25"
+    },
+    {
+      "date": "2025-02-21",
+      "sentiment": 0,
+      "label": "2/21/25"
+    },
+    {
+      "date": "2025-02-22",
+      "sentiment": 1,
+      "label": "2/22/25"
+    },
+    {
+      "date": "2025-02-23",
+      "sentiment": 0,
+      "label": "2/23/25"
+    },
+    {
+      "date": "2025-02-24",
+      "sentiment": 0,
+      "label": "2/24/25"
+    },
+    {
+      "date": "2025-02-25",
+      "sentiment": 0,
+      "label": "2/25/25"
+    },
+    {
+      "date": "2025-02-26",
+      "sentiment": 2.5,
+      "label": "2/26/25"
+    },
+    {
+      "date": "2025-02-27",
+      "sentiment": 0,
+      "label": "2/27/25"
+    },
+    {
+      "date": "2025-02-28",
+      "sentiment": 0,
+      "label": "2/28/25"
+    },
+    {
+      "date": "2025-03-03",
+      "sentiment": 3,
+      "label": "3/3/25"
+    },
+    {
+      "date": "2025-03-04",
+      "sentiment": 0,
+      "label": "3/4/25"
+    },
+    {
+      "date": "2025-03-05",
+      "sentiment": 1.5,
+      "label": "3/5/25"
+    },
+    {
+      "date": "2025-03-06",
+      "sentiment": 2,
+      "label": "3/6/25"
+    },
+    {
+      "date": "2025-03-10",
+      "sentiment": 0,
+      "label": "3/10/25"
+    },
+    {
+      "date": "2025-03-11",
+      "sentiment": 1.5,
+      "label": "3/11/25"
+    },
+    {
+      "date": "2025-03-12",
+      "sentiment": 1.5,
+      "label": "3/12/25"
+    },
+    {
+      "date": "2025-03-13",
+      "sentiment": 1,
+      "label": "3/13/25"
+    },
+    {
+      "date": "2025-03-14",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-03-16",
+      "sentiment": 0,
+      "label": "3/16/25"
+    },
+    {
+      "date": "2025-03-17",
+      "sentiment": 0,
+      "label": "3/17/25"
+    },
+    {
+      "date": "2025-03-17",
+      "sentiment": 2,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-03-17",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-03-18",
+      "sentiment": 1.5,
+      "label": "3/18/25"
+    },
+    {
+      "date": "2025-03-19",
+      "sentiment": 0,
+      "label": "3/19/25"
+    },
+    {
+      "date": "2025-03-21",
+      "sentiment": 0,
+      "label": "3/21/25"
+    },
+    {
+      "date": "2025-03-21",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-03-22",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-03-22",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-03-24",
+      "sentiment": 0,
+      "label": "3/24/25"
+    },
+    {
+      "date": "2025-03-25",
+      "sentiment": 0,
+      "label": "3/25/25"
+    },
+    {
+      "date": "2025-03-26",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-03-26",
+      "sentiment": 1,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-03-29",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-03",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-04",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-05",
+      "sentiment": 1,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-05",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-11",
+      "sentiment": 1,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-11",
+      "sentiment": 2,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-11",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-11",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-12",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-15",
+      "sentiment": 0.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-16",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-17",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-18",
+      "sentiment": 2,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 3,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 2,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-24",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-04-26",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-13",
+      "sentiment": 6,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-16",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-21",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-22",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-22",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-22",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-22",
+      "sentiment": 2.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-23",
+      "sentiment": 1,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-23",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-30",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-30",
+      "sentiment": 3,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-31",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-31",
+      "sentiment": 2.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-05-31",
+      "sentiment": 1,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-01",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-01",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-01",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-05",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-05",
+      "sentiment": 2,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-06",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-06",
+      "sentiment": 2.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-06",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-06",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-07",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-07",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-07",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-07",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-11",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-12",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-13",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-14",
+      "sentiment": 4,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-20",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-20",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-20",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-21",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-21",
+      "sentiment": 1,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-21",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-25",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-25",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-25",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-28",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-06-29",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-07-15",
+      "sentiment": 2,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-07-17",
+      "sentiment": 1,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-07-19",
+      "sentiment": 2.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-07-22",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-07-22",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-07-24",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-07-24",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-01",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-01",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-01",
+      "sentiment": 1,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-02",
+      "sentiment": 5.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-02",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-03",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-08",
+      "sentiment": 3,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-09",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-12",
+      "sentiment": 1,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-15",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-15",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-15",
+      "sentiment": 2.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-16",
+      "sentiment": 3,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-16",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-19",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-20",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-20",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-22",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-22",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-23",
+      "sentiment": 4,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-23",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-28",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-28",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-08-28",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-04",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-05",
+      "sentiment": 3,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-06",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-06",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-06",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-06",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-12",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-12",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-12",
+      "sentiment": 4.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-13",
+      "sentiment": 2.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-14",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-14",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-14",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-16",
+      "sentiment": 1,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-17",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-17",
+      "sentiment": 5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-17",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-09-20",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-03",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-04",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-04",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-04",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-05",
+      "sentiment": 4.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-07",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-08",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-08",
+      "sentiment": 5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-08",
+      "sentiment": 2,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-10",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-12",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-23",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-24",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-24",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-25",
+      "sentiment": 2.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-25",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-26",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-31",
+      "sentiment": 2.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-10-31",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-01",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-01",
+      "sentiment": 4,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-12",
+      "sentiment": 8,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-14",
+      "sentiment": 1,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-15",
+      "sentiment": 2,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-21",
+      "sentiment": 4.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-21",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-22",
+      "sentiment": 4.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-22",
+      "sentiment": 7.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-22",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-22",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-22",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-22",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-22",
+      "sentiment": 5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-22",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-11-23",
+      "sentiment": 4.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-29",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-29",
+      "sentiment": 5.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-29",
+      "sentiment": 2,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-29",
+      "sentiment": 8.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-30",
+      "sentiment": 4,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-30",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-30",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-30",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-30",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-30",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-30",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-30",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-30",
+      "sentiment": 0,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-30",
+      "sentiment": 2.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-31",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2025-12-31",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2026-01-15",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2026-01-21",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2026-01-24",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    },
+    {
+      "date": "2026-01-28",
+      "sentiment": 1.5,
+      "label": "3/26/25"
+    }
+  ],
+  "streaks": {
+    "longest": 14,
+    "start": "2025-03-10",
+    "end": "2025-03-26",
+    "current": 1
+  },
+  "eras": [
+    {
+      "period": "Summer 2024",
+      "description": "The Billy Strings awakening. Nearly every entry featured Billy, with deep dives into Grateful Dead shows from the 60s-70s.",
+      "artists": [
+        "Billy Strings",
+        "Grateful Dead",
+        "Daniel Donato"
+      ],
+      "color": "#22c55e"
+    },
+    {
+      "period": "Fall 2024",
+      "description": "Sturgill Simpson enters the picture. Pink Floyd detour. Live shows at MSG and with Goose. Europe run deep-dives.",
+      "artists": [
+        "Billy Strings",
+        "Sturgill Simpson",
+        "Goose",
+        "King Gizzard"
+      ],
+      "color": "#8b5cf6"
+    },
+    {
+      "period": "Winter 2024-25",
+      "description": "NYE show season. Phish at MSG, Eggy marathon, Dead Ahead festival. Deep into 70s and 80s Dead.",
+      "artists": [
+        "Phish",
+        "Eggy",
+        "Grateful Dead",
+        "Billy Strings"
+      ],
+      "color": "#3b82f6"
+    },
+    {
+      "period": "Spring 2025",
+      "description": "Eggy rises. Billy keeps churning. Dead dives into 73-74 golden era. Railroad Earth and JRAD appearances.",
+      "artists": [
+        "Billy Strings",
+        "Eggy",
+        "Grateful Dead",
+        "JRAD"
+      ],
+      "color": "#ec4899"
+    },
+    {
+      "period": "Summer 2025",
+      "description": "Widespread Panic discovery! Dead & Company with Trey. Billy at festivals. MGU at the Ryman. The universe expands.",
+      "artists": [
+        "Widespread Panic",
+        "Billy Strings",
+        "Dead & Company",
+        "Mountain Grass Unit"
+      ],
+      "color": "#f97316"
+    },
+    {
+      "period": "Fall 2025",
+      "description": "WSP at the Capitol Theatre. Billy in Europe. Mac Miller chronological kick. RIP Donna Jean, Todd Snider.",
+      "artists": [
+        "Widespread Panic",
+        "Billy Strings",
+        "Sturgill Simpson"
+      ],
+      "color": "#ef4444"
+    },
+    {
+      "period": "Winter 2025-26",
+      "description": "RIP Bobby Weir. Pizza Tapes. Deep into 67-68 Dead. WSP in Atlanta and Mexico. The journey continues.",
+      "artists": [
+        "Bob Weir",
+        "Grateful Dead",
+        "Widespread Panic",
+        "Billy Strings"
+      ],
+      "color": "#6366f1"
+    }
+  ],
+  "topQuotes": [
+    "OH YONDER STAAAAAAAAAANDS LITTLE MAGGIE",
+    "FEARLESS. FUUUUUU",
+    "I want a lumpyyyyy beanpoooole and dirt",
+    "Animals is soooooo goooooood",
+    "Life During Wartime > Chilly Water!!!!!",
+    "Billy at THE GORGE",
+    "Taking water into Reuben’s train was craaaazy. Tons of teases. Mountain jam!",
+    "Mac MILLER COVER",
+    "Weekend: tedeschi trucks band. Liz reeeeeeeeed!",
+    "UJB>supplication>UJB a treat",
+    "And crazy fingers > UJB > PITB",
+    "thunder is PURE HEAT",
+    "DAWG MUSIC (fish scale)",
+    "Guitar Peace is siiiick as an opener",
+    "Also the here comes sunshine is sooooo good",
+    "Summer Billy 2024 boards up on Nugs let’s goooo",
+    "Pretty daughterrrrrrr",
+    "This show fuuuuucks",
+    "Duuuude the running on empty transition into southern flavor is so good",
+    "wowwwwwww",
+    "Also - phish brought out jay z like 20 years ago what the fuuuuck",
+    "Bangerrrrr",
+    "feel like a stranger was hotttt",
+    "Skinny Dennis in November oooooo",
+    "Slewfoooooot"
+  ],
+  "artistTimeline": [
+    {
+      "artist": "Goose",
+      "firstDate": "2022-10-23"
+    },
+    {
+      "artist": "JRAD",
+      "firstDate": "2022-10-23"
+    },
+    {
+      "artist": "Billy Strings",
+      "firstDate": "2024-08-10"
+    },
+    {
+      "artist": "Grateful Dead",
+      "firstDate": "2024-08-19"
+    },
+    {
+      "artist": "JGB",
+      "firstDate": "2024-08-19"
+    },
+    {
+      "artist": "Bob Weir",
+      "firstDate": "2024-08-20"
+    },
+    {
+      "artist": "Joy Division",
+      "firstDate": "2024-08-20"
+    },
+    {
+      "artist": "Pavement",
+      "firstDate": "2024-08-21"
+    },
+    {
+      "artist": "Leftover Salmon",
+      "firstDate": "2024-08-22"
+    },
+    {
+      "artist": "Mac Miller",
+      "firstDate": "2024-08-22"
+    },
+    {
+      "artist": "Mountain Grass Unit",
+      "firstDate": "2024-08-28"
+    },
+    {
+      "artist": "Daniel Donato",
+      "firstDate": "2024-08-30"
+    },
+    {
+      "artist": "The Band",
+      "firstDate": "2024-09-05"
+    },
+    {
+      "artist": "Eggy",
+      "firstDate": "2024-09-09"
+    },
+    {
+      "artist": "Black Sabbath",
+      "firstDate": "2024-09-11"
+    },
+    {
+      "artist": "Phish",
+      "firstDate": "2024-09-13"
+    },
+    {
+      "artist": "Little Feat",
+      "firstDate": "2024-09-13"
+    },
+    {
+      "artist": "Joe Cocker",
+      "firstDate": "2024-09-16"
+    },
+    {
+      "artist": "King Gizzard",
+      "firstDate": "2024-09-17"
+    },
+    {
+      "artist": "Tedeschi Trucks Band",
+      "firstDate": "2024-09-30"
+    },
+    {
+      "artist": "Sturgill Simpson",
+      "firstDate": "2024-10-02"
+    },
+    {
+      "artist": "Rattlesnake Milk",
+      "firstDate": "2024-10-02"
+    },
+    {
+      "artist": "Yonder Mountain String Band",
+      "firstDate": "2024-10-08"
+    },
+    {
+      "artist": "Pink Floyd",
+      "firstDate": "2024-10-08"
+    },
+    {
+      "artist": "Old and in the Way",
+      "firstDate": "2024-10-14"
+    },
+    {
+      "artist": "Jarrod Walker",
+      "firstDate": "2024-10-15"
+    },
+    {
+      "artist": "Kitchen Dwellers",
+      "firstDate": "2024-10-29"
+    },
+    {
+      "artist": "Dead Ahead",
+      "firstDate": "2025-01-14"
+    },
+    {
+      "artist": "The Doors",
+      "firstDate": "2025-01-21"
+    },
+    {
+      "artist": "Allman Brothers Band",
+      "firstDate": "2025-02-03"
+    },
+    {
+      "artist": "Grahame Lesh",
+      "firstDate": "2025-02-17"
+    },
+    {
+      "artist": "Railroad Earth",
+      "firstDate": "2025-02-18"
+    },
+    {
+      "artist": "Phil Lesh",
+      "firstDate": "2025-03-13"
+    },
+    {
+      "artist": "Dead & Company",
+      "firstDate": "2025-03-21"
+    },
+    {
+      "artist": "Widespread Panic",
+      "firstDate": "2025-04-19"
+    },
+    {
+      "artist": "Bela Fleck",
+      "firstDate": "2025-04-19"
+    },
+    {
+      "artist": "Punch Brothers",
+      "firstDate": "2025-06-14"
+    },
+    {
+      "artist": "Aquarium Rescue Unit",
+      "firstDate": "2025-08-28"
+    },
+    {
+      "artist": "Nefesh Mountain",
+      "firstDate": "2025-09-12"
+    },
+    {
+      "artist": "Cory Henry",
+      "firstDate": "2025-11-01"
+    },
+    {
+      "artist": "Spafford",
+      "firstDate": "2025-12-30"
+    },
+    {
+      "artist": "Blue Mountain",
+      "firstDate": "2025-12-30"
+    },
+    {
+      "artist": "Magoo",
+      "firstDate": "2025-12-31"
+    }
+  ],
+  "deadShowsByDecade": [
+    {
+      "decade": "1960s",
+      "count": 8
+    },
+    {
+      "decade": "1970s",
+      "count": 28
+    },
+    {
+      "decade": "1980s",
+      "count": 17
+    },
+    {
+      "decade": "1990s",
+      "count": 3
+    },
+    {
+      "decade": "2000s",
+      "count": 1
+    },
+    {
+      "decade": "2010s",
+      "count": 1
+    },
+    {
+      "decade": "2020s",
+      "count": 3
+    }
+  ],
+  "tributes": [
+    {
+      "name": "Phil Lesh",
+      "note": "Bass legend of the Grateful Dead"
+    },
+    {
+      "name": "Todd Snider",
+      "note": "RIP Todd Snider"
+    },
+    {
+      "name": "Donna Jean",
+      "note": "RIP Donna Jean Godchaux"
+    },
+    {
+      "name": "Bobby Weir",
+      "note": "Rest in peace, Bobby fuckin' Weir"
+    }
+  ]
+}

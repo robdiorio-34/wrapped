@@ -11,25 +11,8 @@ import { Navbar } from '@/components/ui/Navbar';
 import { Card } from '@/components/ui/Card';
 import { AnimatedNumber } from '@/components/ui/AnimatedNumber';
 import { Badge } from '@/components/ui/Badge';
+import { ARTIST_COLORS, DEFAULT_ARTIST_COLOR } from '@/lib/constants';
 import stats from '@/data/stats.json';
-
-const ARTIST_COLORS: Record<string, string> = {
-  'Billy Strings': '#22c55e',
-  'Grateful Dead': '#ef4444',
-  'Goose': '#3b82f6',
-  'Daniel Donato': '#f59e0b',
-  'Sturgill Simpson': '#8b5cf6',
-  'Mountain Grass Unit': '#06b6d4',
-  'Widespread Panic': '#f97316',
-  'Eggy': '#ec4899',
-  'Leftover Salmon': '#14b8a6',
-  'King Gizzard': '#a855f7',
-  'Bob Weir': '#6366f1',
-  'Phish': '#ef4444',
-  'JRAD': '#ef4444',
-  'Dead & Company': '#f87171',
-  'Allman Brothers Band': '#d97706',
-};
 
 function CustomTooltip({ active, payload, label }: { active?: boolean; payload?: Array<{ value: number; name: string }>; label?: string }) {
   if (!active || !payload?.length) return null;
@@ -58,7 +41,7 @@ export default function DashboardPage() {
     fullName: a.name,
     entries: a.entryCount,
     shows: a.showCount,
-    fill: ARTIST_COLORS[a.name] || '#6b7280',
+    fill: ARTIST_COLORS[a.name] || DEFAULT_ARTIST_COLOR,
   }));
 
   const calendarData = useMemo(() => {
@@ -307,7 +290,7 @@ export default function DashboardPage() {
                     <p className="mt-2 text-xs text-muted-foreground leading-relaxed">{era.description}</p>
                     <div className="mt-3 flex flex-wrap gap-1">
                       {era.artists.map(a => (
-                        <Badge key={a} color={ARTIST_COLORS[a] || '#6b7280'}>{a}</Badge>
+                        <Badge key={a} color={ARTIST_COLORS[a] || DEFAULT_ARTIST_COLOR}>{a}</Badge>
                       ))}
                     </div>
                   </div>

@@ -1,29 +1,19 @@
 'use client';
 
-import { useState, useCallback, useEffect } from 'react';
+import { useState, useCallback, useEffect, useMemo, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronLeft, ChevronRight, Home, BarChart3 } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Home, BarChart3, RotateCcw, Share2 } from 'lucide-react';
 import Link from 'next/link';
 import stats from '@/data/stats.json';
-
-const ARTIST_COLORS: Record<string, string> = {
-  'Billy Strings': '#22c55e',
-  'Grateful Dead': '#ef4444',
-  'Goose': '#3b82f6',
-  'Daniel Donato': '#f59e0b',
-  'Sturgill Simpson': '#8b5cf6',
-  'Mountain Grass Unit': '#06b6d4',
-  'Widespread Panic': '#f97316',
-  'Eggy': '#ec4899',
-  'Bob Weir': '#6366f1',
-  'Leftover Salmon': '#14b8a6',
-};
+import { ARTIST_COLORS, DEFAULT_ARTIST_COLOR } from '@/lib/constants';
+import ShareCard from '@/components/ShareCard';
+import { shareImage } from '@/lib/share';
 
 const BG_COLORS = [
   '#0a0a0a', '#0a1a0a', '#0a0a1a', '#1a0a1a', '#0a1a1a',
   '#1a1a0a', '#0f0a1a', '#0a0f0a', '#1a0a0a', '#0a0a1f',
   '#0f1a0a', '#1a0f0a', '#0a1a0f', '#0a0f1a', '#1a0a0f',
-  '#0f0f0a',
+  '#0f0f0a', '#0a0f0f', '#1a0f1a', '#0f1a1a',
 ];
 
 interface StoryCard {
@@ -34,10 +24,69 @@ interface StoryCard {
   content: React.ReactNode;
 }
 
-function useStoryCards(): StoryCard[] {
+function formatDateLabel(dateStr: string): string {
+  const d = new Date(dateStr + 'T00:00:00');
+  return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+}
+
+function useStoryCards(onReplay: () => void, onShare?: () => void): StoryCard[] {
   const topArtists = stats.artistRankings.slice(0, 5);
   const billy = stats.artistRankings[0];
+  const dead = stats.artistRankings[1];
   const billyDays = Math.round(stats.daysSpan / billy.entryCount);
+
+  // Fix #5: Memoize particle positions to avoid hydration mismatch
+  const particlePositions = useMemo(() =>
+    Array.from({ length: 20 }).map(() => ({
+      x: (Math.random() - 0.5) * 400,
+      y: (Math.random() - 0.5) * 400,
+      delay: 0.5 + Math.random() * 0.5,
+    })),
+    []
+  );
+
+  // Fix #4: Format date range from data
+  const dateStart = formatDateLabel(stats.dateRange.start);
+  const dateEnd = formatDateLabel(stats.dateRange.end);
+
+  // Sentiment analysis for the journey slide
+  const sentimentData = stats.sentimentOverTime;
+  const highestSentiment = useMemo(() => {
+    let best = sentimentData[0];
+    for (const d of sentimentData) {
+      if (d.sentiment > best.sentiment) best = d;
+    }
+    return best;
+  }, [sentimentData]);
+
+  const lowestSentiment = useMemo(() => {
+    // Find lowest non-zero or the actual lowest
+    let worst = sentimentData[0];
+    for (const d of sentimentData) {
+      if (d.sentiment < worst.sentiment) worst = d;
+    }
+    return worst;
+  }, [sentimentData]);
+
+  // Aggregate sentiment by month for the sparkline
+  const monthlyAvg = useMemo(() => {
+    const buckets: Record<string, { sum: number; count: number }> = {};
+    for (const d of sentimentData) {
+      const month = d.date.slice(0, 7); // "2024-08"
+      if (!buckets[month]) buckets[month] = { sum: 0, count: 0 };
+      buckets[month].sum += d.sentiment;
+      buckets[month].count += 1;
+    }
+    return Object.entries(buckets)
+      .sort(([a], [b]) => a.localeCompare(b))
+      .map(([month, { sum, count }]) => ({
+        month,
+        avg: sum / count,
+        label: new Date(month + '-01T00:00:00').toLocaleDateString('en-US', { month: 'short', year: '2-digit' }),
+      }));
+  }, [sentimentData]);
+
+  const maxAvg = useMemo(() => Math.max(...monthlyAvg.map(m => m.avg), 1), [monthlyAvg]);
 
   return [
     // 1. Intro
@@ -70,7 +119,7 @@ function useStoryCards(): StoryCard[] {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.8 }}
           >
-            Aug 18, 2024 — Feb 13, 2026
+            {dateStart} — {dateEnd}
           </motion.p>
           <motion.p
             className="mt-2 text-sm text-muted-foreground"
@@ -84,7 +133,7 @@ function useStoryCards(): StoryCard[] {
       ),
     },
 
-    // 2. Total Stats
+    // 2. Total Stats — with contextual comparisons
     {
       id: 'total-stats',
       title: 'By the Numbers',
@@ -98,13 +147,13 @@ function useStoryCards(): StoryCard[] {
           </motion.p>
           <div className="grid grid-cols-2 gap-x-12 gap-y-8">
             {[
-              { label: 'Journal Entries', value: stats.totalEntries },
-              { label: 'Artists Explored', value: stats.uniqueArtists },
-              { label: 'Shows Listened', value: stats.totalShows },
-              { label: 'Songs Tracked', value: stats.uniqueSongs },
-              { label: 'Venues', value: stats.uniqueVenues },
-              { label: 'Song Transitions', value: stats.totalTransitions },
-            ].map(({ label, value }, i) => (
+              { label: 'Journal Entries', value: stats.totalEntries, comparison: 'almost one per day' },
+              { label: 'Words Written', value: stats.totalWords.toLocaleString(), comparison: "that's a novella" },
+              { label: 'Shows Listened', value: stats.totalShows, comparison: `across ${stats.daysSpan} days` },
+              { label: 'Artists Explored', value: stats.uniqueArtists, comparison: 'genres and generations' },
+              { label: 'Journaling Streak', value: `${stats.streaks.longest}d`, comparison: 'two straight weeks' },
+              { label: 'Song Transitions', value: stats.totalTransitions, comparison: 'segues tracked with >' },
+            ].map(({ label, value, comparison }, i) => (
               <motion.div
                 key={label}
                 initial={{ opacity: 0, y: 20 }}
@@ -115,6 +164,7 @@ function useStoryCards(): StoryCard[] {
                   {value}
                 </div>
                 <div className="mt-1 text-xs uppercase tracking-wider text-muted-foreground">{label}</div>
+                <div className="mt-0.5 text-[10px] italic text-muted-foreground/60">{comparison}</div>
               </motion.div>
             ))}
           </div>
@@ -127,7 +177,7 @@ function useStoryCards(): StoryCard[] {
       id: 'top5',
       title: '#5',
       bgColor: BG_COLORS[2],
-      accentColor: ARTIST_COLORS[topArtists[4]?.name] || '#6b7280',
+      accentColor: ARTIST_COLORS[topArtists[4]?.name] || DEFAULT_ARTIST_COLOR,
       content: (
         <ArtistRevealCard rank={5} artist={topArtists[4]} total={topArtists[0].entryCount} />
       ),
@@ -138,7 +188,7 @@ function useStoryCards(): StoryCard[] {
       id: 'top4',
       title: '#4',
       bgColor: BG_COLORS[3],
-      accentColor: ARTIST_COLORS[topArtists[3]?.name] || '#6b7280',
+      accentColor: ARTIST_COLORS[topArtists[3]?.name] || DEFAULT_ARTIST_COLOR,
       content: (
         <ArtistRevealCard rank={4} artist={topArtists[3]} total={topArtists[0].entryCount} />
       ),
@@ -149,7 +199,7 @@ function useStoryCards(): StoryCard[] {
       id: 'top3',
       title: '#3',
       bgColor: BG_COLORS[4],
-      accentColor: ARTIST_COLORS[topArtists[2]?.name] || '#6b7280',
+      accentColor: ARTIST_COLORS[topArtists[2]?.name] || DEFAULT_ARTIST_COLOR,
       content: (
         <ArtistRevealCard rank={3} artist={topArtists[2]} total={topArtists[0].entryCount} />
       ),
@@ -160,13 +210,13 @@ function useStoryCards(): StoryCard[] {
       id: 'top2',
       title: '#2',
       bgColor: BG_COLORS[5],
-      accentColor: ARTIST_COLORS[topArtists[1]?.name] || '#6b7280',
+      accentColor: ARTIST_COLORS[topArtists[1]?.name] || DEFAULT_ARTIST_COLOR,
       content: (
         <ArtistRevealCard rank={2} artist={topArtists[1]} total={topArtists[0].entryCount} />
       ),
     },
 
-    // 7. Top Artist #1 — THE REVEAL
+    // 7. Top Artist #1 — THE REVEAL (with memoized particles)
     {
       id: 'top1',
       title: '#1',
@@ -202,9 +252,9 @@ function useStoryCards(): StoryCard[] {
             </p>
             <p className="text-sm text-muted-foreground mt-4">{billy.showCount} shows listened</p>
           </motion.div>
-          {/* Particle burst effect */}
+          {/* Particle burst effect — positions memoized to prevent hydration mismatch */}
           <div className="absolute inset-0 pointer-events-none overflow-hidden">
-            {Array.from({ length: 20 }).map((_, i) => (
+            {particlePositions.map((p, i) => (
               <motion.div
                 key={i}
                 className="absolute h-2 w-2 rounded-full"
@@ -217,10 +267,10 @@ function useStoryCards(): StoryCard[] {
                 animate={{
                   opacity: [0, 1, 0],
                   scale: [0, 1, 0.5],
-                  x: (Math.random() - 0.5) * 400,
-                  y: (Math.random() - 0.5) * 400,
+                  x: p.x,
+                  y: p.y,
                 }}
-                transition={{ delay: 0.5 + Math.random() * 0.5, duration: 1.5, ease: 'easeOut' }}
+                transition={{ delay: p.delay, duration: 1.5, ease: 'easeOut' }}
               />
             ))}
           </div>
@@ -267,7 +317,53 @@ function useStoryCards(): StoryCard[] {
       ),
     },
 
-    // 9. Top Songs
+    // 9. Grateful Dead Deep Dive (NEW)
+    {
+      id: 'dead-deep',
+      title: 'Dead Deep Dive',
+      bgColor: '#1a0505',
+      accentColor: '#ef4444',
+      content: (
+        <div className="flex flex-col items-center justify-center text-center max-w-lg mx-auto">
+          <motion.p className="mb-2 text-sm uppercase tracking-widest text-muted-foreground"
+            initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }}>
+            Down the Rabbit Hole
+          </motion.p>
+          <motion.h2 className="mb-6 font-[family-name:var(--font-space-grotesk)] text-3xl font-bold sm:text-4xl"
+            initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4 }}>
+            <span style={{ color: '#ef4444' }}>The Grateful Dead</span>
+          </motion.h2>
+          <motion.p
+            className="mb-6 text-muted-foreground text-sm"
+            initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.55 }}
+          >
+            {dead.entryCount} entries &middot; {dead.showCount} shows &middot; spanning five decades
+          </motion.p>
+          <div className="space-y-4 text-left w-full">
+            {[
+              `The 1970s golden era dominates: ${stats.deadShowsByDecade.find(d => d.decade === '1970s')?.count || 28} shows from the heart of the Dead`,
+              `${stats.deadShowsByDecade.find(d => d.decade === '1960s')?.count || 8} shows from the psychedelic 60s — where it all began`,
+              `${stats.deadShowsByDecade.find(d => d.decade === '1980s')?.count || 17} shows from the 80s revival years`,
+              'Top songs: The Other One, Playing in the Band, St. Stephen',
+              'From Winterland to the Felt Forum to MSG',
+              '"UJB > Supplication > UJB — a treat"',
+            ].map((line, i) => (
+              <motion.p
+                key={i}
+                className="text-muted-foreground border-l-2 border-red-500/30 pl-4"
+                initial={{ opacity: 0, x: -20 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: 0.6 + i * 0.18 }}
+              >
+                {line}
+              </motion.p>
+            ))}
+          </div>
+        </div>
+      ),
+    },
+
+    // 10. Top Songs
     {
       id: 'top-songs',
       title: 'Top Songs',
@@ -310,7 +406,7 @@ function useStoryCards(): StoryCard[] {
       ),
     },
 
-    // 10. Segue King
+    // 11. Segue King
     {
       id: 'segue-king',
       title: 'Segue King',
@@ -348,7 +444,130 @@ function useStoryCards(): StoryCard[] {
       ),
     },
 
-    // 11. Eras
+    // 12. Sentiment Journey (NEW)
+    {
+      id: 'sentiment-journey',
+      title: 'Sentiment Journey',
+      bgColor: '#0a0a1f',
+      accentColor: '#a78bfa',
+      content: (
+        <div className="flex flex-col items-center justify-center w-full max-w-lg mx-auto">
+          <motion.p className="mb-2 text-sm uppercase tracking-widest text-muted-foreground"
+            initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }}>
+            Your Emotional Journey
+          </motion.p>
+          <motion.p
+            className="mb-6 text-xs text-muted-foreground/60"
+            initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.35 }}
+          >
+            Average sentiment by month — higher means more excited
+          </motion.p>
+
+          {/* SVG Sparkline */}
+          <motion.div
+            className="w-full mb-8"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.4 }}
+          >
+            <svg viewBox={`0 0 ${monthlyAvg.length * 40} 120`} className="w-full h-28" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="sentGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stopColor="#a78bfa" stopOpacity="0.4" />
+                  <stop offset="100%" stopColor="#a78bfa" stopOpacity="0" />
+                </linearGradient>
+              </defs>
+              {/* Area fill */}
+              <motion.path
+                d={(() => {
+                  const w = monthlyAvg.length * 40;
+                  const points = monthlyAvg.map((m, i) => {
+                    const x = (i / (monthlyAvg.length - 1)) * (w - 20) + 10;
+                    const y = 110 - (m.avg / maxAvg) * 90;
+                    return `${x},${y}`;
+                  });
+                  return `M10,110 L${points.join(' L')} L${(w - 10)},110 Z`;
+                })()}
+                fill="url(#sentGrad)"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ delay: 0.6, duration: 1 }}
+              />
+              {/* Line */}
+              <motion.path
+                d={(() => {
+                  const w = monthlyAvg.length * 40;
+                  const points = monthlyAvg.map((m, i) => {
+                    const x = (i / (monthlyAvg.length - 1)) * (w - 20) + 10;
+                    const y = 110 - (m.avg / maxAvg) * 90;
+                    return `${x},${y}`;
+                  });
+                  return `M${points.join(' L')}`;
+                })()}
+                fill="none"
+                stroke="#a78bfa"
+                strokeWidth="2.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                initial={{ pathLength: 0 }}
+                animate={{ pathLength: 1 }}
+                transition={{ delay: 0.6, duration: 1.5, ease: 'easeInOut' }}
+              />
+              {/* Dots */}
+              {monthlyAvg.map((m, i) => {
+                const w = monthlyAvg.length * 40;
+                const x = (i / (monthlyAvg.length - 1)) * (w - 20) + 10;
+                const y = 110 - (m.avg / maxAvg) * 90;
+                return (
+                  <motion.circle
+                    key={m.month}
+                    cx={x}
+                    cy={y}
+                    r="3"
+                    fill="#a78bfa"
+                    initial={{ opacity: 0, scale: 0 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ delay: 0.8 + i * 0.06 }}
+                  />
+                );
+              })}
+            </svg>
+            {/* Month labels */}
+            <div className="flex justify-between mt-1 px-1">
+              {monthlyAvg.filter((_, i) => i % Math.ceil(monthlyAvg.length / 6) === 0 || i === monthlyAvg.length - 1).map(m => (
+                <span key={m.month} className="text-[9px] text-muted-foreground/50">{m.label}</span>
+              ))}
+            </div>
+          </motion.div>
+
+          {/* Highest and lowest moments */}
+          <div className="grid grid-cols-2 gap-4 w-full">
+            <motion.div
+              className="rounded-lg border border-purple-500/20 p-3 text-center"
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 1.2 }}
+            >
+              <div className="text-[10px] uppercase tracking-wider text-muted-foreground mb-1">Peak Moment</div>
+              <div className="font-[family-name:var(--font-jetbrains-mono)] text-2xl font-bold text-purple-400">{highestSentiment.sentiment}</div>
+              <div className="text-xs text-muted-foreground mt-1">{highestSentiment.label}</div>
+            </motion.div>
+            <motion.div
+              className="rounded-lg border border-purple-500/20 p-3 text-center"
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 1.35 }}
+            >
+              <div className="text-[10px] uppercase tracking-wider text-muted-foreground mb-1">Calm Moment</div>
+              <div className="font-[family-name:var(--font-jetbrains-mono)] text-2xl font-bold text-purple-400">{lowestSentiment.sentiment}</div>
+              <div className="text-xs text-muted-foreground mt-1">{lowestSentiment.label}</div>
+            </motion.div>
+          </div>
+        </div>
+      ),
+    },
+
+    // 13. Eras
     {
       id: 'eras',
       title: 'Your Eras',
@@ -381,7 +600,7 @@ function useStoryCards(): StoryCard[] {
       ),
     },
 
-    // 12. Emotional Peaks
+    // 14. Emotional Peaks
     {
       id: 'quotes',
       title: 'Hot Takes',
@@ -410,7 +629,7 @@ function useStoryCards(): StoryCard[] {
       ),
     },
 
-    // 13. Dead Head Stats
+    // 15. Dead Head Stats
     {
       id: 'dead-stats',
       title: 'Dead Head',
@@ -445,7 +664,7 @@ function useStoryCards(): StoryCard[] {
       ),
     },
 
-    // 14. Venues
+    // 16. Venues
     {
       id: 'venues',
       title: 'Venues',
@@ -474,7 +693,7 @@ function useStoryCards(): StoryCard[] {
       ),
     },
 
-    // 15. RIP Tribute
+    // 17. RIP Tribute
     {
       id: 'tribute',
       title: 'In Memoriam',
@@ -506,7 +725,7 @@ function useStoryCards(): StoryCard[] {
       ),
     },
 
-    // 16. Closing
+    // 18. Closing — with Replay button
     {
       id: 'closing',
       title: 'The End',
@@ -543,6 +762,20 @@ function useStoryCards(): StoryCard[] {
               <BarChart3 className="h-4 w-4" />
               Explore Dashboard
             </Link>
+            <button
+              onClick={onReplay}
+              className="flex items-center gap-2 rounded-full border border-accent/50 px-6 py-3 text-sm font-semibold text-accent hover:bg-accent/10 transition-all"
+            >
+              <RotateCcw className="h-4 w-4" />
+              Watch Again
+            </button>
+            <button
+              onClick={onShare}
+              className="flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-semibold hover:bg-muted transition-all"
+            >
+              <Share2 className="h-4 w-4" />
+              Share
+            </button>
             <Link
               href="/"
               className="flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-semibold hover:bg-muted transition-all"
@@ -558,7 +791,7 @@ function useStoryCards(): StoryCard[] {
 }
 
 function ArtistRevealCard({ rank, artist, total }: { rank: number; artist: typeof stats.artistRankings[0]; total: number }) {
-  const color = ARTIST_COLORS[artist?.name] || '#6b7280';
+  const color = ARTIST_COLORS[artist?.name] || DEFAULT_ARTIST_COLOR;
   return (
     <div className="flex flex-col items-center justify-center text-center">
       <motion.p className="mb-2 text-sm uppercase tracking-widest text-muted-foreground"
@@ -597,9 +830,23 @@ function ArtistRevealCard({ rank, artist, total }: { rank: number; artist: typeo
 }
 
 export default function WrappedPage() {
-  const cards = useStoryCards();
   const [currentIndex, setCurrentIndex] = useState(0);
   const [direction, setDirection] = useState(0);
+  const shareCardRef = useRef<HTMLDivElement>(null);
+
+  // Fix #7: Replay handler resets to slide 0
+  const handleReplay = useCallback(() => {
+    setDirection(-1);
+    setCurrentIndex(0);
+  }, []);
+
+  const handleShare = useCallback(() => {
+    if (shareCardRef.current) {
+      shareImage(shareCardRef.current);
+    }
+  }, []);
+
+  const cards = useStoryCards(handleReplay, handleShare);
 
   const goNext = useCallback(() => {
     if (currentIndex < cards.length - 1) {
@@ -690,6 +937,13 @@ export default function WrappedPage() {
         ))}
       </div>
 
+      {/* Mobile slide counter — visible on all screen sizes */}
+      <div className="flex justify-center pb-1 sm:hidden">
+        <span className="font-[family-name:var(--font-jetbrains-mono)] text-[10px] text-muted-foreground/60">
+          {currentIndex + 1} / {cards.length}
+        </span>
+      </div>
+
       {/* Card content */}
       <div className="flex-1 relative overflow-hidden">
         <AnimatePresence mode="wait" custom={direction}>
@@ -750,6 +1004,19 @@ export default function WrappedPage() {
         >
           Skip
         </Link>
+      </div>
+
+      {/* Off-screen ShareCard for image capture */}
+      <div
+        style={{
+          position: 'fixed',
+          left: '-9999px',
+          top: 0,
+          pointerEvents: 'none',
+        }}
+        aria-hidden="true"
+      >
+        <ShareCard ref={shareCardRef} />
       </div>
     </div>
   );

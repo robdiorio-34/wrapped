@@ -4,26 +4,8 @@ import { useMemo, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Navbar } from '@/components/ui/Navbar';
 import { Badge } from '@/components/ui/Badge';
+import { ARTIST_COLORS, DEFAULT_ARTIST_COLOR } from '@/lib/constants';
 import entries from '@/data/parsed-journal.json';
-
-const ARTIST_COLORS: Record<string, string> = {
-  'Billy Strings': '#22c55e',
-  'Grateful Dead': '#ef4444',
-  'Goose': '#3b82f6',
-  'Daniel Donato': '#f59e0b',
-  'Sturgill Simpson': '#8b5cf6',
-  'Mountain Grass Unit': '#06b6d4',
-  'Widespread Panic': '#f97316',
-  'Eggy': '#ec4899',
-  'Bob Weir': '#6366f1',
-  'Leftover Salmon': '#14b8a6',
-  'Dead & Company': '#f87171',
-  'Phish': '#ef4444',
-  'King Gizzard': '#a855f7',
-  'JRAD': '#ef4444',
-  'Allman Brothers Band': '#d97706',
-  'Phil Lesh': '#818cf8',
-};
 
 interface Entry {
   id: number;
@@ -109,7 +91,7 @@ export default function TimelinePage() {
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
                   >
-                    <div className="absolute left-2.5 sm:left-6.5 h-3 w-3 rounded-full bg-accent" />
+                    <div className="absolute left-2.5 sm:left-[1.625rem] h-3 w-3 rounded-full bg-accent" />
                     <h2 className="font-[family-name:var(--font-space-grotesk)] text-lg font-semibold text-accent">
                       {monthLabel}
                     </h2>
@@ -135,7 +117,7 @@ export default function TimelinePage() {
                                 {entry.dateHeader}
                               </span>
                               {entry.artists.slice(0, 3).map(a => (
-                                <Badge key={a.name} color={ARTIST_COLORS[a.name] || '#6b7280'}>
+                                <Badge key={a.name} color={ARTIST_COLORS[a.name] || DEFAULT_ARTIST_COLOR}>
                                   {a.name}
                                 </Badge>
                               ))}

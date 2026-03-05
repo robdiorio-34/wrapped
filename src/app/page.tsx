@@ -6,6 +6,7 @@ import { PlayCircle, BarChart3, Music, BookOpen, Calendar, TrendingUp } from 'lu
 import { Navbar } from '@/components/ui/Navbar';
 import { AnimatedNumber } from '@/components/ui/AnimatedNumber';
 import { Card } from '@/components/ui/Card';
+import { getArtistColor } from '@/lib/constants';
 import stats from '@/data/stats.json';
 
 const containerVariants = {
@@ -20,24 +21,6 @@ const itemVariants = {
   hidden: { opacity: 0, y: 30 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: 'easeOut' as const } },
 };
-
-function getArtistColor(name: string): string {
-  const colors: Record<string, string> = {
-    'Billy Strings': '#22c55e',
-    'Grateful Dead': '#ef4444',
-    'Goose': '#3b82f6',
-    'Daniel Donato': '#f59e0b',
-    'Sturgill Simpson': '#8b5cf6',
-    'Mountain Grass Unit': '#06b6d4',
-    'Widespread Panic': '#f97316',
-    'Eggy': '#ec4899',
-    'Leftover Salmon': '#14b8a6',
-    'King Gizzard': '#a855f7',
-    'Bob Weir': '#6366f1',
-    'Phish': '#ef4444',
-  };
-  return colors[name] || '#6b7280';
-}
 
 export default function HomePage() {
   return (

@@ -15,7 +15,7 @@ interface AnimatedNumberProps {
 export function AnimatedNumber({ value, duration = 2, className = '', prefix = '', suffix = '', decimals = 0 }: AnimatedNumberProps) {
   const [displayValue, setDisplayValue] = useState(0);
   const ref = useRef<HTMLSpanElement>(null);
-  const isInView = useInView(ref, { once: true });
+  const isInView = useInView(ref, { once: true, amount: 0 });
 
   useEffect(() => {
     if (!isInView) return;
